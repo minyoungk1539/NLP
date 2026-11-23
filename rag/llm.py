@@ -38,6 +38,25 @@ class CallRecord:
         return asdict(self)
 
 
+class RateLimiter:
+    """요청 시작 간격을 60/rpm초 이상으로 유지 (스레드 공유)."""
+
+    def __init__(self, rpm: float):
+        self.interval = 60.0 / rpm if rpm else 0.0
+        self._lock = threading.Lock()
+        self._next = 0.0
+
+    def wait(self) -> None:
+        if not self.interval:
+            return
+        with self._lock:
+            now = time.monotonic()
+            start = max(now, self._next)
+            self._next = start + self.interval
+        if start > now:
+            time.sleep(start - now)
+
+
 class UpstageChat:
     """실제 Upstage 호출 백엔드. 여러 스레드에서 같이 써도 된다."""
 
@@ -52,6 +71,15 @@ class UpstageChat:
         )
         self._drop_reasoning = False
         self._lock = threading.Lock()
+        self._limiter = RateLimiter(config.CHAT_RPM)
+
+    def _create(self, messages, params):
+        """분당 요청 한도(키당 100회)를 넘지 않게 간격을 두고, 429가 나면 기다렸다가 다시 보낸다.
+        429로 거절된 요청은 모델이 실행되지 않았으므로 문항당 호출 수에는 1회로만 잡힌다 (QuestionSession 기준)."""
+        from .retry import call_with_retry
+
+        return call_with_retry(self.client.chat.completions.create, before=self._limiter.wait,
+                               model=config.CHAT_MODEL, messages=messages, **params)
 
     def complete(self, messages: list[dict], **params) -> tuple[str, dict | None]:
         from openai import BadRequestError
@@ -60,7 +88,7 @@ class UpstageChat:
         if self._drop_reasoning:
             params.pop("reasoning_effort", None)
         try:
-            resp = self.client.chat.completions.create(model=config.CHAT_MODEL, messages=messages, **params)
+            resp = self._create(messages, params)
         except BadRequestError as e:
             if "reasoning_effort" in params and "reasoning" in str(e).lower():
                 with self._lock:
@@ -68,7 +96,7 @@ class UpstageChat:
                         print(f"[llm] 모델이 reasoning_effort를 거부해서 이후 호출에서는 뺍니다: {e}")
                     self._drop_reasoning = True
                 params.pop("reasoning_effort", None)
-                resp = self.client.chat.completions.create(model=config.CHAT_MODEL, messages=messages, **params)
+                resp = self._create(messages, params)
             else:
                 raise
         text = resp.choices[0].message.content or ""

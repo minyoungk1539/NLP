@@ -10,6 +10,7 @@ import zlib
 import numpy as np
 
 from . import config
+from .retry import call_with_retry
 
 
 def _normalize(m: np.ndarray) -> np.ndarray:
@@ -35,7 +36,7 @@ class UpstageEmbedder:
         out = []
         for i in range(0, len(texts), self.batch_size):
             batch = texts[i:i + self.batch_size]
-            resp = self.client.embeddings.create(model=model, input=batch, encoding_format="float")
+            resp = call_with_retry(self.client.embeddings.create, model=model, input=batch, encoding_format="float")
             out.extend(item.embedding for item in sorted(resp.data, key=lambda d: d.index))
         return _normalize(np.array(out))
 

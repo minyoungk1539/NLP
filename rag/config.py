@@ -21,6 +21,10 @@ EMBED_QUERY_MODEL = "solar-embedding-2-query"
 MAX_CALLS_PER_QUESTION = 5                 # 규칙: 문항당 LLM 호출 최대 5회 (임베딩·검색 제외)
 MAX_TOKENS_LIMIT = 4096                    # 규칙: max_tokens ≤ 4096 (reasoning 토큰 포함)
 
+# ── API 속도 제한 (2026-11-23 응답 헤더로 확인: 키당 채팅 100 RPM / 1M TPM, 임베딩 100 RPM / 300k TPM) ──
+CHAT_RPM = 90                              # 여유를 두고 분당 90회로 제한 (환경변수 UPSTAGE_CHAT_RPM으로 변경)
+CHAT_RPM = float(os.getenv("UPSTAGE_CHAT_RPM", CHAT_RPM))
+
 # ── 기본 생성 파라미터 (run.py 인자로 덮어쓸 수 있음) ──────────────────
 DEFAULT_GEN_PARAMS = {
     "temperature": 0.0,
