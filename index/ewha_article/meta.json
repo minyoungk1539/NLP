@@ -1,0 +1,14 @@
+{
+  "name": "ewha_article",
+  "source": "data/ewha.pdf",
+  "source_sha256": "2fd1a611a2ffa793e645e5380659cfd8ba7f59f47166f84a8ca59085f3e7851d",
+  "chunker": {
+    "type": "article",
+    "max_article_chars": 1200,
+    "byeolpyo_size": 800
+  },
+  "embedder": "solar-embedding-2",
+  "n_chunks": 263,
+  "dim": 1024,
+  "created_at": "2026-11-23 19:18:25"
+}
