@@ -33,6 +33,8 @@ class CallRecord:
     usage: dict | None
     latency_s: float
     error: str | None = None
+    finish_reason: str | None = None        # 백엔드가 알려 준 경우만 (Mock·실패 호출은 None)
+    reasoning_chars: int | None = None      # message.reasoning 글자 수 (본문은 기록하지 않음)
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -92,10 +94,16 @@ class UpstageChat:
         )
         self._drop_reasoning = False
         self._lock = threading.Lock()
+        self._last = threading.local()          # 스레드별 마지막 응답의 reasoning·finish_reason
+
+    def last_meta(self) -> tuple[str | None, str | None]:
+        """이 스레드에서 마지막으로 끝난 complete()의 (message.reasoning, finish_reason)."""
+        return getattr(self._last, "reasoning", None), getattr(self._last, "finish_reason", None)
 
     def complete(self, messages: list[dict], **params) -> tuple[str, dict | None]:
         from openai import BadRequestError
 
+        self._last.reasoning = self._last.finish_reason = None
         params = dict(params)
         if self._drop_reasoning:
             params.pop("reasoning_effort", None)
@@ -113,6 +121,9 @@ class UpstageChat:
                 raise
         text = resp.choices[0].message.content or ""
         usage = resp.usage.model_dump() if getattr(resp, "usage", None) else None
+        reasoning = getattr(resp.choices[0].message, "reasoning", None)   # Solar가 주는 비표준 필드
+        self._last.reasoning = reasoning if isinstance(reasoning, str) else None
+        self._last.finish_reason = resp.choices[0].finish_reason
         return text, usage
 
 
@@ -139,6 +150,8 @@ class QuestionSession:
         self.defaults = dict(config.DEFAULT_GEN_PARAMS if defaults is None else defaults)
         self.records: list[CallRecord] = []
         self.calls_used = 0
+        self.last_reasoning: str | None = None      # 마지막 chat()의 message.reasoning (없으면 None)
+        self.last_finish_reason: str | None = None  # 마지막 chat()의 finish_reason (없으면 None)
 
     @property
     def remaining(self) -> int:
@@ -162,6 +175,7 @@ class QuestionSession:
             raise ValueError("n>1 금지: 여러 샘플이 필요하면 chat()을 여러 번 호출하세요 (호출 수에 포함).")
 
         self.calls_used += 1
+        self.last_reasoning = self.last_finish_reason = None
         t0 = time.perf_counter()
         try:
             text, usage = self.backend.complete(messages, **p)
@@ -169,8 +183,14 @@ class QuestionSession:
             self.records.append(CallRecord(self.question_id, self.calls_used, tag, p, messages, None, None,
                                            round(time.perf_counter() - t0, 3), error=repr(e)))
             raise
+        meta = getattr(self.backend, "last_meta", None)     # MockChat·stub 백엔드에는 없을 수 있음
+        if callable(meta):
+            self.last_reasoning, self.last_finish_reason = meta()
         self.records.append(CallRecord(self.question_id, self.calls_used, tag, p, messages, text, usage,
-                                       round(time.perf_counter() - t0, 3)))
+                                       round(time.perf_counter() - t0, 3),
+                                       finish_reason=self.last_finish_reason,
+                                       reasoning_chars=None if self.last_reasoning is None
+                                       else len(self.last_reasoning)))
         return text
 
 
