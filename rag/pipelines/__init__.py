@@ -9,6 +9,7 @@ from .ewha_prompt_v2 import EwhaPromptV2
 from .ewha_xref import EwhaXref
 from .ewha_xref_v2 import EwhaXrefV2
 from .gen_hybrid_cont import GenHybridCont
+from .final import Final
 
 PIPELINES: dict[str, type[Pipeline]] = {
     cls.name: cls
@@ -22,6 +23,7 @@ PIPELINES: dict[str, type[Pipeline]] = {
         EwhaXref,
         EwhaXrefV2,
         GenHybridCont,
+        Final,
         # MyMethod,   ← 새 파이프라인 등록
     )
 }
