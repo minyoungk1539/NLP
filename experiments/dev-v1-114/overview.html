@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dev v1 · 114점 실행 기록</title>
+<style>
+:root{color-scheme:light;--paper:#f8f6ef;--ink:#182620;--muted:#4a5951;--line:#d8dcd2;--accent:#275640}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,sans-serif}
+main{width:min(960px,calc(100% - 40px));margin:64px auto}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(32px,6vw,58px);line-height:1.15;letter-spacing:-.06em;margin:10px 0 16px}
+h2{font-size:24px;margin-bottom:14px;letter-spacing:-.04em}
+h3{font-size:18px}
+.date,.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.scores{grid-template-columns:repeat(3,minmax(0,1fr));margin:30px 0 0}
+.card,details{background:#fffdf7;border:1px solid var(--line);border-radius:14px;padding:19px 22px}
+.primary{background:#234534;color:#fff}
+.score{display:block;font-size:clamp(27px,5vw,42px);line-height:1.2;letter-spacing:-.05em;font-weight:750}
+section{margin-top:34px}
+ol{margin:10px 0 0;padding-left:22px}
+li+li{margin-top:6px}
+code{font-size:.9em;overflow-wrap:anywhere}
+details+details{margin-top:10px}
+summary{cursor:pointer;font-weight:700}
+details p{margin-top:8px}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+a{color:var(--accent);text-underline-offset:3px}
+nav a{display:inline-block;padding:8px 14px;border:1px solid var(--accent);border-radius:8px}
+nav a:first-child{background:var(--accent);color:#fff}
+@media(max-width:600px){main{margin:32px auto}.grid{grid-template-columns:1fr}.scores{grid-template-columns:repeat(2,minmax(0,1fr))}.primary{grid-column:1/-1}.card{padding:13px 15px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="date"><time datetime="2026-11-27">2026년 11월 27일</time> · Dev v1</p>
+<h1>114점을 만든 RAG 파이프라인</h1>
+<p>외부 문제의 <strong>Raw-none + Dense</strong>와 학칙 문제의 <strong>Q1 Hybrid</strong> 결과를 합산했다. 두 분기는 같은 B-low 풀이·복구 규칙을 사용했다.</p>
+<div class="grid scores">
+<div class="card primary">전체 <strong class="score">114/135</strong>84.44%</div>
+<div class="card">외부 <strong class="score">68/88</strong>2-C-1 · Raw-none + Dense</div>
+<div class="card">학칙 <strong class="score">46/47</strong>2-B-3-B · Q1 Hybrid</div>
+</div>
+<nav aria-label="원본 자료">
+<a href="pipeline.html">상세 파이프라인</a>
+<a href="README.md">공유 폴더 안내</a>
+</nav>
+</header>
+<section>
+<h2>라우팅과 검색</h2>
+<p class="muted">질문과 전체 선택지에 한글이나 ‘Ewha’가 있거나, 학칙 검색 Top-1 cosine이 0.50 이상이면 학칙으로 분기한다.</p>
+<div class="grid" style="margin-top:14px">
+<article class="card"><h3>외부 · Corpus v1</h3><ol>
+<li><code>none</code> 호출로 필요한 정보와 검색 질의를 생성한다.</li>
+<li>Python이 질의를 추출해 임베딩하고 Dense 상위 5개 청크를 가져온다.</li>
+<li>문제·선택지·청크를 공통 풀이 단계에 전달한다.</li>
+</ol></article>
+<article class="card"><h3>학칙 · Q1 Hybrid</h3><ol>
+<li>질문과 전체 선택지(Q1)의 저장 벡터를 사용한다.</li>
+<li>Dense Top50과 BM25 Top50을 RRF로 결합해 상위 5개 청크를 고른다.</li>
+<li>문제·선택지·청크를 공통 풀이 단계에 전달한다.</li>
+</ol></article>
+</div>
+</section>
+<section>
+<h2>공통 풀이·복구</h2>
+<div class="card"><ol>
+<li><code>low</code>로 풀고 출력 본문에서 허용된 답안 글자를 추출한다. 추출에 성공하면 종료한다.</li>
+<li>답이 없고 <code>finish_reason=length</code>인 경우에만 이전 내부 추론과 출력 본문을 붙여 <code>none</code>으로 한 번 강제 답변을 요청한다.</li>
+<li>API 오류나 정상 종료 후 답 추출 실패는 풀이 단계에서 실패로 기록한다.</li>
+</ol><p class="muted" style="margin-top:12px">Solar Mini 4 · temperature 0 · 호출당 최대 4,096토큰</p></div>
+</section>
+<section>
+<h2>원본 확인 범위</h2>
+<details><summary>호출 수와 학칙 재사용</summary><p>외부는 분석 88회, 최초 풀이 88회, 복구 29회로 총 205회였다. 학칙은 최초 풀이 44회와 복구 2회를 새로 실행했고, 3문항은 동일 입력의 기존 B-low 기록을 재사용했다. </p></details>
+<details><summary>프롬프트와 코드 출처</summary><p>실제 메시지와 설정은 원본 호출 로그에서 확인했다. 당시 실행 파일의 커밋이나 해시는 확인되지 않아, 동봉 코드는 출처를 표시한 참고본이다. 프롬프트 템플릿은 상세 페이지에서 볼 수 있다.</p></details>
+</section>
+</main>
+</body>
+</html>
