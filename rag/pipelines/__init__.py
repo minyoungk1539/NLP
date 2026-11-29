@@ -12,6 +12,7 @@ from .gen_wiki_v2 import GenWikiV2
 from .gen_hybrid_law import GenHybridLaw
 from .gen_hybrid_law_force import GenHybridLawForce
 from .gen_hybrid_cont import GenHybridCont
+from .gen_hybrid_chain import GenHybridChain
 
 PIPELINES: dict[str, type[Pipeline]] = {
     cls.name: cls
@@ -28,6 +29,7 @@ PIPELINES: dict[str, type[Pipeline]] = {
         GenHybridLaw,
         GenHybridLawForce,
         GenHybridCont,
+        GenHybridChain,
         # MyMethod,   ← 새 파이프라인 등록
     )
 }
