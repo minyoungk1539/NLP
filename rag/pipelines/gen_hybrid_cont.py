@@ -1,6 +1,6 @@
 """gen_hybrid_cont: gen_hybrid에서 잘린 reasoning을 버리지 않고 이어받는 변형.
 
-probe_reasoning.py로 보니 Solar는 추론 내용을 message.reasoning에 돌려주고, 4096 토큰을 추론에 다 쓰면
+probe_reasoning.py(ahyoung/archive)로 보니 Solar는 추론 내용을 message.reasoning에 돌려주고, 4096 토큰을 추론에 다 쓰면
 content가 비고 finish_reason=length가 된다 (law100에서 72–83%가 이렇게 plain으로 넘어감).
 
   1차 reason : gen_hybrid와 똑같은 추론 호출 (SYSTEM_GENERAL + BRIEF_THINKING, low, 4096, temp 0). 답이 나오면 끝.

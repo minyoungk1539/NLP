@@ -8,9 +8,6 @@ from .ewha_prompt import EwhaPrompt
 from .ewha_prompt_v2 import EwhaPromptV2
 from .ewha_xref import EwhaXref
 from .ewha_xref_v2 import EwhaXrefV2
-from .gen_wiki_v2 import GenWikiV2
-from .gen_hybrid_law import GenHybridLaw
-from .gen_hybrid_law_force import GenHybridLawForce
 from .gen_hybrid_cont import GenHybridCont
 
 PIPELINES: dict[str, type[Pipeline]] = {
@@ -24,9 +21,6 @@ PIPELINES: dict[str, type[Pipeline]] = {
         EwhaPromptV2,
         EwhaXref,
         EwhaXrefV2,
-        GenWikiV2,
-        GenHybridLaw,
-        GenHybridLawForce,
         GenHybridCont,
         # MyMethod,   ← 새 파이프라인 등록
     )
