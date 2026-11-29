@@ -36,7 +36,7 @@ from rag.parser import load_questions  # noqa: E402
 from rag.pipelines import PIPELINES, Prediction  # noqa: E402
 from rag.scoring import format_summary, parse_pages, summarize  # noqa: E402
 
-DEFAULT_PIPELINE = "v9_med_vote3"      # exp/v9-best 브랜치: 현재 최고 설정 (main은 rag_baseline)
+DEFAULT_PIPELINE = "v9_med_vote3"      # taehee/v9 브랜치: 현재 최고 설정 (main은 rag_baseline)
 
 for stream in (sys.stdout, sys.stderr):          # Windows 콘솔(cp949)에서 한글·기호 깨짐 방지
     try:

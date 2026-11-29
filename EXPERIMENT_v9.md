@@ -1,6 +1,6 @@
 # v9: 현재 최고 설정 (추론 medium + MMLU 다수결 3표)
 
-이 브랜치(`exp/v9-best`)는 `main` 위에 v9 실행에 필요한 코드, 인덱스, 평가 문항만 더한 것이다.
+이 브랜치(`taehee/v9`)는 `main` 위에 v9 실행에 필요한 코드, 인덱스, 평가 문항만 더한 것이다.
 `main`과 달리 `run.py`의 `DEFAULT_PIPELINE`이 `v9_med_vote3`로 되어 있다.
 
 ## v9가 하는 일
