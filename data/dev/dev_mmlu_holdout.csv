@@ -1,0 +1,1653 @@
+question_id,prompts,answers,domain,subject,qtype,gold_ref,gold_page,source,note
+H-LAW-01366,"QUESTION1) The Farstate Department of Wealth Equality is a state agency dedicated to taking from the rich to give to the poor. The head of the department has promulgated the following hiring rule: ""Because the rich are the source of all problems of society and cannot understand the plight of the poor, anyone who has a net worth over $10,000.00 is ineligible for employment with this department."" Immediately, 25 employees in the department are fired due to their net worth above the designated level. They sue the state. Which of the following is the correct analysis and conclusion?
+(A) The action is not deemed done by a state actor because wealth redistribution is not an essential government function.
+(B) The action is unconstitutional because it violates the employees' right to equal protection.
+(C) The rule is not discriminatory because it applies to all employees, regardless of their wealth.
+(D) The action is constitutional because the rule is rationally related to the department's purpose.
+(E) Wealth is a quasi-suspect class, so the rule must promulgate an important governmental purpose. Eliminating poverty is important, so the rule meets this level of scrutiny.
+(F) The employees would likely prevail because the rule is not narrowly tailored to achieve a compelling governmental interest.
+(G) The action is arbitrary and capricious, so it is unconstitutional under the strict scrutiny standard.
+(H) The rule is valid because the department has a legitimate interest in ensuring its employees understand the plight of the poor.
+(I) The employees would not likely prevail because they were not deprived of a protected liberty interest.
+(J) The right to public employment is a protected property interest and the employees would likely prevail because of lack of procedural due process.",(J),mmlu,law,knowledge,,,MMLU-Pro test qid=1366 (ori_mmlu-professional_law),holdout
+H-LAW-01548,"QUESTION2) Two weeks before an election, a local newspaper published an article implying that one of the mayoral candidates was a thief. The candidate subsequently lost the election and sued the newspaper for defamation. The newspaper defended on the grounds of truth. At trial, the candidate took the stand and testified that he was not a thief. Thereafter, the newspaper called a witness to testify that three years ago the candidate committed a larceny while employed at his former job. Upon objection by the candidate's attorney, the witness's testimony should be
+(A) excluded, as it can potentially bias the jury.
+(B) excluded, because it is hearsay evidence.
+(C) admitted, as it supports the newspaper's defense of truth.
+(D) excluded, because it is improper character evidence.
+(E) admitted as relevant evidence of the candidate's character as a thief.
+(F) excluded, because the act was committed too long ago to be relevant.
+(G) admitted as probative evidence of the candidate's character for veracity.
+(H) admitted, as it is relevant to the candidate's credibility.
+(I) admitted, but only if the witness can provide conclusive proof of the larceny.
+(J) excluded, because bad acts may not be proved by extrinsic evidence.",(E),mmlu,law,knowledge,,,MMLU-Pro test qid=1548 (ori_mmlu-professional_law),holdout
+H-LAW-01489,"QUESTION3) In which of the following the idea of ‘natural law’ first appeared
+(A) French Revolution
+(B) American War of Independence
+(C) Roman Law
+(D) Greek Thinking",(D),mmlu,law,knowledge,,,MMLU-Pro test qid=1489 (ori_mmlu-jurisprudence),holdout
+H-LAW-01691,"QUESTION4) A riot broke out in a city, and many shops had been looted and some had been burned during the riots. Goods of all kinds were in piles or strewn about the sidewalk. During the riot, a defendant was walking along the street when he paused in front of an appliance store. He picked up a portable television set that was lying on the sidewalk and started to walk off quickly. A police officer who was standing in front of the shop rushed after the defendant and arrested him. The defendant, an indigent, was charged with grand larceny, a felony carrying the maximum penalty of seven months imprisonment and a S 1,000 fine. At his arraignment, the judge advised the defendant of his right to have counsel appointed for him. The defendant, however, told the judge that he wanted to represent himself and waive his right to a jury trial. The judge then questioned the defendant at length about his demands. The defendant indicated that he had no previous legal experience. He told the judge that the reason he didn't want a court-appointed attorney to represent him was because he didn't trust lawyers. The judge did not find the defendant's reasons for representing himself to be persuasive and appointed an attorney to represent him. Thereafter, an attorney was appointed by the court to represent the defendant. The attorney told the court that the defendant wanted a non-jury trial. However, at the prosecution's request, the court impaneled a jury. The defendant was subsequently convicted by the jury and sentenced to six months imprisonment. In addition, the defendant was ordered to reimburse the state $450 to cover the cost of his attorney. This reimbursement order was made pursuant to a relevant statute in effect at the time of the defendant's arrest. The defendant appeals both the conviction and the reimbursement order. The appellate court should
+(A) reverse the conviction because he was denied the right to a non-jury trial, but not the reimbursement order.
+(B) reverse the conviction because the defendant was not informed of the consequences of waiving his right to a jury trial, but affirm the reimbursement order.
+(C) reverse both the conviction and the reimbursement order because the defendant was not properly informed of his rights.
+(D) reverse the reimbursement order because it exceeds the maximum fine for grand larceny, but affirm the conviction.
+(E) affirm both the conviction and the reimbursement order.
+(F) affirm the reimbursement order, but not the conviction.
+(G) affirm the conviction because the defendant was provided with an attorney, but reverse the reimbursement order.
+(H) affirm the conviction, but not the reimbursement order.
+(I) reverse the conviction because the defendant was not allowed to represent himself, but affirm the reimbursement order.
+(J) reverse both the conviction and the reimbursement order because the defendant was denied the right to represent himself.",(J),mmlu,law,knowledge,,,MMLU-Pro test qid=1691 (ori_mmlu-professional_law),holdout
+H-LAW-01868,"QUESTION5) Late one evening a man was driving home from his job as a security guard at a jewefry store. As the man approached a railroad crossing he noticed that the barriers to the crossing were open. The man cautiously looked both ways for any train. Assuming that no train was coming, he proceeded across the railroad tracks. Suddenly, an oncoming train struck the man's car, completely demolishing it. The man was dead on arrival at the local hospital. Unknown to the man, the railroad crossing guard, in a drunken stupor, had fallen asleep at the barrier controls. He failed to see or hear the signals from the oncoming train that struck and killed the man. The railroad company was well aware of the crossing guard's alcoholism, but continued to employ him. However, two weeks after the accident occurred, the railroad company fired the crossing guard. The executor of the man's estate institutes a wrongful death action against the railroad company. During the trial, the attorney for the man's estate offered into proof the fact that the defendant railroad company dismissed the crossing guard shortly after the accident. Upon objection by the railroad company's attorney, the court should
+(A) overrule the objection, as the employee's dismissal was an admission that the railroad company was aware of the crossing guard's chronic alcoholism.
+(B) sustain the objection, as the dismissal is irrelevant to the case at hand.
+(C) sustain the objection, as evidence of subsequent remedial repairs is inadmissible.
+(D) overrule the objection, as the dismissal is direct evidence of negligence.
+(E) overrule the objection, as an adoptive admission by conduct.
+(F) overrule the objection, as the dismissal is evidence of the railroad company's knowledge of the guard's incompetence.
+(G) sustain the objection, as the dismissal could unduly influence the jury.
+(H) sustain the objection, because the probative value of the evidence would be outweighed by its prejudicial effect.
+(I) overrule the objection, as the dismissal is circumstantial evidence of negligence.
+(J) sustain the objection, as the dismissal could be seen as an admission of guilt.",(C),mmlu,law,knowledge,,,MMLU-Pro test qid=1868 (ori_mmlu-professional_law),holdout
+H-LAW-01356,"QUESTION6) A man claims to have inherited property from a wealthy businessman. The man's birth certificate shows that he was born out of wedlock. The record of a proceeding for a support order shows that the businessman was adjudged to be father of the man. However, the man can establish his status as heir of the businessman only if he was legitimated by the marriage of his mother and the businessman subsequent to his birth. Thus, the man must prove that this marriage occurred. The man's attorney has not been able to discover any marriage license or certificate. However, the attorney does have a photograph that shows a couple dressed in wedding clothes. The scene is the front of a church. Bystanders are seen to be throwing rice at the couple and they seem to be responding by smiling and bowing down. The attorney was given the photograph by the man. He found it in his mother's effects following her death. The man believes that the bride in the picture is his mother. He cannot identify the groom. The attorney was informed by a former acquaintance of the businessman who has seen the snapshot that he thinks the groom is the businessman. If the attorney seeks to introduce the photograph as proof that the mother and the businessman were married, the trial judge should rule the photograph
+(A) inadmissible as not the best evidence.
+(B) admissible, only if a witness verifies that it is a correct and accurate representation of the relevant facts.
+(C) inadmissible as non-verbal hearsay not within any recognized exception.
+(D) admissible, only if a former acquaintance of the businessman can identify the groom in the photograph.
+(E) inadmissible, as it does not provide conclusive evidence of a marriage.
+(F) admissible, only if the man can provide additional evidence supporting his claim that the woman in the picture is his mother.
+(G) admissible, only if the photographer is available to testify concerning the circumstances under which the photograph was taken.
+(H) admissible, only if the church where the photograph was taken confirms it was the venue for the mother and the businessman's wedding.
+(I) inadmissible, as the photograph could be misinterpreted or manipulated.
+(J) admissible, only if the man can positively identify the groom as the businessman.",(B),mmlu,law,knowledge,,,MMLU-Pro test qid=1356 (ori_mmlu-professional_law),holdout
+H-LAW-01934,"QUESTION7) A state statute provides: ""Whenever a person knows or should know that he (or she) is being arrested by a police officer, it is the duty of such person to refrain from using force or any weapon in resisting arrest. "" Violation of the statute is made punishable by fine and/or imprisonment. One morning, there was a bank robbery in the state. That afternoon, a police officer arrested a suspect who he believed was involved in the crime. However, the police officer and the suspect have given different accounts concerning what happened next. According to the police officer, after the suspect was apprehended, he resisted arrest and hit the police officer in the mouth with his fist. The police officer, who was momentarily stunned, pulled out his nightstick and struck the suspect over the head with it. On the other hand, the suspect claimed that after he was arrested, he cursed at the policeman, whereupon the police officer began hitting the suspect with his nightstick. To avoid being hit again, the suspect hit the police officer with his fist, knocking him down. The suspect was charged with assault. The suspect should be found
+(A) not guilty, if the arrest was unlawful without probable cause and the jury believes the suspect's account.
+(B) not guilty, if the arrest was lawful, provided that the jury believes the suspect's account.
+(C) guilty, if the arrest was lawful, regardless which account the jury believes.
+(D) guilty, if the arrest was unlawful, regardless which account the jury believes.",(B),mmlu,law,knowledge,,,MMLU-Pro test qid=1934 (ori_mmlu-professional_law),holdout
+H-LAW-01014,"QUESTION8) An orange grove and a vineyard are adjoining tracts of land located in a county. In 2006, a farmer purchased the orange grove, a 10-acre tract, in fee simple absolute. The vineyard, a 20-acre tract situated to the north of the orange grove, was owned by a rancher in fee simple absolute. A remote predecessor of the farmer had granted to a shepherd a way for egress and ingress across the orange grove under such terms and circumstances that an easement appurtenant to the vineyard was created. This right-of-way was executed by deed and properly recorded. The shepherd, however, never made any actual use of the right-of-way. In 2010, the rancher conveyed the vineyard to the farmer. The next year, the farmer conveyed the vineyard by deed to an investor for a consideration of $200,000, receipt of which was acknowledged. Neither the rancher farmer deed nor the farmer  investor deed contained any reference to the easement for right-of-way. The investor has now claimed that she has a right-of-way across the orange grove. The farmer, on the other hand, has informed the investor that no such easement exists. Assume that the orange grove abuts a public highway. The only access to that public highway for the vineyard is across the orange grove. If the investor initiates an appropriate action to determine her right to use the right-of-way across the orange grove, she should
+(A) prevail, because once an easement is properly recorded, it remains in effect ad finem until expressly released.
+(B) prevail, because the farmer was aware of the easement when he purchased the vineyard.
+(C) not prevail, because any easements were extinguished by merger when the farmer acquired a fee simple in the vineyard.
+(D) prevail, because the vineyard has no other access to the public highway.
+(E) not prevail, because the easement was never actually used by the shepherd.
+(F) prevail, because an easement by implication arose from the farmer's conveyance to the investor.
+(G) prevail, because the right-of-way was granted by a remote predecessor and not the farmer.
+(H) not prevail, because the farmer has the right to revoke the easement at any time.
+(I) not prevail, because the deed of conveyance from the farmer to the investor failed to contain any mention of the right-of-way.
+(J) not prevail, because the right-of-way was not included in the farmer-investor deed.",(F),mmlu,law,knowledge,,,MMLU-Pro test qid=1014 (ori_mmlu-professional_law),holdout
+H-LAW-01645,"QUESTION9) Before the close of evidence in a federal negligence trial, the defendant submitted a proposed jury instruction on contributory negligence. Before instructing the jury, the judge informed the parties of the instructions she would give, which did not include the defendant's contributory negligence instruction or any instruction on contributory negligence. Neither party objected, either then or after the judge had given the instructions. The jury after the judge had given the instructions. The jury returned a verdict for the plaintiff, and the judge entered judgment on the verdict. The defendant would like to appeal the verdict on the ground that the judge should have instructed the jury on contributory negligence. Has the defendant preserved the issue for appeal?
+(A) Yes, because the judge's failure to give the defendant's contributory negligence instruction amounted to a ruling on the instruction.
+(B) Yes, because the defendant's proposed instruction was a valid point of appeal.
+(C) No, because the defendant did not raise the issue of contributory negligence during the trial.
+(D) Yes, because the defendant submitted a proposed instruction on contributory negligence.
+(E) No, because the defendant did not reiterate the need for the instruction after it was not included.
+(F) Yes, because the judge did not give an instruction on contributory negligence.
+(G) Yes, because the defendant's proposed instruction was ignored by the judge.
+(H) No, because the defendant failed to object after the judge informed the parties of the instructions she would give.",(H),mmlu,law,knowledge,,,MMLU-Pro test qid=1645 (ori_mmlu-professional_law),holdout
+H-LAW-01591,"QUESTION10) On September 15, a card shop sent the following fax to a printing company: ""Please deliver 100 dozen assorted Christmas cards, delivery by November 1. ""On October 10, the printing company shipped 100 dozen assorted Thanksgiving cards to the card shop, which were received on October 12. The following day, the card shop sent the following fax to the printing company: ""Be advised that your shipment is rejected. Order stipulated Christmas cards, not Thanksgiving cards. ""On October 15, the printing company sent the following fax to the card shop: ""Will ship 100 dozen assorted Christmas cards by November 1. Please ship the Thanksgiving cards back to our warehouse and bill us for the shipping charges. "" This fax was received by the card shop, but the card shop did not respond to it or ship the Thanksgiving cards back to the printing company. On October 25, the printing company attempted to deliver 100 dozen assorted Christmas cards to the card shop, but the latter refused to accept. Did the card shop properly reject the October 25 delivery?
+(A) No, because the card shop did not explicitly agree to the modified offer from the printing company.
+(B) No, because the printing company cured the October 10 defective shipment by its tender of conforming goods on October 25.
+(C) Yes, because the printing company's shipping of the Thanksgiving cards on October 10 constituted a present breach of contract.
+(D) Yes, because the card shop was not obligated to accept the second shipment of Christmas cards.
+(E) No, because under the UCC a contract for the sale of goods can be modified without consideration.
+(F) Yes, because the printing company did not deliver the correct order initially as requested by the card shop.
+(G) Yes, because the card shop had already rejected the initial shipment of Thanksgiving cards.
+(H) Yes, because the printing company's shipping of the Thanksgiving cards on October 10 constituted an anticipatory breach.
+(I) No, because the card shop did not return the Thanksgiving cards as requested by the printing company.",(B),mmlu,law,knowledge,,,MMLU-Pro test qid=1591 (ori_mmlu-professional_law),holdout
+H-LAW-01408,"QUESTION11) A husband and his passenger were killed in an auto collision involving a defendant. The husband's wife now brings an action to recover damages for loss of society and companionship. The wife testified that she and her husband had a close relationship and that they were happily married for over 15 years. Then on cross-examination, defendant's counsel asked her if she ""was aware of the affair that her husband was having with his passenger?""The wife's attorney immediately objected to this question. The judge should rule that the question is
+(A) objectionable, because it is irrelevant to the case at hand.
+(B) unobjectionable, because it could potentially influence the jury's perception of the wife's claim.
+(C) objectionable, because it could be seen as an attempt to tarnish the reputation of the deceased.
+(D) objectionable, because it was highly prejudicial.
+(E) unobjectionable, because it was relevant on the issue of negligence.
+(F) unobjectionable, because plaintiff's knowledge of such an affair was probative of the value to be placed on her loss.
+(G) objectionable, because the question is beyond the scope of direct examination.
+(H) objectionable, because it infringes on the privacy of the deceased.
+(I) unobjectionable, because it provides a potential motive for the accident.",(F),mmlu,law,knowledge,,,MMLU-Pro test qid=1408 (ori_mmlu-professional_law),holdout
+H-LAW-00922,"QUESTION12) The most likely contract to be classified under the Uniform Commercial Code (UCC) is a contract for
+(A) The purchase of a commercial property building.
+(B) A contract for hiring a live-in nanny.
+(C) The purchase of stocks and bonds.
+(D) Crops and timber to be severed from the property next summer.
+(E) A common carrier delivering a new computer.
+(F) The lease of a residential property.
+(G) The sale of a personal vehicle.
+(H) The sale of an intangible asset.
+(I) The contract for a home renovation.
+(J) A contract for personal services.",(D),mmlu,law,knowledge,,,MMLU-Pro test qid=922 (ori_mmlu-professional_law),holdout
+H-LAW-00901,"QUESTION13) Arrests may occasionally be made without a warrant. Which of the following is not one of those circumstances?
+(A) An officer may arrest for a misdemeanor that is not a breach of peace and committed out of arresting party's presence.
+(B) An officer must have probable cause that a felony has occurred and that the arrested person committed it.
+(C) An officer may arrest for a misdemeanor committed in their presence without any evidence.
+(D) An officer may arrest a person if they are suspected of committing a misdemeanor that has not yet occurred.
+(E) An officer may arrest a person if they have committed a felony, regardless of the officer's presence during the crime.
+(F) An officer may arrest if he suspects a person will commit a felony in the future.
+(G) A misdemeanor has occurred, and an officer must believe that the person he has arrested committed it.
+(H) An officer may arrest for a misdemeanor that is a breach of peace and committed in arresting party's presence.
+(I) An officer may arrest a person based on a tip from an unverified source.
+(J) An officer may arrest for a felony committed in his presence.",(G),mmlu,law,knowledge,,,MMLU-Pro test qid=901 (ori_mmlu-professional_law),holdout
+H-LAW-01197,"QUESTION14) After a severe thunderstorm had struck the area, a homeowner discovered that her roof had suffered extensive damage. She telephoned a roofer to inquire about having the necessary repairs done to her roof. The roofer agreed to finish the work within 30 days, and the homeowner promised to pay$10,000. Which of the following statements is most accurate?
+(A) The contract would be unenforceable, because it was not written and signed by both parties.
+(B) The performance of the roofer would be a constructive condition precedent to the performance by the homeowner.
+(C) The performance by the homeowner would be an implied condition subsequent to the performance by the roofer.
+(D) The performance by the homeowner would be a constructive condition precedent to the performance by the roofer.
+(E) The performances of the homeowner and the roofer would be constructive concurrent conditions.
+(F) The contract would be unenforceable, because it was oral.
+(G) The performance of the roofer would be an implied condition subsequent to the performance by the homeowner.
+(H) The performances of the homeowner and the roofer would be independent conditions.
+(I) The performances of the homeowner and the roofer would be express concurrent conditions.",(B),mmlu,law,knowledge,,,MMLU-Pro test qid=1197 (ori_mmlu-professional_law),holdout
+H-LAW-00924,"QUESTION15) The President and sole stockholder of a small business negotiated to sell the business to an individual investor. The parties met and signed a ""Letter Agreement"", which set forth the price, down payment amount, financing terms, the assets to be included, and a host of other pertinent details. The final closing date was not stated, but the purchasers left a down payment of $20,000 with the seller. The letter stated that the terms comprised their essential agreement, but that a formal document would be drafted by the parties' attorneys. Before that happened, the seller returned the check and refused to perform. The investor brought an equity action for specific performance to compel the sale. The equity court ruled that there was a complete and binding contract that must be specifically performed. Will the appellate court likely affirm the lower court's decision?
+(A) Yes, because the seller accepted the down payment, indicating acceptance of the agreement.
+(B) No, because this type of letter is basically a ""gentlemen's agreement"" that is not intended to be legally binding.
+(C) No, because the seller has the right to refuse the sale at any time before the final contract is signed.
+(D) Yes, because a letter of intent is legally binding if it sets forth the price, describes the business and is signed by both parties.
+(E) No, because the terms of the agreement were not finalized by the parties' attorneys.
+(F) No, because a letter agreement is not a legally binding document.
+(G) Yes, because the letter agreement contained all the necessary details for the sale.
+(H) No, because closing date was left out and the attorneys were supposed to compose the final contract with all of the remaining details put in.
+(I) Yes, because the buyer left a down payment, signifying their intention to follow through with the purchase.
+(J) Yes, because where the letter contains all of the essential terms required for a contract, it will be enforced as a contract.",(J),mmlu,law,knowledge,,,MMLU-Pro test qid=924 (ori_mmlu-professional_law),holdout
+H-LAW-01524,"QUESTION16) New York State has a criminal statute making it illegal to knowingly interfere with the operation of government with malicious intent. Corry is a computer hacker, who shut down the New York government's website by infecting it with a virus. The virus entered the electronic mail of users and mailed itself to every address listed in each user's e-mail address book every two hours. The website was crippled for the last week of January. The state passed a law in February clarifying that knowingly infecting the state's internet server with a computer virus met the definition of interference in the statute. During the subsequent criminal trial against Corry in March, the state asked for a jury instruction based on the statutory computer virus clarification. The defense objects to the instruction. How should the state court judge rule?
+(A) Admit the instruction, as a bill of attainder.
+(B) Reject the instruction, as it attempts to apply the law retroactively.
+(C) Admit the instruction, as it provides clarity on the existing law.
+(D) Reject the instruction, as it is irrelevant to the case.
+(E) Admit the instruction, as it is a valid interpretation of the law.
+(F) Reject the instruction, based on ex post facto.
+(G) Reject the instruction as a violation of due process.
+(H) Reject the instruction, as it is not a valid interpretation of the law.
+(I) Admit the instruction, because the law was passed before the prosecution was initiated.
+(J) Admit the instruction, as it is a necessary update to the law.",(F),mmlu,law,knowledge,,,MMLU-Pro test qid=1524 (ori_mmlu-professional_law),holdout
+H-LAW-01446,"QUESTION17) Question 13. A buyer sent a signed letter to a seller that stated: ""Ship 100 boxes of nails at $3 per box, the price quoted in your circular."" The seller mailed the buyer a signed form acknowledgment that agreed to the buyer's terms and stated on the reverse side: ""Disputes regarding quality shall be arbitrated."" The buyer did not reply to the seller's acknowledgment, and the seller shipped the nails. When the buyer received the nails, it found their quality to be unsatisfactory and sued the seller for breach of warranty. The seller has asked an attorney whether the parties' contract requires arbitration of the buyer's claim. What is the best advice the attorney can provide?
+(A) A contract was formed when the buyer received the nails, but the arbitration term is not valid as it was not explicitly agreed upon by the buyer.
+(B) A contract was formed pursuant to conduct when the buyer received the nails, and a court would exclude the arbitration provision from the contract.
+(C) A contract was formed when the seller mailed its acknowledgment, and the arbitration term must be accepted by the buyer because it was included in the acknowledgment.
+(D) No contract exists, because the arbitration term in the seller's acknowledgment was a new term that was not in the original agreement.
+(E) No contract exists, because the arbitration term in the seller's acknowledgment created a counteroffer that the buyer never accepted.
+(F) A contract was formed when the buyer sent the letter, and the arbitration term is not valid because the buyer didn't agree to it.
+(G) A contract was formed when the seller mailed its acknowledgment, and the court must decide whether the arbitration term should be excluded as a material alteration of the contract.
+(H) A contract was formed when the seller mailed its acknowledgment, and the arbitration term automatically became part of the contract because the buyer didn't object.
+(I) A contract was formed when the seller mailed its acknowledgment, and the arbitration term became part of the contract. arbitration term became part of the contract.
+(J) No contract exists, because the buyer didn't respond to the seller's acknowledgment.",(G),mmlu,law,knowledge,,,MMLU-Pro test qid=1446 (ori_mmlu-professional_law),holdout
+H-LAW-01301,"QUESTION18) A developer wished to build an apartment house in a local city. He raised $1 million from various sources to fund the project. After searching for a vacant lot that would be sufficient for development, the developer concluded that there was not a suitable vacant lot available. Reluctantly, the developer concluded that he would have to purchase a developed lot, have the existing structures removed, and then build the apartment house. The developer was reluctant to do this, because he had not budgeted for the additional cost of buying a developed property and removing the development. After a search for an appropriate parcel, the developer purchased a large lot, developed with a single-story residential home, for $200,000. He then spent $50,000 having the residential home removed from the lot. Knowing that it would cost approximately $850,000 to build the apartment house, the developer realized he would need to raise another $100,000. He approached an investor about lending him $100,000. The investor was apprehensive about the project because the developer had not yet lined up a construction firm to build the apartment house. As a result, the parties signed the following written agreement:""The investor promises to lend to the developer $100,000 at 5 percent interest within 30 days, provided the developer contracts with a construction company to build the apartment house for no more than $850,000. Loan to be repaid at the rate of $1,000 per month, starting one month after the completion of the apartment house. The loan is to be secured by a mortgage on the property. ""The developer then contracted with a construction company to build the apartment for $800,000. After the contract was signed and construction had begun, the developer asked the investor when he would be receiving the $100,000 the investor promised to lend him. The investor replied, ""I've changed my mind. I think this is too risky an investment. I'm not going to lend you the money. ""In an appropriate action to secure specific performance of the investor's promise to lend him the $100,000, the developer will
+(A) win, because there is a memorandum that satisfies the Statute of Frauds.
+(B) win, because land is unique, making the legal remedy inadequate.
+(C) lose, because the developer's only remedy is for damages.
+(D) lose, because the developer cannot show detrimental reliance.",(C),mmlu,law,knowledge,,,MMLU-Pro test qid=1301 (ori_mmlu-professional_law),holdout
+H-LAW-01092,"QUESTION19) During a federal grand jury investigation into money laundering, a man's business and tax records were subpoenaed by the government. The man invokes his Fifth Amendment privilege against self- incrimination to prevent production of the records in his possession. The court would most likely
+(A) permit the man to exercise his Fifth Amendment privilege, since such records may have the same incriminating effect as testimony.
+(B) allow the man to avoid producing the records if he pleads guilty
+(C) require the man to submit a written statement instead of producing the records
+(D) suppress the records because they were obtained without a search warrant
+(E) dismiss the case because the man invoked his Fifth Amendment rights
+(F) admit the records under the business records exception to the hearsay rule.
+(G) compel production of the records, because the Fifth Amendment is inapplicable.
+(H) order a preliminary hearing to determine if the man has grounds to invoke the Fifth Amendment.
+(I) reject the records because they are irrelevant to the case
+(J) order a recess to allow the man time to consult with his attorney about the Fifth Amendment",(G),mmlu,law,knowledge,,,MMLU-Pro test qid=1092 (ori_mmlu-professional_law),holdout
+H-LAW-01047,"QUESTION20) An avowed corrimunist was elected vice president of a union. A senator, in his investigation of communist infiltration of national labor unions, found a provision in a statute passed by Congress, which makes it a crime for a member of the communist party to act as an official of a labor union. After a subsequent legislative hearing, the communist is dismissed from his position by the union. Which of the following most accurately summarizes the applicable rule of constitutional law regarding the aforementioned provision of the statute?
+(A) The statutory provision is a violation of the person's Eighth Amendment right against cruel and unusual punishment.
+(B) The statutory provision is a violation of the person's Sixth Amendment right to a fair trial.
+(C) The statutory provision in the act is a form of legislative punishment violative of the Constitution as a bill of attainder.
+(D) Making it a crime for a Communist to hold a union office is a suspect classification, which violates the equal protection clause.
+(E) The statutory prohibition is a reasonable method of discrimination since the benefit to the public outweighs the injury or restrictions that would be inflicted upon the person.
+(F) The statute is valid as it is a reasonable restriction on the First Amendment rights of an individual in the interest of national security.
+(G) The statutory provision is unconstitutional as it violates the person's right to due process under the Fifth Amendment.
+(H) The statutory provision is a form of unconstitutional prior restraint on a person's First Amendment right of free association.
+(I) The statutory prohibition is a valid exercise of Congress' power to regulate interstate commerce.
+(J) The statute is unconstitutional because it infringes upon the individual's right to political affiliation, protected under the First Amendment.",(C),mmlu,law,knowledge,,,MMLU-Pro test qid=1047 (ori_mmlu-professional_law),holdout
+H-LAW-01435,"QUESTION21) A doctor was the owner of 1,500 acres of undeveloped timberland. In September 1989, the doctor executed a warranty deed conveying the timberland property to a dentist in fee simple. The dentist recorded immediately in the Grantor Grantee Index. Then in April 1990, the dentist conveyed the same tract to a buyer in fee simple by warranty deed. The buyer paid full market value and recorded the deed at once in the Grantor Grantee Index. The land in question had never been occupied, fenced, or cleared except that between the years 1986 2010, a mining company, one mile from the property, regularly drove trucks over a cleared path pursuant to a 1986 agreement with the doctor. The agreement, which was duly recorded, provided that ""the parties expressly agree and the doctor promises that the doctor and his successors shall refrain from obstructing the said described pathway across the doctor's land, which the mining company and its successors may perpetually use as a road, in consideration of which the mining company and its successors will pay the sum of $700 per annum. ""In 1990, after the conveyance from the dentist, the buyer informed the mining company that he would no longer honor the 1986 agreement permitting the mining company to use the pathway. The mining company brought an action for specific performance. Judgment should be for
+(A) the buyer, because the mining company's use of the pathway was not a legally binding agreement.
+(B) the mining company, because the possessor of a servient interest would prevail against subsequent owners.
+(C) the mining company, because the agreement gives them perpetual use of the pathway.
+(D) the mining company, because the agreement was duly recorded and thus legally binding.
+(E) the buyer, because the mining company has no legal right to the use of the pathway.
+(F) the buyer, because there was no privity of estate between the buyer and the mining company.
+(G) the buyer, because the agreement was with the original landowner, not the buyer.
+(H) the mining company, because they have paid an annual fee for the use of the pathway.
+(I) the mining company, because their property interest would ""run with the land. ""
+(J) the buyer, because the mining company's interest was extinguished by the subsequent conveyance.",(I),mmlu,law,knowledge,,,MMLU-Pro test qid=1435 (ori_mmlu-professional_law),holdout
+H-LAW-01739,"QUESTION22) A farmer was the fee-simple owner of a tract of land inthe country. The farmer moved to the city in 1986. Aman took possession of the land in 1987 as an adversepossessor and remained on the land from 1987 to 1997;he then left the property to care for his sick mother forone year, returning the following year, 1999. Assume that the statutory period for adverse possession in this state is 20 years. In 2010, the farmer wanted to move back to the tract because he desired to return to the country. Finding the man in possession, the farmer initiated a suit in ejectment against the man. The most probable judicial determination would be
+(A) the farmer would lose, because he had abandoned the property for over 20 years.
+(B) the farmer would win, because the man had not paid property taxes during his occupancy.
+(C) the farmer would lose, because the man's possession was open, hostile, and continuous.
+(D) the farmer would lose, because the man had fulfilled the required statutory period to become an adverse possessor.
+(E) the farmer would win, because the man did not have legal documentation of ownership.
+(F) the farmer would win, because the man had left the property for a year.
+(G) the farmer would win, because the man's possession was not continuous.
+(H) the farmer would lose, because the man was the current resident of the property.
+(I) the farmer would win, because he is the titleholder of record.
+(J) the farmer would lose, because the man had made improvements on the land.",(G),mmlu,law,knowledge,,,MMLU-Pro test qid=1739 (ori_mmlu-professional_law),holdout
+H-LAW-00981,"QUESTION23) A state built a racetrack that was specially designed and constructed for thoroughbred horseracing. State bonds were issued to finance the construction of the racetrack. The bond agreement provided that for the first five years the racetrack was in operation, at least $2 from each admission charge would be used to repay the bond debt. The bond agreement further stipulated that if the proceeds from the admission charges during the first five years were not sufficient to repay the bondholders, then at least $1 from each admission charge for the next five years would be applied to make the necessary bond payments. After the racetrack was built and in operation for two years, the state legislature passed a bill requiring the racetrack to admit all senior citizens over the age of 65 for the discounted admission fee of 50 cents. This law is probably
+(A) unconstitutional, because it denies citizens under the age of 65 the equal protection of the law.
+(B) constitutional, because it supports social welfare by providing discounts to senior citizens.
+(C) unconstitutional, because it discriminates on the basis of age.
+(D) constitutional, because the state has the power to change admission prices.
+(E) unconstitutional, because it violates the rights of the bondholders.
+(F) unconstitutional, because it goes against the state's responsibility to repay bonds.
+(G) constitutional, because the state has the right to regulate commerce within its borders.
+(H) unconstitutional, because it is an ex post facto law.
+(I) unconstitutional, because it impairs the obligation of the bondholders' contract.
+(J) constitutional, because it is a justifiable exercise of the state's police power.",(I),mmlu,law,knowledge,,,MMLU-Pro test qid=981 (ori_mmlu-professional_law),holdout
+H-LAW-01815,"QUESTION24) A state enacts a statute that prohibits ""anyone over60 years of age to run for public office. "" A state senator has been in office for three terms and wishes to seek re-election. The senator, who is 61, brings suit challenging the constitutionality of the state statute. Which of the following best states the burden of persuasion?
+(A) The petitioner must show the statute violates due process by depriving her of the right to be a candidate.
+(B) The state needs to show that the statute is rationally related to a compelling government interest.
+(C) Since a fundamental right is involved, the petitioner must show the regulation is necessary to vindicate a compelling government interest.
+(D) Since no fundamental right is involved, the state must show the age restriction is essential to maintain a legitimate government interest.
+(E) The state must prove that the age restriction is essential to maintain the efficiency of the government.
+(F) The petitioner must show the statute violates the fundamental right of freedom of expression.
+(G) Since no fundamental right is involved, the petitioner must show the age restriction is not rationally related to a legitimate government interest.",(G),mmlu,law,knowledge,,,MMLU-Pro test qid=1815 (ori_mmlu-professional_law),holdout
+H-LAW-01046,"QUESTION25) A hiker was enjoying a journey through a large forest when he was caught in an unexpected blizzard. As it grew dark and the snow continued, he realized he was completely lost. He felt sure that he would freeze to death during the night. When all hope seemed lost, he stumbled across a small cabin. He knocked on the door, but no one answered. He tried to open the door, realized it was not locked, and went inside. In the cabin, he found some food to eat and some blankets that kept him warm through the night. By the next morning, the snow had stopped, and he was able to make his way out of the forest. If the owner of the cabin sues the hiker, seeking to recover damages for the cost of the food and for the use of his cabin, what is the most likely outcome of the case?
+(A) The hiker does not owe anything because he was not aware of the cabin's ownership.
+(B) The hiker must pay for the cost of the food and an additional charge for the inconvenience.
+(C) The hiker must pay for the cost of the food, but nothing else.
+(D) The hiker must pay for the cost of the food, the use of the cabin, and any damage caused.
+(E) The hiker does not owe anything because the importance of his survival outweighs the property interests of the cabin owner.
+(F) The hiker must pay double the cost of the food as a penalty for unauthorized access.
+(G) The hiker must pay for the cost of the food and a fine for trespassing.
+(H) The hiker must pay for the cost of the food and the rental value of the cabin for one night.
+(I) The hiker must pay for the use of the cabin, but nothing else.",(C),mmlu,law,knowledge,,,MMLU-Pro test qid=1046 (ori_mmlu-professional_law),holdout
+H-LAW-01324,"QUESTION26) One evening, a defendant was at a party and offered to sell an ounce of marijuana to a partygoer. The partygoer agreed to purchase the marijuana and gave the defendant $200. In return, the defendant handed the partygoer a bag containing what appeared to be marijuana. At the time of the transaction, the defendant knew that the bag did not contain marijuana but, instead, was oregano. The defendant is guilty for which, if any, of the following crimes?
+(A) Solicitation, attempted sale of narcotics, and false pretenses.
+(B) False pretenses.
+(C) Solicitation and false pretenses.
+(D) Attempted sale of narcotics and false pretenses.
+(E) Attempted sale of narcotics.
+(F) Attempted fraud.
+(G) No crimes, as no actual narcotics were involved.
+(H) Theft by deception.
+(I) Solicitation and attempted sale of narcotics.
+(J) Solicitation, theft by deception, and false pretenses.",(B),mmlu,law,knowledge,,,MMLU-Pro test qid=1324 (ori_mmlu-professional_law),holdout
+H-LAW-01028,"QUESTION27) A newspaper published a story about a U. S. senator having close ties to people suspected of being involved in organized crime. The senator claimed that the allegations in the newspaper story were false, and he brought a defamation action against the newspaper. Which of the following is the most accurate statement with regard to the newspaper's liability?
+(A) The newspaper would be liable regardless of the truth of the allegations due to the damaging nature of the report.
+(B) Because the senator is a public figure, he has the burden of proof to show malice on the part of the newspaper.
+(C) The newspaper would not be liable if it can prove the story was based on credible sources.
+(D) The newspaper would not be liable because, under the First Amendment's freedom of the press, the newspaper was privileged to publish the story.
+(E) The senator must prove that the newspaper had a personal vendetta against him to hold the newspaper liable.
+(F) A qualified privilege of fair comment existed because the newspaper was reporting on a matter of public interest.
+(G) The newspaper would be relieved of any liability for defamation because the senator is a public figure.
+(H) The newspaper would be relieved of any liability for defamation because an absolute privilege existed.
+(I) The senator must not only prove malice, but also that the newspaper's report directly resulted in personal or professional harm.",(B),mmlu,law,knowledge,,,MMLU-Pro test qid=1028 (ori_mmlu-professional_law),holdout
+H-LAW-01248,"QUESTION28) Section 2022(a) of a state's medical licensing code provides:""For the purposes of this statute, only those persons who have graduated from an optometry school located in the state and accredited by the board of optometrists shall be licensed to conduct the practice of optometry within the state. ""A doctor graduated from a school of optometry located in a neighboring state. The following month, the doctor was granted a license to practice optometry in that neighboring state by its board of optometrists. For approximately one year, the doctor was engaged in the practice of optometry in the neighboring state. Subsequently, the doctor decided to relocate his practice to the state for which Section 2022(a) applies. The doctor re-domiciled in the state, where he opened a new office for the practice of optometry. When he initially opened his office, the doctor was unaware of the state's licensing provision for optometrists. Since the doctor was a licensed optometrist for 10 years, he assumed that he could practice optometry in the state by reciprocity. The doctor received notification from the state's board of optometrists that he was illegally practicing optometry and that he must immediately cease and desist from such practice. If the doctor challenges the constitutionality of Section 2022(a) of the medical licensing statute as violating the Commerce Clause, which of the following, if factually true, is the WEAKEST defense that the state could offer?
+(A) The statute will help to increase the number of local optometrists who can handle emergencies.
+(B) The statute will help to ensure that the practicing optometrists in the state are subject to standards of a regulatory body.
+(C) The statute will help to ensure that only the most qualified optometrists practice in the state.
+(D) The statute will help protect the optometrists in the state from competition outside the state.
+(E) The statute will help to ensure that only optometrists who are familiar with the state's unique vision-related health issues practice in the state.
+(F) The statute will help to provide job security for the state's board of optometrists.
+(G) The statute will help to maintain the reputation of the state's optometry board.
+(H) The statute will help to promote the state's optometry school.
+(I) The statute will help to ensure that the state's optometry school graduates have priority in getting licensed.
+(J) The statute will help to ensure a continuously available number of practicing optometrists within the state.",(D),mmlu,law,knowledge,,,MMLU-Pro test qid=1248 (ori_mmlu-professional_law),holdout
+H-LAW-01661,"QUESTION29) In Osman v UK (1998), the European Court laid down a test, which can be used to apply a general positive obligation on a state. Which of the following statements is not part of the Osman test?
+(A) The risk must emanate from a state agent
+(B) If a real and imminent risk (of death/harm)
+(C) A state should take reasonable steps to prevent death/harm occurring
+(D) A state knows or ought to have known",(A),mmlu,law,knowledge,,,MMLU-Pro test qid=1661 (ori_mmlu-international_law),holdout
+H-LAW-01567,"QUESTION30) A defendant shot and killed a victim at close range with a revolver. After the shooting death, the defendant was arrested and charged with first-degree murder. In this jurisdiction, first-degree murder is defined as ""knowingly or willfully causing the death of another human being. ""Which of the following situations, if believed by the jury, would most likely result in the defendant's acquittal of the first-degree murder charge?
+(A) The defendant intended to fire a warning shot, but accidentally struck the victim.
+(B) The defendant was demonstrating a trick with the gun and did not intend to fire it.
+(C) The defendant intended to kill another man, but the victim unknowingly stepped in front of the other man and was struck and killed by the bullet.
+(D) The victim, who was the defendant's brother, suffered from an incurable case of cancer and asked the defendant to kill him to put an end to his pain and suffering.
+(E) The killing was not done with premeditation or deliberation.
+(F) The defendant, a police officer, shot the victim while trying to apprehend him for a suspected crime.
+(G) The defendant was under the influence of drugs and did not realize he was firing at a person.
+(H) The defendant intended to kill himself, but the bullet grazed his head and struck and killed the victim.
+(I) The defendant was asleep and unknowingly fired the gun when he was startled awake.
+(J) The defendant was under the assumption that the gun was not loaded.",(H),mmlu,law,knowledge,,,MMLU-Pro test qid=1567 (ori_mmlu-professional_law),holdout
+H-PSY-02283,"QUESTION31) The rules that govern the placement of words and phrases in a sentence are called
+(A) Semiotics
+(B) Phonology
+(C) Lexicology
+(D) Pragmatics
+(E) grammar
+(F) Orthography
+(G) phonemes
+(H) syntax
+(I) Morphology
+(J) semantics",(H),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2283 (ori_mmlu-high_school_psychology),holdout
+H-PSY-02566,"QUESTION32) To decrease hostility between groups of junior high school students, you would be best advised to:
+(A) Have the school counselor conduct individual sessions with each student.
+(B) assign the students goals that can be achieved only through intergroup cooperation.
+(C) have a respected member of the community speak to the students about the benefits of cooperation.
+(D) Teach students about the negative impacts of hostility through educational videos and presentations.
+(E) have each group select a representative to discuss ways to reduce hostility.
+(F) Implement a reward system for groups that show the least hostility.
+(G) Organize competitive games between the groups to foster healthy competition.
+(H) increase opportunities for contact under pleasant conditions.
+(I) Encourage each group to develop their own set of rules and guidelines.
+(J) Establish strict rules and penalties for hostile behavior.",(B),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2566 (ori_mmlu-professional_psychology),holdout
+H-PSY-02164,"QUESTION33) Kohler's studies with apes are seen as demonstrating
+(A) that apes are able to use objects from their natural environment as tools.
+(B) that apes can learn through operant conditioning.
+(C) that learning can occur via insight.
+(D) the apes' ability to communicate.
+(E) latent learning in primates.
+(F) the apes' ability to recognize themselves in a mirror.
+(G) that apes are capable of abstract thinking.
+(H) the apes' ability to mimic human behavior.
+(I) the apes' ability to solve complex mathematical problems.
+(J) that apes have a basic understanding of human languages.",(C),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2164 (ori_mmlu-high_school_psychology),holdout
+H-PSY-02022,"QUESTION34) Curtis stares at an image of a yellow star for a full minute. When he moves his gaze to a blank piece of white paper, he is likely to see an afterimage that is
+(A) orange
+(B) pink
+(C) brown
+(D) red
+(E) black
+(F) purple
+(G) green
+(H) white
+(I) blue
+(J) yellow",(I),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2022 (ori_mmlu-high_school_psychology),holdout
+H-PSY-02575,"QUESTION35) Stress Inoculation Training involves both skills training and modification of maladaptive cognitions. Which of the following steps is incorrectly defined by a young inexperienced therapist:
+(A) SKILLS REHEARSAL→ practicing the newly acquired skills in real or imagined situations
+(B) PRACTICE→ applying learned skills in controlled, non-threatening situations
+(C) COGNITION PREPARATION→ education on how faulty cognitions prevent adaptive coping
+(D) SKILLS ACQUISITION→ learning relaxation, self-statements, escape routes not necessary with rehearsing them
+(E) PRACTICE→ applies learning to real or imagines situations done on a gradual basis
+(F) SKILLS ACQUISITION→ learning and rehearsing new skills relaxation, self-statements, escape routes
+(G) COGNITION PREPARATION→ learning how to identify and correct maladaptive thought patterns
+(H) COGNITION PREPARATION→ understanding how adaptive coping mechanisms can be hindered by correct cognitions",(D),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2575 (ori_mmlu-professional_psychology),holdout
+H-PSY-02351,"QUESTION36) Xavier is beginning his first year of college. He is eager to find a few other freshmen to ""hang out"" with. Psychologists would say that Xavier is motivated by a(n)
+(A) conformity need
+(B) affiliation need
+(C) appreciation need
+(D) assimilation need
+(E) acclimatization need
+(F) attachment need
+(G) recognition need
+(H) validation need
+(I) independence need
+(J) fraternization need",(B),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2351 (ori_mmlu-high_school_psychology),holdout
+H-PSY-02494,"QUESTION37) What is construct validity?
+(A) Construct validity is the physical representation of a test
+(B) Construct validity is the cultural relevance of a test to various groups.
+(C) Construct validity is the ease of conducting a test
+(D) Construct validity is the environmental impact of administering a test.
+(E) Construct validity refers to the transparency of the test-making process.
+(F) Construct validity is the consistency of test results over time.
+(G) Construct validity is the extent to which a test measures a theoretical construct or an underlying trait.
+(H) Construct validity is the relationship between the test scores and another related measure.
+(I) Construct validity is the degree to which a test predicts future performance.
+(J) Construct validity refers to the popularity of a test",(G),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2494 (stemez-Psychology),holdout
+H-PSY-02800,"QUESTION38) List and describe Freud's stages of motivational development.
+(A) The six stages of Freud's motivational development are: the oral phase, the anal phase, the phallic phase, a latency period, the genital phase, and the transcendence phase.
+(B) The five stages are: the sensory phase, the muscular phase, the phallic phase, a latency period, and the genital phase.
+(C) The five stages of Freud's motivational development are: the oral phase, the anal phase, the phallic phase, a latency period and the genital phase.
+(D) The five stages are: the oral phase, the anal phase, the conscious phase, a latency period and the genital phase.
+(E) The five stages are: the oral phase, the anal phase, the phallic phase, a latency period and the unconscious phase.
+(F) The five stages of Freud's motivational development are: the ingestion phase, the retention phase, the phallic phase, a latency period, and the maturity phase.
+(G) The five stages are: the oral phase, the ego phase, the id phase, a latency period and the genital phase.
+(H) The four stages are: the oral phase, the anal phase, the latency phase, and the genital phase.
+(I) The five stages are: the oral phase, the anal phase, the oedipal phase, a latency period, and the adolescent phase.
+(J) The seven stages are: the oral phase, the anal phase, the phallic phase, the latency period, the genital phase, the ego phase, and the superego phase.",(C),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2800 (stemez-Psychology),holdout
+H-PSY-02385,"QUESTION39) Dr. Harry Holliday, a clinical psychologist, is planning to take a three-week cruise. In terms of his clinical practice, Dr. Holliday’s best course of action would be to:
+(A) Leave without informing his clients of his absence.
+(B) give his clients a phone number where he can be reached.
+(C) Provide his clients with online resources to manage their issues in his absence.
+(D) Continue his sessions via phone calls or video conferencing while on vacation.
+(E) Inform his clients only a day before his departure about his unavailability.
+(F) Cancel all appointments for the duration of his vacation without informing his clients.
+(G) discuss his vacation plans with his current clients ahead of time so that they know he’ll be unavailable during that time.
+(H) hire a colleague to take over his appointments while he is on vacation.
+(I) give his clients the phone number of a colleague who has agreed to accept phone calls in emergencies.
+(J) Arrange for a colleague to provide only emergency sessions, while regular appointments are paused.",(I),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2385 (ori_mmlu-professional_psychology),holdout
+H-PSY-02501,"QUESTION40) From a behavioral perspective, phobic reactions to benign objects or events are acquired when those objects or events become associated with a stimulus that naturally produces a fear response. In other words, phobic reactions are due to:
+(A) stimulus generalization.
+(B) negative punishment.
+(C) classical conditioning.
+(D) negative reinforcement.
+(E) observational learning.
+(F) cognitive restructuring.
+(G) positive reinforcement.
+(H) operant conditioning.
+(I) positive punishment.
+(J) stimulus discrimination.",(C),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2501 (ori_mmlu-professional_psychology),holdout
+H-PSY-02238,"QUESTION41) Discuss fatigue and its role in accidents on the job.
+(A) Accidents occur less frequently with fatigue.
+(B) Fatigue decreases the rate of production.
+(C) Fatigue-related accidents are more common in outdoor jobs than indoor jobs.
+(D) Fatigue has no impact on accidents.
+(E) Fatigue only affects decision-making, not physical accidents.
+(F) Fatigue has a significant impact on accidents during night shifts only.
+(G) Fatigue-induced accidents are most prevalent in the technology sector.
+(H) Fatigue increases the ability to focus, reducing accidents.
+(I) Fatigue is a minor factor in accidents compared to equipment failure.
+(J) Fatigue leads to increased accident frequency.",(J),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2238 (stemez-Psychology),holdout
+H-PSY-02779,"QUESTION42) Why might a researcher use a variable ratio of reinforcement rather than a fixed ratio?
+(A) Fixed ratio schedules of reinforcements are more time intensive.
+(B) Fixed ratio schedules of reinforcement allow for easier data collection.
+(C) Variable ratio schedules of reinforcement are less effective but easier to implement.
+(D) Variable ratio schedules of reinforcements avoid problems such as generalization and the Premack principle.
+(E) Variable ratio schedules of reinforcements are less susceptible to habituation.
+(F) Fixed ratio schedules of reinforcement are less predictable, thus more effective.
+(G) Fixed ratio schedules of reinforcement are more resistant to extinction than variable schedules.
+(H) Variable ratio schedules of reinforcement are more resistant to extinction than fixed schedules.
+(I) Variable ratio schedules of reinforcements produce results more quickly.",(H),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2779 (ori_mmlu-high_school_psychology),holdout
+H-PSY-02051,"QUESTION43) What is involved in human discrimination learning?
+(A) It is a form of learning that occurs without any external stimuli, relying solely on internal thought processes.
+(B) Discrimination learning is primarily focused on the physical sensations rather than cognitive recognition of stimuli.
+(C) It involves the recognition of a single stimulus that changes over time, with rewards and punishments given for recognizing the changes.
+(D) It involves only the presence of a single stimulus.
+(E) The process depends on the presence of three or more stimuli, with all being rewarded in a variable manner.
+(F) The general characteristic involved in both situations is the presence of two stimuli, either simultaneously or successively, where only one of these stimuli is frequently rewarded or punished.
+(G) Human discrimination learning is the ability to discern between more than two stimuli, none of which are associated with rewards or punishments.
+(H) It involves a process where a single stimulus is both rewarded and punished at random intervals.
+(I) It is exclusively related to language acquisition.
+(J) It is only associated with punishment, not reward.",(F),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2051 (stemez-Psychology),holdout
+H-PSY-02144,"QUESTION44) The reticular formation and reticular activating system are associated with all of the following functions, EXCEPT:
+(A) Alertness
+(B) Sensation of taste
+(C) Hunger and thirst regulation
+(D) Decussation of auditory stimuli
+(E) Pain
+(F) Consciousness
+(G) Coordination of voluntary movement
+(H) Regulation of sleep-wake cycle
+(I) Production of speech
+(J) Memory processing",(D),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2144 (ori_mmlu-professional_psychology),holdout
+H-PSY-02457,"QUESTION45) Which of the following possible outcomes of an experiment is least informative
+(A) Statistical nonsignificance under low power
+(B) Statistical significance under low power
+(C) Statistical nonsignificance under high power
+(D) Statistical significance under high power",(A),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2457 (ori_mmlu-professional_psychology),holdout
+H-PSY-02624,"QUESTION46) The empirical literature suggests that when mothers give their children’s developmental and social histories, the mothers’ memories are most accurate about
+(A) interpersonal relations
+(B) child-rearing practices
+(C) children's academic performance
+(D) specific events and dates
+(E) motor development and weight gain
+(F) school relations",(E),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2624 (ori_mmlu-professional_psychology),holdout
+H-PSY-02235,"QUESTION47) What kind of a goal is money ?
+(A) Extrinsic goal
+(B) Ultimate goal
+(C) Abstract goal
+(D) Intrinsic goal
+(E) Fundamental goal
+(F) Natural goal
+(G) Artificial goal",(A),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2235 (stemez-Psychology),holdout
+H-PSY-02050,"QUESTION48) Name and describe three theories of intelligence.
+(A) Spatial intelligence theory, Abstract intelligence theory, Musical intelligence theory
+(B) Analytic intelligence theory, Creative intelligence theory, Contextual intelligence theory
+(C) Fluid intelligence theory, Crystallized intelligence theory, Reflective intelligence theory
+(D) Two-factor theory of intelligence, Multiple-factor theory, Hierarchical theory of intelligence
+(E) Emotional intelligence theory, Social intelligence theory, Fluid and crystallized intelligence
+(F) Biological theory of intelligence, Psychometric theory of intelligence, Distributed intelligence theory
+(G) General intelligence theory, Emotional intelligence theory, Kinesthetic intelligence theory
+(H) Interpersonal intelligence theory, Intrapersonal intelligence theory, Experiential intelligence theory
+(I) Theory of multiple intelligences, Triarchic theory of intelligence, PASS theory
+(J) Cognitive intelligence theory, Linguistic intelligence theory, Practical intelligence theory",(D),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2050 (stemez-Psychology),holdout
+H-PSY-02484,"QUESTION49) What role does factor analysis play in the description of intelligence ?
+(A) Factor analysis is used solely for educational placement decisions.
+(B) Factor analysis categorizes intelligence into fixed levels of ability.
+(C) Factor analysis is irrelevant in the study of intelligence.
+(D) Factor analysis is used to determine the genetic basis of intelligence.
+(E) Factor analysis is used to measure IQ directly.
+(F) Factor analysis is a tool for creating intelligence enhancement programs.
+(G) Factor analysis is used to identify underlying intellectual traits and establish descriptive categories in intelligence.
+(H) Factor analysis is used to establish the exact number of intelligence types.
+(I) Factor analysis is applied to predict academic performance from intelligence scores.
+(J) Factor analysis is employed to assess the influence of environment on intelligence development.",(G),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2484 (stemez-Psychology),holdout
+H-PSY-02205,"QUESTION50) A 20-month old clings nervously to her mother and does not want to explore a new play environment. She suddenly pushes her mother away and does not engage in any hugs her mother tries to give her. The infant’s facial expression shows anxiety but she looks away from her mother. The mother turns away from the baby as well. This child most likely has which type of attachment to her mother?
+(A) Secure resistant
+(B) Secure
+(C) Secure disorganized
+(D) Insecure resistant
+(E) Insecure independent
+(F) Insecure disorganized
+(G) Insecure avoidant
+(H) Secure avoidant
+(I) Insecure dependent",(D),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2205 (ori_mmlu-professional_psychology),holdout
+H-PSY-02610,"QUESTION51) Discuss the function of a theory of personality.
+(A) Theories of personality are purely speculative and do not have any empirical backing.
+(B) Theories of personality are temporary trends that change with each new generation.
+(C) Theories of personality are unchangeable and always accurate.
+(D) Theories of personality are irrelevant for understanding human behavior.
+(E) Theories of personality are synonymous with psychological disorders.
+(F) Theories of personality are concrete facts about human behavior.
+(G) Theories of personality are fixed sets of traits that apply universally to all individuals.
+(H) Theories of personality dictate an individual's destiny and cannot be altered.
+(I) Theories of personality are solely based on biological factors and disregard environmental influences.
+(J) Theories of personality are useful, though expendable guidelines to research and thinking. They help us make sense of human conduct, discover uniformities of character among individuals, and devise general principles to explain particular motives.",(J),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2610 (stemez-Psychology),holdout
+H-PSY-02043,"QUESTION52) Discuss the importance of the family as a socializing agent. DescribeBaumrind's(1967) study of the relationship between the preschooler's personality and the type of discipline he receives from his parents.
+(A) The family is the least important socializing agent.
+(B) The family's role as a socializing agent is secondary to educational institutions, contrary to Baumrind's findings.
+(C) Children's personality is not influenced by their family.
+(D) The family plays a minimal role compared to peers in socializing a child according to Baumrind's study.
+(E) Baumrind's study concluded that permissive parenting styles have no impact on a child's personality.
+(F) Baumrind's study found no relation between a child's personality and the discipline he receives.
+(G) Baumrind's research indicated that authoritarian parenting is the only effective discipline method in shaping a child's personality.
+(H) Baumrind's study suggests that only punitive discipline affects a child's personality development.
+(I) According to Baumrind, the child's personality shapes the family dynamics rather than the type of discipline received.
+(J) The family is the first important and most powerful socializing agent in a child's life. Baumrind's study found that a child's personality is related to the type of discipline he receives from his parents.",(J),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2043 (stemez-Psychology),holdout
+H-PSY-02535,"QUESTION53) The more difference shown by the behavior of identical twins raised apart, the more the differences in their behavior can be attributed to their
+(A) hormonal changes
+(B) innate abilities
+(C) genetic traits
+(D) environments
+(E) educational backgrounds
+(F) socialization
+(G) physical appearances
+(H) mutations
+(I) dietary habits
+(J) heritability",(D),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2535 (ori_mmlu-high_school_psychology),holdout
+H-PSY-02693,"QUESTION54) Three types of prevention have been identified in community mental health. Secondary prevention attempts to
+(A) increase access to mental health services
+(B) create a support system for people with mental health problems
+(C) educate the community about mental health issues
+(D) prevent community disintegration
+(E) deal with problems before they occur
+(F) eliminate mental health problems completely
+(G) reduce the severity of problems
+(H) promote mental health awareness
+(I) provide treatment for severe mental health problems",(G),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2693 (ori_mmlu-professional_psychology),holdout
+H-PSY-02726,"QUESTION55) Jeanette locked the front door and then checked it by turning the knob. She checked it a second time. After walking halfway down the path to the street, Jeanette went back to the door and checked to make sure that it was locked. Her behavior appears to be
+(A) psychotic
+(B) schizophrenic
+(C) compulsive
+(D) neurotic
+(E) dissociative
+(F) depressive
+(G) histrionic
+(H) manic
+(I) paranoid",(C),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2726 (ori_mmlu-high_school_psychology),holdout
+H-PSY-02092,"QUESTION56) ""To """"inoculate"""" someone against a persuasive message. you would:""
+(A) provide the person with strong arguments against her beliefs.
+(B) Discredit the source of the persuasive message.
+(C) warn the person that she is about to hear a message designed to change her beliefs.
+(D) Ignore the message and avoid discussing it with the person.
+(E) provide the person with arguments against her beliefs and weak refutations of those arguments.
+(F) Reiterate the person's current beliefs to strengthen them.
+(G) Distract the person during the presentation of the persuasive message.
+(H) Provide the person with weak arguments supporting her beliefs.
+(I) Encourage the person to disregard any opposing beliefs.
+(J) provide the person with information that supports her current beliefs.",(E),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2092 (ori_mmlu-professional_psychology),holdout
+H-PSY-02743,"QUESTION57) Define language. List and define its elements.
+(A) Language is the visual representation of ideas through art. The elements include: lines, shapes, colors, and textures.
+(B) Language is the genetic transmission of information from parent to offspring. The elements include: genes, chromosomes, DNA, and mutations.
+(C) Language is the written form of communication using an alphabet. The elements include: letters, words, punctuation, and grammar.
+(D) Language is the complex arrangement of sounds that have accepted referents and can be arranged to derive meanings. The units of language include: phonemes, morphemes, syntax, and prosody.
+(E) Language is a tool for communication
+(F) Language is the process of transferring thoughts through telepathy. The elements include: sender, receiver, thought waves, and mental clarity.
+(G) Language is the combination of words to form sentences
+(H) Language is a system of gestures used exclusively by primates. The elements include: signals, movements, expressions, and gestures.
+(I) Language is the use of signs and symbols
+(J) Language is the method of communication using mathematical symbols and numbers. The elements include: numerals, equations, operations, and proofs.",(D),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2743 (stemez-Psychology),holdout
+H-PSY-02802,"QUESTION58) What is meant by psychosomatic disorders and what are the generalmeans used for treating them?
+(A) Psychosomatic disorders are a type of mental illness with no physical symptoms, treated through counseling alone
+(B) Psychosomatic disorders are caused exclusively by environmental factors and are treated with lifestyle changes
+(C) Psychosomatic disorders are purely physical illnesses
+(D) Psychosomatic disorders are imaginary diseases
+(E) Psychosomatic disorders are diagnosed only through physical examinations, and are treated with surgical procedures
+(F) Psychosomatic disorders are genetic disorders, treated with gene therapy
+(G) A psychosomatic disorder is one in which an individual's psychological problems are a major factor in an organic pathology. The treatment is both medical and psychological.
+(H) Psychosomatic disorders result from spiritual imbalances and are treated with spiritual healing practices
+(I) Psychosomatic disorders are cured only by medication
+(J) Psychosomatic disorders are conditions where symptoms are caused by nutritional deficiencies, treated with dietary supplements",(G),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2802 (stemez-Psychology),holdout
+H-PSY-02000,"QUESTION59) Attentional load theory posits:
+(A) The degree to which an attended stimulus is processed depends on the extent of processing required by the ignored stimulus
+(B) Attentional load theory is based on the number of tasks being performed simultaneously
+(C) The unity of our actions places limits on attentional resources
+(D) The capacity of attentional resources is determined by the complexity of the ignored stimulus
+(E) Selective attention causes a delay in the processing of an ignored stimulus
+(F) Attentional resources are limitless and can be allocated as needed
+(G) There is a general limit to the extent of attentional resources
+(H) The degree to which an ignored stimulus is processed depends on the extent of processing required by the attended stimulus
+(I) Selective attention facilitates inhibition of return
+(J) The extent of processing required by the ignored stimulus influences the processing of the attended stimulus",(H),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2000 (ori_mmlu-professional_psychology),holdout
+H-PSY-02137,"QUESTION60) After three sessions with a therapy client, Dr. Leonard Lykowski realizes that he’s feeling somewhat hostile toward the client because she reminds him of his wife who he’s currently divorcing. Dr. Lykowski’s best course of action would be to:
+(A) consult with another psychologist to determine whether or not to continue seeing the client in therapy.
+(B) Seek personal therapy to manage his feelings and continue working with the client.
+(C) refer the client to another therapist after discussing the reason with her.
+(D) recognize that his feelings are the result of countertransference and continue to work with the client.
+(E) Express his hostility toward the client during the session.
+(F) Terminate the therapy sessions without any explanation.
+(G) Discuss his personal situation with the client to create transparency.
+(H) Ignore his feelings and continue working with the client.
+(I) refer the client to another therapist without telling the client the reason for the referral.
+(J) Ask the client to find another therapist without providing a reason.",(A),mmlu,psychology,knowledge,,,MMLU-Pro test qid=2137 (ori_mmlu-professional_psychology),holdout
+H-BUS-00677,"QUESTION61) An automobile insurance policy purchased on March 10, with a$155 premium, was cancelled on September 6 by the ownerof the car. How much was the refund on the policy?
+(A) $100
+(B) $155
+(C) $30
+(D) $110
+(E) $93
+(F) $125
+(G) $180
+(H) $62
+(I) $45
+(J) $77",(H),mmlu,business,knowledge,,,MMLU-Pro test qid=677 (stemez-Business),holdout
+H-BUS-00471,"QUESTION62) The village of Lynbrook has a capital budget of $125,626.79 for the current year. Through fines and issuing of licenses, the village expects to raise $4,256.30. If the total assessed valuation of the property in Lynbrook is $2,697,112, what is the town's tax rate in dollars per $1,000?
+(A) $65 per $1,000 of assessed valuation
+(B) $35 per $1,000 of assessed valuation
+(C) $60 per $1,000 of assessed valuation
+(D) $25 per $1,000 of assessed valuation
+(E) $30 per $1,000 of assessed valuation
+(F) $45 per $1,000 of assessed valuation
+(G) $50 per $1,000 of assessed valuation
+(H) $40 per $1,000 of assessed valuation
+(I) $55 per $1,000 of assessed valuation
+(J) $70 per $1,000 of assessed valuation",(F),mmlu,business,knowledge,,,MMLU-Pro test qid=471 (stemez-Business),holdout
+H-BUS-00814,"QUESTION63) Fred Lowes is a typewriter salesman. He receives $15 for each typewriter sold. If he sells 12 typewriters what is his commission?
+(A) $210
+(B) $200
+(C) $225
+(D) $175
+(E) $195
+(F) $150
+(G) $255
+(H) $240
+(I) $180
+(J) $165",(I),mmlu,business,knowledge,,,MMLU-Pro test qid=814 (stemez-Business),holdout
+H-BUS-00495,"QUESTION64) Although corporate profit maximization is not directly prescribed by major normative theories to which normative theory is it most similar?
+(A) ethics of care
+(B) preference utilitarianism
+(C) Egoism
+(D) Deontology
+(E) Relativism
+(F) The Categorical Imperative
+(G) Virtue ethics
+(H) Contractarianism
+(I) hedonistic utilitarianism
+(J) Consequentialism",(B),mmlu,business,knowledge,,,MMLU-Pro test qid=495 (ori_mmlu-business_ethics),holdout
+H-BUS-00849,"QUESTION65) Mrs. Kaplan purchased a $200 coffee table on an installment plan for $35 down and 9 monthly payments of $20. Find the annual Interest rate she paid.
+(A) 15%
+(B) 21.8%
+(C) 17.5%
+(D) 19.2%
+(E) 30%
+(F) 25%
+(G) 24%
+(H) 27.3%
+(I) 22.5%
+(J) 20%",(B),mmlu,business,knowledge,,,MMLU-Pro test qid=849 (stemez-Business),holdout
+H-BUS-00723,"QUESTION66) Grey's Truck Rental Service currently charges $180 per week for the use of one of their moving trucks. Presently, Ms. Grey is renting out an average of 200 trucks per week. She estimates there will be a drop in demand of 1 truck per week if she raises the rental price by $1 a truck. What is the price that will maximize revenues?
+(A) $210
+(B) $180
+(C) $200
+(D) $220
+(E) $205
+(F) $230
+(G) $215
+(H) $190
+(I) $195
+(J) $175",(H),mmlu,business,knowledge,,,MMLU-Pro test qid=723 (stemez-Business),holdout
+H-BUS-00771,"QUESTION67) A state issues a 15 year $1000 bond that pays $25 every six months. If the current market interest rate is 4%, what is the fair market value of the bond?
+(A) 975.00
+(B) 1250.00
+(C) 1150.00
+(D) 1050.00
+(E) 1085.65
+(F) 1000.00
+(G) 1111.97
+(H) 950.00
+(I) 1200.00
+(J) 900.00",(G),mmlu,business,knowledge,,,MMLU-Pro test qid=771 (theoremQA-Finance),holdout
+H-BUS-00655,"QUESTION68) Mr. Thomas purchased a $190 lawn mower on an installment plan. He was charged a flat fee of 8% per year as a service charge. If Mr. Thomas paid for the mower in 6 equal monthly payments, how much was each monthly payment? What was the true interest rate he was charged?
+(A) $34.17 and 14.5%
+(B) $36.67 and 9%
+(C) $40 and 12%
+(D) $30 and 15%
+(E) $29.17 and 20%
+(F) $32.93 and 13.7%
+(G) $35 and 10%
+(H) $33.50 and 11%
+(I) $31.67 and 16%
+(J) $31.00 and 18%",(F),mmlu,business,knowledge,,,MMLU-Pro test qid=655 (stemez-Business),holdout
+H-BUS-00842,"QUESTION69) A manufacturer sells his merchandise at 135 percent of the cost. Find his percent of gain.
+(A) 35%
+(B) 50%
+(C) 55%
+(D) 30%
+(E) 60%
+(F) 15%
+(G) 25%
+(H) 20%
+(I) 45%
+(J) 40%",(A),mmlu,business,knowledge,,,MMLU-Pro test qid=842 (stemez-Business),holdout
+H-BUS-00297,"QUESTION70) Herbie'sService Station bought a water pump from his supplier that has a list price of $40. His trade discount is $16. Find the net price.
+(A) $56
+(B) $26
+(C) $16
+(D) $18
+(E) $24
+(F) $40
+(G) $32
+(H) $30
+(I) $34
+(J) $22",(E),mmlu,business,knowledge,,,MMLU-Pro test qid=297 (stemez-Business),holdout
+H-BUS-00773,"QUESTION71) After crossing through a red light, Tom Patrick's car struck another car, injuring five persons. Through a court action, he was required to pay them $27,000, $14,000, $6,000, $5,000 and $2,700, respectively. If Mr. Patrick has 50-and-100 bodily injury insurance, how much did his insurance company pay?
+(A) $47,000
+(B) $50,000
+(C) $62,700
+(D) $14,000
+(E) $75,000
+(F) $33,700
+(G) $27,700
+(H) $100,000
+(I) $27,000
+(J) $54,700",(J),mmlu,business,knowledge,,,MMLU-Pro test qid=773 (stemez-Business),holdout
+H-BUS-00859,"QUESTION72) Amazing Realty bought an office building for $13,000,000. It isestimated that the building will last 20 years, and have a salvagevalue of $1,000,000. What is theannual depreciationallowance by the straight-line method?
+(A) $480,000
+(B) $540,000
+(C) $560,000
+(D) $500,000
+(E) $650,000
+(F) $580,000
+(G) $660,000
+(H) $620,000
+(I) $600,000
+(J) $700,000",(I),mmlu,business,knowledge,,,MMLU-Pro test qid=859 (stemez-Business),holdout
+H-BUS-00691,"QUESTION73) What does the acronym SMART stand for?
+(A) Standardised, measurable, achievable, rewarded, and timely
+(B) Standardized, measurable, actionable, rewarded and timely
+(C) Specific, measurable, actionable, rewarded and time-limited
+(D) Specific, measurable, achievable, resourced and time-bound
+(E) Suitable, measurable, achievable, resourced and timely
+(F) Specific, measurable, achievable, rewarded and timely
+(G) Specific, manageable, actionable, rewarded and timely
+(H) Suitable, measurable, actionable, rewarded and timely
+(I) Specific, measurable, actionable, resourced and timely",(F),mmlu,business,knowledge,,,MMLU-Pro test qid=691 (ori_mmlu-management),holdout
+H-BUS-00622,"QUESTION74) Under ethical ________ objective moral principles can be rationally determined, while ethical under ________ morality is both context dependant and subjective.
+(A) Relativism, Absolutism
+(B) Absolutism, Normativity
+(C) Subjectivism, Relativism
+(D) Absolutism, Relativism
+(E) Normativity, Absolutism
+(F) Normativity, Relativism
+(G) Relativism, Normativity
+(H) Relativism, Relativism
+(I) Absolutism, Absolutism
+(J) Absolutism, Subjectivism",(D),mmlu,business,knowledge,,,MMLU-Pro test qid=622 (ori_mmlu-business_ethics),holdout
+H-BUS-00648,"QUESTION75) The Alexander's monthly telephone bill averaged $17.05 last year, which was 10% more than the monthly charge for the previous year. What was the monthly charge the previous year?
+(A) $14.95
+(B) $15.95
+(C) $16.00
+(D) $14.50
+(E) $15.05
+(F) $19.10
+(G) $16.50
+(H) $18.55
+(I) $15.50
+(J) $17.00",(I),mmlu,business,knowledge,,,MMLU-Pro test qid=648 (stemez-Business),holdout
+H-BUS-00467,"QUESTION76) Mr. Ed Williams, owner of a newspaper delivery service, bought a new truck for his business on the installment plan. The pertinent information is given below: Price of truck $3,000 Additional equipment 240 Sales tax 5% Insurance $ 60 Cash deposit $ 500 Used car allowance $ 732 Assume a 5% finance charge, find the amount to be financed, and deter-mine the amount to be paid each month to pay off the truck in one year
+(A) $196.50
+(B) $2,800
+(C) $185.42
+(D) $195
+(E) $2,068
+(F) $2,500
+(G) $2,341.50
+(H) $210.50
+(I) $2145
+(J) $220.75",(D),mmlu,business,knowledge,,,MMLU-Pro test qid=467 (stemez-Business),holdout
+H-BUS-00365,"QUESTION77) What is not an assumption underpinning the rational decision making model?
+(A) Decisions are made in a vacuum, without influence from outside factors
+(B) Decisions are always optimal and maximize utility
+(C) The decision maker's preferences are stable and consistent
+(D) High level of certainty regarding the environment
+(E) Unlimited time for making a decision
+(F) A structured problem
+(G) Perfect knowledge of all possible options and their outcomes
+(H) Incomplete information
+(I) An agreed goal
+(J) Rationality of the decision maker",(H),mmlu,business,knowledge,,,MMLU-Pro test qid=365 (ori_mmlu-management),holdout
+H-BUS-00497,"QUESTION78) Replacing supply chains with _______ enhances the importance of product _______as well as a fundamental redesign of every activity a firm engages in that produces _______.
+(A) Supply loops, Reuse, Profit
+(B) Global production networks, Redesign, Profit
+(C) Supply loops, Recapture, Waste
+(D) Local production networks, Recapture, Waste
+(E) Local production networks, Redesign, Profit
+(F) Supply chains, Redesign, Profit
+(G) Global production networks, Reuse, Waste
+(H) Global production networks, Recapture, Waste
+(I) Supply loops, Redesign, Profit
+(J) Supply chains, Recapture, Waste",(C),mmlu,business,knowledge,,,MMLU-Pro test qid=497 (ori_mmlu-business_ethics),holdout
+H-BUS-00226,"QUESTION79) Mr. Golden owns property with a market value of $16,500. The property is located in a city where assessed valuation is 40% of actual value. If the tax rate in the city is 21.3 mills per dollar, how much does Mr. Golden pay in real estate taxes?
+(A) $220.00
+(B) $165.00
+(C) $280.76
+(D) $210.00
+(E) $120.50
+(F) $69.30
+(G) $175.95
+(H) $140.58
+(I) $105.00
+(J) $190.65",(H),mmlu,business,knowledge,,,MMLU-Pro test qid=226 (stemez-Business),holdout
+H-BUS-00215,"QUESTION80) Amalgamated Corp. offered one of its Vice Presidents an option to purchase 1000 shares of its common stock on June 21 at 95% of its average price for the day. If Amalgamated' s high for the day was 19(3/8) and its low was 18(3/4), at what price per share was the option awarded?
+(A) $18.109375 per share
+(B) $19.0625 per share
+(C) $19.25 per share
+(D) $17.875 per share
+(E) $19.375 per share
+(F) $17.65625 per share
+(G) $20.00 per share
+(H) $18.5625 per share
+(I) $18.9375 per share
+(J) $18.75 per share",(A),mmlu,business,knowledge,,,MMLU-Pro test qid=215 (stemez-Business),holdout
+H-BUS-00533,"QUESTION81) Holmes Bros, accepted a draft dated July 10 for $326.80 at 5%, payable 90 days after date, (a) How much was paid if Homes Bros, paid it when due? (b) If this draft had been discounted at 5(1/2)% 30 days before maturity and a (1/4)% collection fee was charged, what were the proceeds? (Assume a 360 day year.)
+(A) $326.80, $330.89
+(B) $326.80, $328.54
+(C) $328.54, $326.80
+(D) $328.54, $327.20
+(E) $330.89, $330.89
+(F) $332.00, $330.50
+(G) $326.80, $329.00
+(H) $332.00, $329.65
+(I) $330.89, $328.54
+(J) $330.89, $327.20",(I),mmlu,business,knowledge,,,MMLU-Pro test qid=533 (stemez-Business),holdout
+H-BUS-00182,"QUESTION82) Steven Fox is a salesman for the Maxi-Power Vacuum Cleaner Co. He receives $32.50 for each cleaner he sells, plus a 25% commission on all the accessories and supplies he sells. Find his total income for the month during which he sells 14 cleaners and $237.40 worth of accessories and supplies.
+(A) $514.35
+(B) $402.75
+(C) $732.85
+(D) $312.50
+(E) $595.50
+(F) $489.85
+(G) $237.40
+(H) $455.00
+(I) $59.35
+(J) $674.10",(A),mmlu,business,knowledge,,,MMLU-Pro test qid=182 (stemez-Business),holdout
+H-BUS-00662,"QUESTION83) A toy was originally priced at $2.25 and was later marked down to sell at $2.00. Find the percent of markdown.
+(A) 5%
+(B) 12.5%
+(C) 15%
+(D) 10%
+(E) 18%
+(F) 22%
+(G) 25%
+(H) 9%
+(I) 20%
+(J) 11%",(B),mmlu,business,knowledge,,,MMLU-Pro test qid=662 (stemez-Business),holdout
+H-BUS-00083,"QUESTION84) As what is ensuring that one individual does not carry the burden of a whole work task referred to?
+(A) Work delegation
+(B) Workload balancing
+(C) Work distribution
+(D) Work specialisation
+(E) Work rotation
+(F) Work redundancy
+(G) Work shift
+(H) Work division
+(I) Work schedule
+(J) Work design",(D),mmlu,business,knowledge,,,MMLU-Pro test qid=83 (ori_mmlu-management),holdout
+H-BUS-00457,"QUESTION85) A loan of $1,262.77 is made on March 15 and repaid on August 12. If the interest rate is 8% per year, what is the amount of interest? (use exact time)
+(A) $45.67
+(B) $35.28
+(C) $53.60
+(D) $48.99
+(E) $41.52
+(F) $55.10
+(G) $32.34
+(H) $60.45
+(I) $50.23
+(J) $38.70",(E),mmlu,business,knowledge,,,MMLU-Pro test qid=457 (stemez-Business),holdout
+H-BUS-00124,"QUESTION86) _______ economy is the term used to describe individuals being hired for a specific task rather than on a long-term basis. While this results in _________ which is beneficial for businesses, issues for those employed in such a manner relate to increased ________, uncertainty and a lack of _______.
+(A) Gig, Flexibility, Risk, Social welfare structures
+(B) Gig, Autonomy, Flexibility, Social welfare structures
+(C) Contract, Risk, Flexibility, Autonomy
+(D) Sharing, Flexibility, Risk, Social welfare structures
+(E) Freelance, Risk, Autonomy, Social welfare structures
+(F) Sharing, Flexibility, Stability, Social welfare structures
+(G) Traditional, Flexibility, Risk, Social welfare structures
+(H) Gig, Stability, Risk, Social welfare structures
+(I) Sharing, Risk, Flexibility, Autonomy
+(J) Gig, Risk, Flexibility, Autonomy",(A),mmlu,business,knowledge,,,MMLU-Pro test qid=124 (ori_mmlu-business_ethics),holdout
+H-BUS-00815,"QUESTION87) A father, policy to age 50, takes out a 5-year term insurance policyto ensure his son's education. (a) How much is his semiannual premium for $15,000 worth ofinsurance? (b) How much will hepayin over the five years? (c) How much will he receive at the end of the five years? (d) If he died at age 51, what would his beneficiary receive?
+(A) $100.95, $1009.50, $0, $15000
+(B) $150, $1800, $15,000, $0
+(C) $100.95, $1209.50, $15,000, $15,000
+(D) $142.95, $1429.50, $0, $15,000
+(E) $150, $1500, $0, $15,000
+(F) $142.95, $1429.50, $15,000, $0
+(G) $120.50, $1205.00, $0, $15,000
+(H) $120.50, $1446.00, $15,000, $0
+(I) $142.95, $1715.40, $15,000, $0
+(J) $100.95, $1209.50, $15000, $0",(D),mmlu,business,knowledge,,,MMLU-Pro test qid=815 (stemez-Business),holdout
+H-BUS-00418,"QUESTION88) Elaine Morris, assistant to the sales manager of Cox Distributors, prepares a weekly summary of sales representatives' expenses. The following figures are taken from the records for the first week in September: Danvers, $203,75; Halleck, $187.50; Isaac, $185; Meade, $176.85; Munez, $163.90; Wooten, $214. Arrange the expenses in a column; then find the total of all representatives' expenses for the week.
+(A) $1,155.00
+(B) $1,250.00
+(C) $1,130.00
+(D) $1,200.00
+(E) $1,131.00
+(F) $1,210.00
+(G) $1,135.00
+(H) $1,145.00
+(I) $1,100.00
+(J) $1,160.00",(E),mmlu,business,knowledge,,,MMLU-Pro test qid=418 (stemez-Business),holdout
+H-BUS-00752,"QUESTION89) A calculator has a list price of $10.00 and the seller is offering a $4.00 trade discount. What is the percentage of the discount?
+(A) 35%
+(B) 50%
+(C) 30%
+(D) 45%
+(E) 60%
+(F) 40%
+(G) 25%
+(H) 20%
+(I) 10%
+(J) 15%",(F),mmlu,business,knowledge,,,MMLU-Pro test qid=752 (stemez-Business),holdout
+H-BUS-00557,"QUESTION90) A contractor has found through experience that the low bid for a job (excluding his own bid) is a random variable that is uniformly dis-tributed, over the interval ( 3c / 4 , 2c) where c is the contractor's cost estimate (no profit or loss) of the job. If profit is defined as zero if the contractor does not get the job (his bid is greater than the low bid) and as the difference between his bid and the cost estimate c if he gets the job, what should he bid, in terms of c, in order to maximize his expected profit?
+(A) k = (7c / 4)
+(B) k = (3c / 2)
+(C) k = (3c / 4)
+(D) k = (c / 3)
+(E) k = (4c / 3)
+(F) k = c
+(G) k = (2c / 3)
+(H) k = (5c / 4)
+(I) k = (5c / 3)
+(J) k = (c / 2)",(B),mmlu,business,knowledge,,,MMLU-Pro test qid=557 (stemez-Business),holdout
+H-PHI-10927,"QUESTION91) Which of the following fallacies is a way of suppressing evidence that eliminates a source of evidence from consideration by claiming the source is flawed, when there is no true relationship between the alleged flaw and the reliability of the source?
+(A) straw man
+(B) snob appeal
+(C) bandwagon fallacy
+(D) appeal to anonymous authority
+(E) false dilemma
+(F) significance
+(G) appeal to ignorance
+(H) argumentum ad populum
+(I) poisoning the well
+(J) cherry picking",(I),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=10927 (ori_mmlu-logical_fallacies),holdout
+H-PHI-11266,"QUESTION92) According to Singer, the conclusions argued for in ""all animals are equal"" flow from which of the following principles alone?
+(A) the principal principle
+(B) the principle of equal consideration
+(C) the principle of utilitarianism
+(D) the principle of speciesism
+(E) the principle of animal rights
+(F) the principle of double effect
+(G) the principle of non-violence
+(H) the principle of moral equality
+(I) the principle of minimizing suffering
+(J) the principle of maximizing happiness",(I),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11266 (ori_mmlu-moral_disputes),holdout
+H-PHI-11255,"QUESTION93) If the world that we individually perceive is limited to an internal perspective, then there is no way that we could determine whether our own perspective is useful, true, or valuable because:
+(A) without limiting our perspective to an internal dreamworld, we cannot achieve any objective, external knowledge of the real world.
+(B) whatever we appeal to in order to prove that our perspective is right itself would be part of the standard we use in evaluating that perspective.
+(C) we know whether our internal perspective is correct only by comparing it with an objective, external perspective (the ""real"" world).
+(D) our individual perspective is inherently biased and therefore cannot be trusted.
+(E) scientific research that reveals facts about the world would cause us to challenge our perceptions in a dreamworld of our own making.
+(F) we are unable to fully comprehend the complexity of the world from an internal perspective.
+(G) we can only perceive the world through our senses, which may be flawed or limited.
+(H) our perception of the world is shaped by our experiences and therefore cannot be compared to others' perceptions.
+(I) our internal perspective is influenced by our emotions, which may distort our perception of the world.
+(J) we can never fully understand the world because our perceptions are limited.",(B),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11255 (ori_mmlu-philosophy),holdout
+H-PHI-10942,"QUESTION94) Anscombe claims that on Sidgwick’s view, the badness of an action must be estimated in light of:
+(A) whether it upholds social justice.
+(B) whether it violates divine law.
+(C) whether it violates any duties.
+(D) its potential for causing harm.
+(E) the actor's intentions.
+(F) its expected consequences.
+(G) its actual consequences.
+(H) its potential benefits.
+(I) its alignment with personal values.
+(J) the cultural norms of the time.",(F),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=10942 (ori_mmlu-philosophy),holdout
+H-PHI-10951,"QUESTION95) Select the best translation into predicate logic: Abdul and Cleopatra are Egyptian.
+(A) Ea • Ec
+(B) Ea ∨ c
+(C) Ex • Ey
+(D) Ex • Ec
+(E) Ex ∨ Ey
+(F) Ea • c
+(G) Ae ∨ Ce
+(H) Ey • Ec
+(I) Ae • Ce
+(J) Ea ∨ Ec",(A),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=10951 (ori_mmlu-formal_logic),holdout
+H-PHI-11010,"QUESTION96) When someone responds to your argument with a sarcastic statement such as, ""Yeah, right. Like that's ever going to happen,"" that person may have committed which fallacy?
+(A) tu quoque
+(B) appeal to ignorance
+(C) argumentum ad populum
+(D) false cause
+(E) appeal to indignation
+(F) appeal to spite
+(G) horse laugh
+(H) slippery slope
+(I) straw man fallacy
+(J) argumentum ad hominem",(G),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11010 (ori_mmlu-logical_fallacies),holdout
+H-PHI-11030,"QUESTION97) For Socrates, the belief that ""virtue is knowledge"" is related to his claim that ""the unexamined life is not worth living,"" because he believes that:
+(A) the unexamined life is one in which we live day to day without asking questions about who we are and why we are here in the first place.
+(B) the Delphic oracle identified Socrates as the wisest person on earth because he claimed to know nothing.
+(C) by questioning traditional beliefs, we learn to recognize how some answers seem to be more satisfactory than others.
+(D) the only way to be a good or worthwhile person is to know how human beings should behave based on universal norms or values.",(D),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11030 (ori_mmlu-philosophy),holdout
+H-PHI-11229,"QUESTION98) According to Singer, the principle of equality requires
+(A) differential indifference.
+(B) unequal consideration.
+(C) identical consideration.
+(D) identical indifference.
+(E) unequal treatment.
+(F) equal consideration.
+(G) equal treatment.
+(H) identical treatment.
+(I) differential treatment.
+(J) differential consideration.",(I),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11229 (ori_mmlu-moral_disputes),holdout
+H-PHI-11034,"QUESTION99) Select the best translation into predicate logic: Caroline is sweet if, and only if, Janet is engaged to Brad.
+(A) Sx ≡ Jy
+(B) Ej ≡ Cs
+(C) Sc ≡ Ej
+(D) Cs ⊃ Ej
+(E) Se ≡ Cj
+(F) Sj ≡ Ce
+(G) Cj ⊃ Es
+(H) sC ≡ eJ
+(I) Cs ≡ Bj
+(J) Cb ≡ Je",(C),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11034 (ori_mmlu-formal_logic),holdout
+H-PHI-10991,"QUESTION100) Select the best translation into predicate logic. Some CEO is wealthier than everyone. (Cx: x is a CEO; Px: x is a person; Wxy: x is wealthier than y)
+(A) (∀x)[Px • (∃y)(Cy • Wxy)]
+(B) (∃x)[Px • (∀y)(Cy • Wxy)]
+(C) (∃x)[Cx • (∀y)(Py ⊃ Wxy)]
+(D) (∀x)[Cx • (∃y)(Py ⊃ Wxy)]
+(E) (∃x)[Px ⊃ (∀y)(Cy ⊃ Wxy)]
+(F) (∃x)[Cx ⊃ (∀y)(Py • Wxy)]
+(G) (∃x)[Cx ⊃ (∀y)(Py ⊃ Wxy)]
+(H) (∀x)[Cx ⊃ (∃y)(Py ⊃ Wxy)]
+(I) (∀x)[Px ⊃ (∃y)(Cy ⊃ Wxy)]
+(J) (∃x)[Cx • (∀y)(Py • Wxy)]",(C),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=10991 (ori_mmlu-formal_logic),holdout
+H-PHI-10788,"QUESTION101) The most common form of cosmopolitanism is _____ cosmopolitanism, according to which those in a position to do so have an obligation to assist those in need because of poverty and to promote basic human rights.
+(A) political
+(B) humanitarian
+(C) philosophical
+(D) universal
+(E) moral
+(F) economic
+(G) ethical
+(H) social
+(I) global
+(J) cultural",(E),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=10788 (ori_mmlu-moral_disputes),holdout
+H-PHI-11088,"QUESTION102) In accordance with the theory of justice proposed by John Rawls, Stephen Macedo argues,""We must consider the justifiability of policies from the standpoint of the _____ well-off among our fellow citizens.""
+(A) most
+(B) educationally
+(C) financially
+(D) most disadvantaged
+(E) least
+(F) physically
+(G) historically
+(H) permanently
+(I) historically disadvantaged
+(J) mentally",(E),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11088 (ori_mmlu-moral_disputes),holdout
+H-PHI-11201,"QUESTION103) With respect to the issue of world hunger and poverty, Arthur points out that Singer ignores
+(A) the principles of sacrifice and reward.
+(B) the principles of the right and the good.
+(C) the principles of contribution and entitlement.
+(D) the principles of equality and harm.
+(E) the principles of rights and desert.
+(F) the principles of need and capacity.
+(G) the principles of duty and benefit.
+(H) the principles of ability to help and desires.
+(I) the principles of obligation and privilege.
+(J) the principles of justice and fairness.",(E),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11201 (ori_mmlu-moral_disputes),holdout
+H-PHI-11161,"QUESTION104) Select the best translation into predicate logic. Some firefighters rescue victims from danger. (Dx: x is danger; Fx: x is a firefighter; Vx: x is a victim; Rxyz: x rescues y from z)
+(A) (∀x){Fx ⊃ (∃y)[Vy . (∃z)(Dz • Rxyz)]}
+(B) (∃x){Fx • (∀y)[Dy ⊃ (∃z)(Vz • Rxyz)]}
+(C) (∀x){Fx ⊃ (∃y)[Dy . (∃z)(Vz • Rxyz)]}
+(D) (∃x){Fx • (∀y)[Vy ⊃ (∀z)(Dz • Rxyz)]}
+(E) (∃x){Fx • (∀y)[Vy ⊃ (∃z)(Dz • Rxyz)]}
+(F) (∀x){Fx ⊃ (∀y)[Vy ⊃ (∃z)(Dz • Rxyz)]}
+(G) (∃x){Fx • (∃y)[Dy • (∃z)(Vz • Rzxy)]}
+(H) (∃x){Fx • (∃y)[Vy • (∃z)(Dz • Rxyz)]}
+(I) (∃x){Fx • (∃y)[Dy • (∃z)(Vz • Rxyz)]}
+(J) (∃x){Fx • (∃y)(∃z)[(Vy • Dz) • Rxzy]}",(H),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11161 (ori_mmlu-formal_logic),holdout
+H-PHI-10923,"QUESTION105) When did the first Jaina temples appear?
+(A) Eighteenth century CE
+(B) Eleventh century BCE
+(C) First century CE
+(D) Fifth century BCE
+(E) Second century CE
+(F) Tenth century BCE
+(G) Sixth century CE
+(H) Third century BCE
+(I) Fifth century CE
+(J) Eighth century CE",(I),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=10923 (ori_mmlu-world_religions),holdout
+H-PHI-11198,"QUESTION106) Nathanson proposes a form of retributivism that requires all of the following except
+(A) a list of crimes ranked according to their seriousness.
+(B) a scale of punishments that correspond to the seriousness of certain crimes.
+(C) treating criminals humanely.
+(D) the death penalty for the most serious crimes.",(D),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11198 (ori_mmlu-moral_disputes),holdout
+H-PHI-11208,"QUESTION107) ""Misuse of statistics,"" ""questionable statistics,"" and ""questionable use of statistics"" are all other names for the fallacy of
+(A) appeal to a pride
+(B) significance
+(C) poisoning the well
+(D) slippery slope",(B),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11208 (ori_mmlu-logical_fallacies),holdout
+H-PHI-10974,"QUESTION108) How many times a day is the Fatihah recited?
+(A) Exactly 17
+(B) At least 13
+(C) At least 17
+(D) At least 20
+(E) Exactly 24
+(F) At least 24
+(G) Exactly 13
+(H) Exactly 10
+(I) At least 10
+(J) Exactly 20",(C),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=10974 (ori_mmlu-world_religions),holdout
+H-PHI-10928,"QUESTION109) Which of the following describes he fallacy of appeal to pride?
+(A) arguing someone should accept a claim based only on the evidence that he or she has the favorable characteristics to understand the truth of the claim.
+(B) arguing that a claim should be accepted based only on the evidence that it's in line with traditional or cultural beliefs.
+(C) arguing that a claim should be accepted based only on the evidence that it's supported by a famous or respected figure.
+(D) arguing that a claim should be accepted based only on the evidence that rejecting it will lead to negative consequences.
+(E) arguing that an act or series of acts should be carried out because they will have no significant consequences, when there is no evidence for the lack of significant effects.
+(F) arguing something should be done based only on evidence that it's been done that way in the past, or should be believed only because it's been believed for a long time.
+(G) arguing that a claim should be accepted based only on the evidence that it's widely accepted by the public.
+(H) arguing that a claim should be accepted based only on the evidence that it's appealing or desirable.
+(I) arguing a claim should be accepted based only on evidence that unidentified authorities accept it.
+(J) arguing that a claim should be accepted based only on the evidence that it's been scientifically proven, without providing the actual proof.",(A),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=10928 (ori_mmlu-logical_fallacies),holdout
+H-PHI-10914,"QUESTION110) Carens's main conclusion is that
+(A) liberal egalitarian objections to anticosmopolitanism do not succeed.
+(B) Carens believes that liberal egalitarianism supports closed borders and strict immigration policies.
+(C) Carens argues that liberal egalitarianism is rooted in anti-immigration sentiments.
+(D) egalitarianism is founded on sentiments of envy and is therefore unjustified.
+(E) Carens concludes that liberal egalitarianism inherently supports anti-cosmopolitanism.
+(F) Carens concludes that egalitarianism is a justifiable sentiment, irrespective of immigration policies.
+(G) Carens asserts that liberal egalitarianism does not have a clear stance on immigration policies.
+(H) liberal egalitarianism should almost always press for more openness toward immigrants and refugees.
+(I) liberal egalitarianism, contrary to appearances, entails that only closed border immigration policies are acceptable.
+(J) Carens suggests that liberal egalitarianism always supports the concept of open borders.",(H),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=10914 (ori_mmlu-moral_disputes),holdout
+H-PHI-11153,"QUESTION111) Nagel claims that prior to reflection, it is plausible that people cannot be morally assessed for:
+(A) actions that affect only themselves.
+(B) actions performed under duress.
+(C) actions that do not violate anyone’s rights.
+(D) actions that benefit others.
+(E) what is due to factors beyond their control.
+(F) actions that are socially acceptable.
+(G) their personal beliefs and thoughts.
+(H) their character.",(E),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11153 (ori_mmlu-philosophy),holdout
+H-PHI-11186,"QUESTION112) Philo says the analogy that Cleanthes uses to make his case is _____.
+(A) strong
+(B) reliant on circular reasoning
+(C) too complicated
+(D) overly simplistic
+(E) biased in favor of Cleanthes' conclusion
+(F) weak
+(G) not based on a legitimate method of reasoning
+(H) irrelevant to the argument
+(I) based on a fallacy
+(J) lacking in evidence",(F),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11186 (ori_mmlu-philosophy),holdout
+H-PHI-11282,"QUESTION113) According to Kant, laws of nature are laws according to which __________, and laws of freedom are laws according to which __________.
+(A) nothing will happen; everything ought to happen
+(B) everything ought to happen; everything ought to happen
+(C) everything will happen; everything ought to happen
+(D) everything ought to happen; everything will happen
+(E) nothing will happen; everything will happen
+(F) nothing will happen; nothing will happen
+(G) everything will happen; everything will happen
+(H) everything ought to happen; nothing will happen
+(I) everything will happen; nothing will happen
+(J) everything ought to happen; nothing ought to happen",(C),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11282 (ori_mmlu-philosophy),holdout
+H-PHI-11037,"QUESTION114) Select the best translation into predicate logic: All first-year students take a swim test.
+(A) (∀x)(Sx ⊃ Fx)
+(B) (∀x)(Fx ≡ Sx)
+(C) (∀x)(Sx ∨ Fx)
+(D) (∀x)(Sx ≡ Fx)
+(E) (∀x)(Sx ∧ Fx)
+(F) (∀x)(Fx ∨ Sx)
+(G) (∀x)(~Sx ⊃ Fx)
+(H) (∀x)(Fx ∧ Sx)
+(I) (∀x)(Fx ⊃ ~Sx)
+(J) (∀x)(Fx ⊃ Sx)",(J),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11037 (ori_mmlu-formal_logic),holdout
+H-PHI-11151,"QUESTION115) Hume claims that a person who is unaffected by images of human happiness or misery will also be indifferent to:
+(A) art and beauty.
+(B) love and hatred.
+(C) virtue and vice.
+(D) success and failure.
+(E) truth and falsehood.
+(F) all of the above.
+(G) material wealth.
+(H) pain and pleasure.
+(I) his own well-being.
+(J) the welfare of others.",(C),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11151 (ori_mmlu-philosophy),holdout
+H-PHI-10920,"QUESTION116) What can murtis be translated as?
+(A) Sacrifices
+(B) Blessings
+(C) Offerings
+(D) Prayers
+(E) Apparitions
+(F) Idols
+(G) Rituals
+(H) Scriptures
+(I) Spirits
+(J) Symbols",(F),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=10920 (ori_mmlu-world_religions),holdout
+H-PHI-11223,"QUESTION117) Select the best translation into predicate logic:: Some blue herons migrate.
+(A) (∀x)[(Mx • Bx) ⊃ Hx]
+(B) (∀x)[(Hx • Bx) • Mx]
+(C) (∀x)[(Hx • Mx) • Bx]
+(D) (∃x)[(Hx • Bx) • Mx]
+(E) (∃x)[(Hx • Bx) ⊃ Mx]
+(F) (∃x)[(Bx • Hx) ⊃ Mx]
+(G) (∀x)[(Hx • Bx) ⊃ Mx]
+(H) (∃x)[(Bx • Mx) ⊃ Hx]
+(I) (∀x)[(Hx • Mx) ⊃ Bx]",(D),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11223 (ori_mmlu-formal_logic),holdout
+H-PHI-10989,"QUESTION118) Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)
+H ≡ (I · ~J)
+K ≡ ~H
+~(K ⊃ J) / I ≡ J
+(A) Valid
+(B) Invalid. Counterexample when I, J, and K are true and H is false
+(C) Invalid. Counterexample when K is true and I, H, and J are false
+(D) Invalid. Counterexample when H, I, and J are true and K is false
+(E) Invalid. Counterexample when K and J are true and I and H are false
+(F) Invalid. Counterexample when H and J are true and I and K are false
+(G) Invalid. Counterexample when I and J are true and H and K are false
+(H) Invalid. Counterexample when I and H are true and J and K are false
+(I) Invalid. Counterexample when J is true and I, H, and K are false
+(J) Invalid. Counterexample when I, H, and K are true and J is false",(A),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=10989 (ori_mmlu-formal_logic),holdout
+H-PHI-11008,"QUESTION119) Which are the synoptic Gospels?
+(A) Luke, John, Paul
+(B) John, Luke, Mark
+(C) Peter, John, Mark
+(D) Matthew, Mark, John
+(E) Matthew, Mark, Luke
+(F) Mark, Luke, Paul
+(G) Matthew, Mark, Peter
+(H) Peter, Mark, Luke
+(I) John, Matthew, Paul
+(J) Matthew, Peter, Luke",(E),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11008 (ori_mmlu-world_religions),holdout
+H-PHI-11253,"QUESTION120) Wolf claims that morality:
+(A) is merely a cultural artifact.
+(B) is not really relevant to our lives.
+(C) provides a comprehensive guide to conduct.
+(D) none of the above.",(D),mmlu,philosophy,knowledge,,,MMLU-Pro test qid=11253 (ori_mmlu-philosophy),holdout
+H-HIS-04862,"QUESTION121) When did Aborigines occupy the harsh interior of Australia?
+(A) 40,000–45,000 years ago
+(B) 60,000–65,000 years ago
+(C) 70,000–75,000 years ago
+(D) 15,000–20,000 years ago
+(E) 10,000–12,000 years ago
+(F) 30,000–35,000 years ago
+(G) 50,000–55,000 years ago
+(H) 25,000–30,000 years ago
+(I) 35,000–40,000 years ago
+(J) 20,000–25,000 years ago",(J),mmlu,history,knowledge,,,MMLU-Pro test qid=4862 (ori_mmlu-prehistory),holdout
+H-HIS-04683,"QUESTION122) This question refers to the following information.
+""We found that not only was it a civil war, an effort by a people who had for years been seeking their liberation from any colonial influence whatsoever, but also we found that the Vietnamese whom we had enthusiastically molded after our own image were hard put to take up the fight against the threat we were supposedly saving them from.
+""We found most people didn't even know the difference between communism and democracy. They only wanted to work in rice paddies without helicopters strafing them and bombs with napalm burning their villages and tearing their country apart. They wanted everything to do with the war, particularly with this foreign presence of the United States of America, to leave them alone in peace, and they practiced the art of survival by siding with whichever military force was present at a particular time, be it Viet Cong, North Vietnamese or American.""
+John Kerry, 1971
+Which of the following pairs of words best characterizes the differences between the approaches of Presidents Lyndon Johnson (1963–1969) and Richard Nixon (1969–1974) to the Vietnam conflict?
+(A) Hostility vs. neutrality
+(B) Competency vs. failure
+(C) Invasion vs. withdrawal
+(D) Insurgence vs. retreat
+(E) Appeasement vs. provocation
+(F) Escalation vs. de-escalation
+(G) Intervention vs. isolation
+(H) Compliance vs. rebellion
+(I) Aggression vs. pacifism
+(J) Defiance vs. submission",(D),mmlu,history,knowledge,,,MMLU-Pro test qid=4683 (ori_mmlu-high_school_us_history),holdout
+H-HIS-04847,"QUESTION123) This question refers to the following information.
+""I observe the great and wonderful mistake, both our own and our fathers, as to the civil powers of this world, acting in spiritual matters. I have read…the last will and testament of the Lord Jesus over many times, and yet I cannot find by one tittle of that testament that if He had been pleased to have accepted of a temporal crown and government that ever He would have put forth the least finger of temporal or civil power in the matters of His spiritual affairs and Kingdom. Hence must it lamentably be against the testimony of Christ Jesus for the civil state to impose upon the souls of the people a religion, a worship, a ministry, oaths (in religious and civil affairs), tithes, times, days, marryings, and buryings in holy ground…""
+Roger Williams, The Hireling Ministry None of Christ's, 1652
+Puritan emigration from England came to a near halt between the years 1649 and 1660 because, during that period,
+(A) most Puritans converted to Catholicism
+(B) the New England settlement had become too overcrowded, and colonial legislatures strongly discouraged immigration
+(C) the Puritans controlled the English government
+(D) there was a severe outbreak of disease in New England, discouraging immigration
+(E) most English Puritans were imprisoned for heresy
+(F) the Puritans were persecuted and fled to other parts of Europe
+(G) the English government banned all emigration
+(H) the Puritans were engaged in a civil war in England
+(I) the New England settlements were destroyed by Native American tribes
+(J) the English government offered incentives for Puritans to stay in England",(C),mmlu,history,knowledge,,,MMLU-Pro test qid=4847 (ori_mmlu-high_school_us_history),holdout
+H-HIS-04985,"QUESTION124) This question refers to the following information.
+""XI. As the present sciences are useless for the discovery of effects, so the present system of logic is useless for the discovery of the sciences.
+XIX. There are and can exist but two ways of investigating and discovering truth. The one hurries on rapidly from the senses and particulars to the most general axioms, and from them, as principles and their supposed indisputable truth, derives and discovers the intermediate axioms. This is the way now in use. The other constructs its axioms from the senses and particulars, by ascending continually and gradually, till it finally arrives at the most general axioms, which is the true but unattempted way.
+XXII. Each of these two ways begins from the senses and particulars, and ends in the greatest generalities&…
+XXXVI. We have but one simple method of delivering our sentiments, namely, we must bring men to particulars and their regular series and order, and they must for a while renounce their notions, and begin to form an acquaintance with things.""
+Francis Bacon, English philosopher and essayist, Novum Organum, 1620
+By the 1800s, the method of empirical reasoning reflected in the passage had undergone which of the following changes?
+(A) It had been expanded upon to include non-empirical forms of reasoning.
+(B) It had become a core principle of European culture.
+(C) It had stagnated to the point that the common person had begun to search for a new organizing principle of life.
+(D) It was only used in select areas of academic study.
+(E) It had been replaced entirely by a different method of reasoning.
+(F) It had become so widely accepted that it was no longer questioned.
+(G) It had weakened to the point of irrelevance.
+(H) It had been refined and changed by so many people that it had become unrecognizable to those such as Bacon who had pioneered it.
+(I) It had been altered to incorporate religious beliefs into the scientific process.
+(J) It had been completely dismissed by the scientific community.",(B),mmlu,history,knowledge,,,MMLU-Pro test qid=4985 (ori_mmlu-high_school_european_history),holdout
+H-HIS-05056,"QUESTION125) This question refers to the following information.
+""When the Portuguese go from Macao in China to Japan, they carry much white silk, gold, musk, and porcelain: and they bring from Japan nothing but silver. They have a great carrack which goes there every year and she brings from there every year about six hundred coins: and all this silver of Japan, and two hundred thousand coins more in silver which they bring yearly out of India, they employ to their great advantage in China: and they bring from there gold, musk, silk, copper, porcelains, and many other things very costly and gilded.
+When the Portuguese come to Canton in China to traffic, they must remain there but certain days: and when they come in at the gate of the city, they must enter their names in a book, and when they go out at night they must put out their names. They may not lie in the town all night, but must lie in their boats outside of the town. And, their time expired, if any man remains there, he is imprisoned.""
+Ralph Fitch, an account of his travels to the Far East, 1599 C.E.
+Which of the following developments from the period 1750–1900 C.E. most directly undid the trade patterns mentioned in the first paragraph?
+(A) The discovery of certain goods that the Chinese were interested in purchasing from European merchants
+(B) Enlightenment revolutions in Europe and the Americas
+(C) The Industrial Revolution
+(D) The colonization of Africa",(A),mmlu,history,knowledge,,,MMLU-Pro test qid=5056 (ori_mmlu-high_school_world_history),holdout
+H-HIS-04700,"QUESTION126) This question refers to the following information.
+""At least one of the [world's] societies would have to somehow enormously increase its productivity [in order to achieve global hegemony]. That quantum jump would have to be made before the various scientific, technological, agricultural, and industrial revolutions on which our post-quantum-leap world rests. It could only be accomplished by exploiting the ecosystems, mineral resources, and human assets of whole continents outside the lands of the society making the jump. Western Europe did just that by means of its brutality and guns and, more important, by geographical and ecological luck.""
+Copyright © 2015 Cambridge University Press.
+Alfred Crosby, historian, Ecological Imperialism, 2004
+Crosby's argument in the passage is most likely a response to which of the following developments of the period 1450–1750 C.E.?
+(A) The development of direct trade links between Western Europe and India
+(B) The colonization of North and South America by Western Europeans
+(C) The establishment of the Silk Road
+(D) The increasing development of seafaring technologies
+(E) The beginning of the Industrial Revolution
+(F) The scientific revolution
+(G) The development of the printing press
+(H) The emergence of the Ottoman Empire
+(I) The discovery of Australia by Western Europeans",(B),mmlu,history,knowledge,,,MMLU-Pro test qid=4700 (ori_mmlu-high_school_world_history),holdout
+H-HIS-05050,"QUESTION127) This question refers to the following information.
+The assumption by a government of the office of Reliever-general to the poor is necessarily forbidden by the principle that a government cannot rightly do anything more than protect. In demanding from a citizen contributions for the mitigation of distress … the state is … reversing its function. … To enforce the fundamental law—to take care that every man has freedom to do all that he wills, provided he infringes not the equal freedom of any other man. … [But that] is quite a separate thing from insuring him satisfaction. …
+The poverty of the incapable, the distresses that come upon the imprudent, the starvation of the idle, and those shoulderings aside of the weak by the strong … are the decrees of a large, farseeing benevolence. … When regarded not separately, but in connection with the interests of universal humanity, these harsh fatalities are seen to be full of the highest beneficence.
+Herbert Spencer, Social Statistics: Survival of the Fittest Applied to Humankind, 1851
+From the passage, one may infer that Spencer
+(A) believed that working people should unite for a common cause
+(B) believed that government should ensure satisfaction of its citizens
+(C) supported government intervention in economic matters
+(D) advocated for higher taxes to support social causes
+(E) believed that the government should do more than merely protect its people
+(F) believed in a society where the strong help the weak
+(G) opposed the use of tax money to provide aid to the poor
+(H) advocated for a welfare state",(G),mmlu,history,knowledge,,,MMLU-Pro test qid=5050 (ori_mmlu-high_school_european_history),holdout
+H-HIS-04975,"QUESTION128) This question refers to the following information.
+""Whereas the laws and treaties of the United States, without interfering with the free expression of opinion and sympathy, or with the commercial manufacture or sale of arms or munitions of war, nevertheless impose upon all persons who may be within their territory and jurisdiction the duty of an impartial neutrality during the existence of the contest; And Whereas it is the duty of a neutral government not to permit or suffer the making of its waters subservient to the purposes of war;
+""Now, Therefore, I, Woodrow Wilson, President of the United States of America, in order to preserve the neutrality of the United States…do hereby declare and proclaim….
+""That the statutes and the treaties of the United States and the law of nations alike require that no person, within the territory and jurisdiction of the United States, shall take part, directly or indirectly, in the said wars, but shall remain at peace with all of the said belligerents, and shall maintain a strict and impartial neutrality….""
+Woodrow Wilson, 1914
+Which of the following statements about the Treaty of Versailles is true?
+(A) The United States Senate approved it without any reservations.
+(B) The United States Senate rejected it because it treated Germany too leniently.
+(C) The United States Senate rejected it because it required increased American involvement in European affairs.
+(D) The United States Senate approved it, with reservations concerning the League of Nations.
+(E) The United States Senate approved it because it required decreased American involvement in European affairs.
+(F) The United States Senate approved it, with reservations concerning the division of Eastern Europe.
+(G) It was voted down by the United States Senate because it did not include the provision for an impartial neutrality.
+(H) It was unanimously approved by the United States Senate.
+(I) The United States Senate rejected it because it did not address the issue of neutrality.
+(J) It was never voted on by the United States Senate.",(C),mmlu,history,knowledge,,,MMLU-Pro test qid=4975 (ori_mmlu-high_school_us_history),holdout
+H-HIS-04780,"QUESTION129) What was the Chinese technique of stamped or pounded earth that was used in construction of house walls and defensive structures?
+(A) Ming Dynasty Ceramic Art
+(B) Qin manufacture
+(C) Han Stoneware
+(D) Lung-shan
+(E) Hangzhou Style
+(F) Scapulimancy
+(G) Hang-t'u
+(H) Jomon Pottery
+(I) Tang Sancai
+(J) Yuan Blue-and-white",(G),mmlu,history,knowledge,,,MMLU-Pro test qid=4780 (ori_mmlu-prehistory),holdout
+H-HIS-04758,"QUESTION130) Opportunistic foraging involves:
+(A) increased use of imported or ""exotic"" materials
+(B) strict dietary restrictions and limitations.
+(C) careful planning and scheduling.
+(D) reliance on food storage and preservation.
+(E) focusing on one specific type of food source.
+(F) hunting large game animals.
+(G) farming and cultivation of crops.
+(H) reliance on steady sources of food such as shellfish.
+(I) little planning
+(J) using advanced tools and techniques.",(I),mmlu,history,knowledge,,,MMLU-Pro test qid=4758 (ori_mmlu-prehistory),holdout
+H-HIS-05015,"QUESTION131) This question refers to the following information.
+""Wherever I go—the street, the shop, the house, or the steamboat—I hear the people talk in such a way as to indicate that they are yet unable to conceive of the Negro as possessing any rights at all. Men who are honorable in their dealings with their white neighbors will cheat a Negro without feeling a single twinge of their honor. To kill a Negro they do not deem murder; to debauch a Negro woman they do not think fornication; to take the property away from a Negro they do not consider robbery. The people boast that when they get freedmen affairs in their own hands, to use their own classic expression, 'the niggers will catch hell.'
+""The reason of all this is simple and manifest. The whites esteem the blacks their property by natural right, and however much they may admit that the individual relations of masters and slaves have been destroyed by the war and the President's emancipation proclamation, they still have an ingrained feeling that the blacks at large belong to the whites at large, and whenever opportunity serves they treat the colored people just as their profit, caprice or passion may dictate.""
+—Congressional testimony of Col. Samuel Thomas, Assistant Commissioner, Bureau of Refugees, Freedmen and Abandoned Lands, 1865
+Which of the following factors did Alexander Hamilton believe was a source for the problems in the excerpt from Federalist #15?
+(A) economic class divisions among the American people that prevented them from forging a unified vision.
+(B) a failure of American policy-makers to abandon mercantilist principles and to embrace a laissez-faire approach to trade.
+(C) The absence of a proper legal system to enforce the law.
+(D) The lack of economic development and industrialization.
+(E) A lack of proper education among the American people.
+(F) The lack of a strong military force to maintain peace and order.
+(G) The persistence of slavery and racial discrimination.
+(H) a weak central government without the powers to address pressing issues.
+(I) The absence of a unified national identity among the American people.
+(J) an unhealthy obsession among the American people with religion and individual salvation, at the expense of interest in solving practical national problems.",(H),mmlu,history,knowledge,,,MMLU-Pro test qid=5015 (ori_mmlu-high_school_us_history),holdout
+H-HIS-04737,"QUESTION132) There is evidence that premodern Homo sapiens existed:
+(A) 500,000 to 100,000 years ago.
+(B) 800,000 to 200,000 years ago.
+(C) 200,000 to 50,000 years ago.
+(D) 700,000 to 40,000 years ago.
+(E) 600,000 to 30,000 years ago.
+(F) 100,000 to 10,000 years ago.
+(G) 1,000,000 to 500,000 years ago.
+(H) 900,000 to 10,000 years ago.
+(I) 400,000 to 10,000 years ago.
+(J) 300,000 to 20,000 years ago.",(E),mmlu,history,knowledge,,,MMLU-Pro test qid=4737 (ori_mmlu-prehistory),holdout
+H-HIS-05054,"QUESTION133) This question refers to the following information.
+The following excerpt is from a speech by Vladimir I. Lenin.
+The independence of our country cannot be upheld unless we have an adequate industrial basis for defense. And such an industrial basis cannot be created if our industry is not more highly developed technically. That is why a fast rate of development of our industry is necessary and imperative. We cannot go on indefinitely, that is, for too long a period, basing the Soviet regime and socialist construction on two different foundations, the foundation of the most large-scale and united socialist industry and the foundation of the most scattered and backward, small commodity economy of the peasants. We must gradually, but systematically and persistently, place our agriculture on a new technical basis, the basis of large-scale production, and bring it up to the level of socialist industry. Either we accomplish this task—in which case the final victory of socialism in our country will be assured, or we turn away from it and do not accomplish it—in which case a return to capitalism may become inevitable.
+—Vladimir I. Lenin Industrialization of the Country and the Right Deviation in the C.P.S.U., November 19,1928
+What was the result of Stalin's attempt to fix this problem?
+(A) The Soviet Union saw steady growth in agriculture but industrial production fell behind.
+(B) The Soviet Union saw temporary growth in industry, followed by a rapid decline.
+(C) The Soviet Union saw steady growth in industry and a decline in agriculture.
+(D) The Soviet Union saw steady decline in both industry and agriculture.
+(E) The Soviet Union saw a decline in both industry and agriculture, but then rebounded.
+(F) The Soviet Union's industrial and agricultural sectors remained stagnant.
+(G) The Soviet Union saw a rapid growth in both industry and agriculture, followed by a catastrophic collapse.
+(H) The Soviet Union saw steady growth in both industry and agriculture.
+(I) The Soviet Union saw a decline in industry but steady growth in agriculture.
+(J) The Soviet Union became the world's leading industrial power.",(C),mmlu,history,knowledge,,,MMLU-Pro test qid=5054 (ori_mmlu-high_school_european_history),holdout
+H-HIS-04825,"QUESTION134) This question refers to the following information.
+""The only force which is strong enough to break down social convention is economic necessity. . . . The economic necessity which has forced women out of the home and into the world of business has completely annihilated the old idea that a woman should eat only in the privacy of her household or in the homes of her friends, has created the absolutely new social phenomenon of women eating in public, unescorted by men, by the tens of thousands, and has given rise to a wholly new phase of the restaurant business.""
+—The New York Times, October 15, 1905
+The scenario described in the passage above is most directly reflected in the ideas of which of the following?
+(A) Civil Rights Act of 1964.
+(B) Pure Food and Drug Act.
+(C) The Social Security Act
+(D) The Glass-Steagall Act
+(E) The 19th Amendment
+(F) The Emancipation Proclamation
+(G) The Americans with Disabilities Act
+(H) Interstate Commerce Act.
+(I) Equal Rights Amendment.
+(J) The Fair Labor Standards Act",(I),mmlu,history,knowledge,,,MMLU-Pro test qid=4825 (ori_mmlu-high_school_us_history),holdout
+H-HIS-04782,"QUESTION135) Taphonomy is:
+(A) the study of plant and animal life from a particular period in history.
+(B) a study of the spatial relationships among artifacts, ecofacts, and features.
+(C) the study of human behavior and culture.
+(D) a technique to determine the age of artifacts based on their position in the soil.
+(E) a dating technique based on the decay of a radioactive isotope of bone.
+(F) a study of the relationships between humans and their environment.
+(G) a systematic classification based on similarities and differences.
+(H) a technique used to identify the materials an artifact is made from.
+(I) the study of how materials ended up in a particular place.",(I),mmlu,history,knowledge,,,MMLU-Pro test qid=4782 (ori_mmlu-prehistory),holdout
+H-HIS-04974,"QUESTION136) This question refers to the following information.
+""Wherever I go—the street, the shop, the house, or the steamboat—I hear the people talk in such a way as to indicate that they are yet unable to conceive of the Negro as possessing any rights at all. Men who are honorable in their dealings with their white neighbors will cheat a Negro without feeling a single twinge of their honor. To kill a Negro they do not deem murder; to debauch a Negro woman they do not think fornication; to take the property away from a Negro they do not consider robbery. The people boast that when they get freedmen affairs in their own hands, to use their own classic expression, 'the niggers will catch hell.'
+""The reason of all this is simple and manifest. The whites esteem the blacks their property by natural right, and however much they may admit that the individual relations of masters and slaves have been destroyed by the war and the President's emancipation proclamation, they still have an ingrained feeling that the blacks at large belong to the whites at large, and whenever opportunity serves they treat the colored people just as their profit, caprice or passion may dictate.""
+—Congressional testimony of Col. Samuel Thomas, Assistant Commissioner, Bureau of Refugees, Freedmen and Abandoned Lands, 1865
+To address the problems identified in Federalist #15, Hamilton proposed
+(A) Banning the slave trade to promote equality among all races.
+(B) Implementing a system of federal taxation to boost the national economy.
+(C) Encouraging industrialization and urbanization to improve living standards.
+(D) Implementing a national education system to improve literacy rates.
+(E) forging alliances with American Indian nations to present a united front to European powers.
+(F) Establishing a national bank to control the country's finances.
+(G) Introducing a bill of rights to protect individual liberties.
+(H) increasing spending on military forces and cutting spending on social programs.
+(I) adopting a new constitution in order to create a more national government.
+(J) abandoning an isolationist approach to foreign policy and adopting a more aggressive and interventionist stance.",(I),mmlu,history,knowledge,,,MMLU-Pro test qid=4974 (ori_mmlu-high_school_us_history),holdout
+H-HIS-04953,"QUESTION137) This question refers to the following information.
+Oh, shame on you, poor Winter King!
+What's this that you have done?
+Is 't not a very naughty thing
+To snatch the kaiser's crown?
+Now you will have to stay away
+Alike from Rhine and Prague,
+And more than that-shame and dismay
+Your days and nights will plague.
+Right well you knew, and all the world,
+Right well they know this thing,
+That Ferdinand alone can be
+Bohemia's lawful king.
+So come, dear Fritz, rouse up and go
+To Ferdinand, your king,
+And beg him graciously to show
+Full pardon for your sin.
+""Poor Winter King,"" seventeenth-century song
+Which of the following is an important underlying issue in this song?
+(A) Political corruption
+(B) Civil disobedience
+(C) Rules of royal succession
+(D) Gender inequality
+(E) Social class conflicts
+(F) Diplomatic relations between nations
+(G) Environmental concerns
+(H) Religious conflict
+(I) Economic instability
+(J) Military stalemate",(H),mmlu,history,knowledge,,,MMLU-Pro test qid=4953 (ori_mmlu-high_school_world_history),holdout
+H-HIS-04902,"QUESTION138) Research on C3 and C4 pathways indicates that changes in plant communities were associated with a transition in the diets of ancient hominids from:
+(A) meat to fruits and vegetables.
+(B) species focused on grasses to fruits and vegetables.
+(C) nuts and fruits to fish.
+(D) nuts and fruits to species more focused on grasses.
+(E) species focused on grasses to meat.
+(F) fruits and vegetables to fish.
+(G) species focused on grasses to nuts and fruits.
+(H) fruits and vegetables to species more focused on grasses.
+(I) meat to species more focused on grasses.
+(J) fish to fruits and vegetables.",(D),mmlu,history,knowledge,,,MMLU-Pro test qid=4902 (ori_mmlu-prehistory),holdout
+H-HIS-05003,"QUESTION139) The Egyptian system of hieroglyphics:
+(A) was a simple form of writing with one symbol representing one word
+(B) all of the above
+(C) appears to have developed suddenly
+(D) did not use pictographs
+(E) was borrowed from the Sumerians
+(F) was only deciphered in the 20th century
+(G) was only used for religious texts
+(H) was replaced by the Latin alphabet during the Roman period
+(I) was the earliest form of writing in the world
+(J) was only used by the royal family",(C),mmlu,history,knowledge,,,MMLU-Pro test qid=5003 (ori_mmlu-prehistory),holdout
+H-HIS-04698,"QUESTION140) This question refers to the following information.
+Literacy rates among the Russian-speaking population of late Imperial Russia and the Soviet Union, 1897–1955
+Literacy Rate
+1897  24%
+1917  45%
+1926  56%
+1937  75%
+1939  81.10%
+1955  99.90%
+Source: Census data and Soviet Ministry of Education
+Which of the following segments of the Russian/Soviet population would probably have benefited most from the rising literacy rates depicted in the chart?
+(A) Industrial laborers in major cities
+(B) Officers in the armed forces
+(C) The urban middle class
+(D) Members of the Russian Orthodox clergy
+(E) The Russian nobility
+(F) Foreign diplomats stationed in Russia
+(G) Russian-speaking immigrants in non-Russian territories
+(H) The rural peasantry
+(I) Members of the Russian Imperial family
+(J) Artists and writers of the time",(H),mmlu,history,knowledge,,,MMLU-Pro test qid=4698 (ori_mmlu-high_school_world_history),holdout
+H-HIS-04672,"QUESTION141) What did the Moche build at the heart of their urban center?
+(A) the Temple of the Feathered Serpent
+(B) an enormous walled-in precinct of elite residences
+(C) the Palace of the Painted Walls
+(D) a complex irrigation system
+(E) the Pyramid of the Sun
+(F) the Tower of Moche
+(G) an extensive library of their written records
+(H) a central marketplace for trade
+(I) a vast complex of temples and artisan workshops
+(J) an amphitheater for gladiatorial combats",(E),mmlu,history,knowledge,,,MMLU-Pro test qid=4672 (ori_mmlu-prehistory),holdout
+H-HIS-04790,"QUESTION142) This question refers to the following information.
+""With 78 percent of the Union electorate casting ballots, Lincoln was reelected in an Electoral College landslide, 212 to McClellan's 21. The 55% popular vote for the president was the third largest in the nineteenth century, surpassed only by Jackson's first victory in 1828 and Grant's reelection in 1872. McClellan won only New Jersey, Delaware, and Kentucky. Republicans drew support from native-born farmers, skilled and professional workers, those of New England descent, younger voters, and military personnel. Democrats were strongest in the cities and among Irish- and German-Americans (the most populous immigrant groups). It has been estimated that Lincoln received 78% of the vote of Union soldiers and sailors. The figure was not necessary for his reelection, but was perhaps the margin of victory in a few close states and, more importantly, of great symbolic value. Republicans also gained seats in Congress to retain unassailable control, 149 to 42 in the House and 42 to 10 in the Senate; took back several state legislatures; and lost only the governorship of New Jersey (McClellan's home state).""
+Election of 1864, Harpweek.com
+Which of the following conclusions is best supported by the excerpt above?
+(A) Republicans managed to gain control of Congress through the efforts of Lincoln to campaign on their behalf.
+(B) Lincoln won the Election of 1864 due to Union successes during the Civil War.
+(C) McClellan's home state, New Jersey, was the only state where he had significant support.
+(D) The number of votes cast in the Election of 1864 was one of the lowest in the nineteenth century.
+(E) The majority of the votes for Lincoln were from the younger demographic.
+(F) The majority of Lincoln's votes came from military personnel.
+(G) The Democrats' stronghold was in the rural areas and among farmers.
+(H) Lincoln received more votes in the heavily populated states of the North, while McClellan won more sparsely populated states.
+(I) The Emancipation Proclamation mobilized black voters in the South to vote for Lincoln in the Election of 1864.
+(J) Lincoln's victory was primarily due to the support of the immigrant population.",(H),mmlu,history,knowledge,,,MMLU-Pro test qid=4790 (ori_mmlu-high_school_us_history),holdout
+H-HIS-04761,"QUESTION143) Homo habilis emerged around ________ years ago; Homo erectus followed at around _________ years ago.
+(A) 1.8 million; 1.2 million
+(B) 2.5 million; 1.8 million
+(C) 1.4 million; 800,000
+(D) 4.5 million; 3.2 million
+(E) 2 million; 1.5 million
+(F) 3 million; 2 million
+(G) 4 million; 2.5 million
+(H) 1.5 million; 1 million
+(I) 3.6 million; 2.8 million
+(J) 5 million; 3.5 million",(B),mmlu,history,knowledge,,,MMLU-Pro test qid=4761 (ori_mmlu-prehistory),holdout
+H-HIS-04978,"QUESTION144) This question refers to the following information.
+Perhaps, however, I am more conscious of the importance of civil liberties in this particular moment of our history than anyone else, because I travel through the country and meet people and see things that have happened to little people, I realize what it means to democracy to preserve our civil liberties.
+All through the years we have had to fight for civil liberty, and we know that there are times when the light grows rather dim, and every time that happens democracy is in danger. Now, largely because of the troubled state of the world as a whole, civil liberties have disappeared in many other countries.
+It is impossible, of course, to be at war and keep freedom of the press and freedom of speech and freedom of assembly. They disappear automatically. And so in many countries where ordinarily they were safe, today they have gone. In other countries, even before war came, not only freedom of the press and freedom of assembly, and freedom of speech disappeared, but freedom of religion disappeared.
+And so we know here in this country, we have a grave responsibility. We are at peace. We have no reason for the fears which govern so many other peoples throughout the world; therefore, we have to guard the freedoms of democracy.
+—Eleanor Roosevelt, Address to the American Civil Liberties Union, Chicago, Illinois, March 14, 1940
+In her speech, Eleanor Roosevelt alluded to the earlier threat to civil liberties created by which of the following?
+(A) The Great Depression
+(B) World War I
+(C) The War of 1812
+(D) The Cold War
+(E) The American Revolutionary War
+(F) The New Deal
+(G) The Korean War
+(H) The Civil Rights Movement
+(I) The Vietnam War
+(J) The Spanish-American War",(B),mmlu,history,knowledge,,,MMLU-Pro test qid=4978 (ori_mmlu-high_school_us_history),holdout
+H-HIS-04898,"QUESTION145) This question refers to the following information.
+""Our constitution does not copy the laws of neighboring states; we are rather a pattern to others than imitators ourselves. Its administration favors the many instead of the few; this is why it is called a democracy. If we look to the laws, they afford equal justice to all in their private differences; if no social standing, advancement in public life falls to reputation for capacity, class considerations not being allowed to interfere with merit; nor again does poverty bar the way, if a man is able to serve the state, he is not hindered by the obscurity of his condition. The freedom which we enjoy in our government extends also to our ordinary life. There, far from exercising a jealous surveillance over each other, we do not feel called upon to be angry with our neighbor for doing what he likes, or even to indulge in those injurious looks which cannot fail to be offensive, although they inflict no positive penalty. But all this ease in our private relations does not make us lawless as citizens. Against this fear is our chief safeguard, teaching us to obey the magistrates and the laws, particularly such as regard the protection of the injured, whether they are actually on the statute book, or belong to that code which, although unwritten, yet cannot be broken without acknowledged disgrace.""
+Thucydides, History of the Peloponnesian War, ca. 415 B.C.E.
+During the time period in which this text was written, who was allowed to participate in the Greek democratic process?
+(A) All children born within the geographic boundaries of the state
+(B) All adult men who have served in the military
+(C) All adult men born within the geographic boundaries of the state
+(D) Only the wealthy and influential men of the state
+(E) All adult men and women who were citizens of the state by birth
+(F) All adult men who were citizens of the state by birth
+(G) All adult men, regardless of their birthplace
+(H) All adult men and women born within the geographic boundaries of the state
+(I) All adult men and women, regardless of their birthplace
+(J) Only those who were educated and could read and write",(F),mmlu,history,knowledge,,,MMLU-Pro test qid=4898 (ori_mmlu-high_school_world_history),holdout
+H-HIS-05020,"QUESTION146) This question refers to the following information.
+""We have witnessed for more than a quarter of a century the struggles of the two great political parties for power and plunder, while grievous wrongs have been inflicted upon the suffering people. We charge that the controlling influences dominating both these parties have permitted the existing dreadful conditions to develop without serious effort to prevent or restrain them. Neither do they now promise us any substantial reform. They have agreed together to ignore, in the coming campaign, every issue but one. They propose to drown the outcries of a plundered people with the uproar of a sham battle over the tariff, so that capitalists, corporations, national banks, rings, trusts, watered stock, the demonetization of silver and the oppressions of the usurers may all be lost sight of. They propose to sacrifice our homes, lives, and children on the altar of mammon; to destroy the multitude in order to secure corruption funds from the millionaires.
+""Assembled on the anniversary of the birthday of the nation, and filled with the spirit of the grand general and chief who established our independence, we seek to restore the government of the Republic to the hands of 'the plain people,' with which class it originated. We assert our purposes to be identical with the purposes of the National Constitution; to form a more perfect union and establish justice, insure domestic tranquillity, provide for the common defence, promote the general welfare, and secure the blessings of liberty for ourselves and our posterity.""
+Populist Party Platform, 1892
+Which of the following was most directly a cause of the success of the Populist party?
+(A) The success of the Populist party was due to the widespread implementation of the gold standard.
+(B) The Great Depression of the 1890s led to the success of the Populist party.
+(C) The Populist party gained success due to the rise of labor unions in the industrial North.
+(D) The success of the Populist party was a direct result of the prohibition movement.
+(E) After the Civil War, westward migration slowed, causing a long-term recession in many Western territories.
+(F) The expansion of the railroads in the West led to the success of the Populist party.
+(G) Western farmers resisted the mechanization of agriculture and resented government interference in rural affairs.
+(H) The growth of corporate power and banking interests inspired rural activists to lobby for political reform.
+(I) Western farmers and ranchers favored conservation and organized to promote the National Parks system.
+(J) The Populist party was successful due to the growing discontent with the Federal Reserve System.",(H),mmlu,history,knowledge,,,MMLU-Pro test qid=5020 (ori_mmlu-high_school_us_history),holdout
+H-HIS-04926,"QUESTION147) According to one theory, the power of Ancestral Pueblo elites emerged when certain groups:
+(A) created intricate pottery and jewelry.
+(B) discovered the use of fire.
+(C) invented the wheel.
+(D) stored food surpluses in good years for distribution in bad years.
+(E) established trade routes with distant cultures.
+(F) constructed monuments and elaborate multi-storied cliff dwellings.
+(G) introduced advanced farming techniques.
+(H) predicted astronomical events such as eclipses and meteor showers.
+(I) incorporated other societies through conquest warfare.
+(J) developed a written language.",(D),mmlu,history,knowledge,,,MMLU-Pro test qid=4926 (ori_mmlu-prehistory),holdout
+H-HIS-04753,"QUESTION148) Markings found on the mud-bricks of Huaca del Sol are probably:
+(A) instructions for the builders written there by the engineers.
+(B) random scratches and not a meaningful script or written language.
+(C) intended to identify the local group that had produced them.
+(D) simple arithmetic performed by carpenters on the building site.",(C),mmlu,history,knowledge,,,MMLU-Pro test qid=4753 (ori_mmlu-prehistory),holdout
+H-HIS-05016,"QUESTION149) This question refers to the following information.
+""I marvel not a little, right worshipful, that since the first discovery of America (which is now full four score and ten years), after so great conquests and plantings of the Spaniards and Portuguese there, that we of England could never have the grace to set fast footing in such fertile and temperate places as are left as yet unpossessed of them. But . . . I conceive great hope that the time approacheth and now is that we of England may share and part stakes [divide the prize] (if we will ourselves) both with the Spaniard and the Portuguese in part of America and other regions as yet undiscovered.
+""And surely if there were in us that desire to advance the honor of our country which ought to be in every good man, we would not all this while have [neglected] the possessing of these lands which of equity and right appertain unto us, as by the discourses that follow shall appear most plainly.""
+—Richard Hakluyt, Divers Voyages Touching the Discovery of America and the Islands Adjacent, 1582
+The ideas expressed in the passage above most closely reflect the influence of which of the following?
+(A) The cultural movement of the Renaissance.
+(B) The Enlightenment philosophy of natural rights.
+(C) The social contract theory.
+(D) The political philosophy of absolutism.
+(E) The economic policy of mercantilism.
+(F) The economic policy of capitalism.
+(G) The religious philosophy of conversion.
+(H) The religious philosophy of predestination.
+(I) The theory of divine right of kings.
+(J) The philosophy of colonialism.",(E),mmlu,history,knowledge,,,MMLU-Pro test qid=5016 (ori_mmlu-high_school_us_history),holdout
+H-HIS-05014,"QUESTION150) This question refers to the following information.
+""We conclude that, in the field of public education, the doctrine of ""separate but equal"" has no place. Separate educational facilities are inherently unequal. Therefore, we hold that the plaintiffs and others similarly situated for whom the actions have been brought are, by reason of the segregation complained of, deprived of the equal protection of the laws guaranteed by the Fourteenth Amendment.""
+Brown v. Board of Education, 1954
+Desegregation of schools was, in part, a response to unfulfilled promises from which of the following initiatives?
+(A) The New Deal
+(B) The Fair Deal
+(C) The New Frontier
+(D) Reconstruction
+(E) The Square Deal
+(F) The Great Society
+(G) The Progressive Era
+(H) The War on Poverty
+(I) The Emancipation Proclamation
+(J) The Civil Rights Act",(D),mmlu,history,knowledge,,,MMLU-Pro test qid=5014 (ori_mmlu-high_school_us_history),holdout
