@@ -1,0 +1,151 @@
+﻿question_id,subject,gold,pred,correct,calls,forced,votes,query
+H-LAW-01366,law,J,H,0,3,1,H,wealth-based employment discrimination equal protection rational basis scrutiny public employment property interest due process
+H-LAW-01548,law,E,J,0,2,0,J,admissibility of prior bad acts witness testimony defamation truth defense character evidence hearsay extrinsic evidence bar exam evidence
+H-LAW-01489,law,D,D,1,2,0,D,origin of natural law concept Greek philosophy Roman law French Revolution American Revolution
+H-LAW-01691,law,J,I,0,3,1,I,waiver of jury trial right consequences informed defendant self-representation right appointed counsel attorney fee reimbursement statute felony
+H-LAW-01868,law,C,C,1,3,1,C,admissibility of subsequent remedial measures evidence employer firing employee after accident wrongful death evidence rules
+H-LAW-01356,law,B,B,1,3,1,B,admissibility of photographs as evidence authentication hearsay best evidence rule marriage proof inheritance legitimation
+H-LAW-01934,law,B,C,0,3,1,C,resisting arrest unlawful arrest defense assault self-defense police excessive force jury conflicting accounts
+H-LAW-01014,law,F,C,0,2,0,C,easement appurtenant merger doctrine recorded easement subsequent conveyance survival
+H-LAW-01645,law,H,H,1,2,0,H,federal jury instruction preservation objection contributory negligence proposed instruction no objection appeal waiver
+H-LAW-01591,law,B,D,0,3,1,D,UCC rejection of non-conforming goods cure of defective shipment tender of conforming goods buyer refusal to accept subsequent shipment
+H-LAW-01408,law,F,F,1,3,1,F,admissibility of evidence decedent's extramarital affair wrongful death loss of society companionship cross-examination relevance prejudice
+H-LAW-00922,law,D,D,1,2,0,D,Uniform Commercial Code contract classification sale of goods Article 2 crops timber severance services real property employment
+H-LAW-00901,law,G,D,0,3,1,D,warrantless arrest legal requirements misdemeanor felony probable cause presence exceptions
+H-LAW-01197,law,B,B,1,3,1,B,contract law conditions precedent concurrent conditions implied condition subsequent roof repair oral contract enforceability
+H-LAW-00924,law,J,J,1,3,1,J,letter agreement essential terms binding contract specific performance down payment attorney final document
+H-LAW-01524,law,F,F,1,2,0,F,ex post facto clause retroactive criminal law statute clarification computer virus interference government
+H-LAW-01446,law,G,B,0,3,1,B,battle of the forms arbitration clause seller acknowledgment buyer silence UCC contract formation
+H-LAW-01301,law,C,C,1,3,1,C,specific performance promise to lend money construction contract real estate law adequacy of legal remedy
+H-LAW-01092,law,G,G,1,3,1,G,Fifth Amendment privilege business records subpoena grand jury money laundering compelled production
+H-LAW-01047,law,C,C,1,3,1,C,United States v. Brown bill of attainder Communist labor union statute constitutional law
+H-LAW-01435,law,I,I,1,3,1,I,easement appurtenant runs with the land recorded agreement perpetual use pathway servient estate binds subsequent owners
+H-LAW-01739,law,G,D,0,3,1,D,adverse possession statutory period abandonment interruption continuous possession fee simple owner ejectment
+H-LAW-00981,law,I,I,1,2,0,I,state law requiring senior citizen discounted admission fees racetrack bond agreement Contracts Clause impairment of contract obligation constitutional law
+H-LAW-01815,law,G,G,1,3,1,G,age restriction candidacy public office constitutional law strict scrutiny rational basis fundamental right
+H-LAW-01046,law,C,C,1,3,1,C,necessity defense trespass survival cabin food compensation property law
+H-LAW-01324,law,B,D,0,3,1,D,attempted sale of narcotics oregano false pretenses solicitation elements criminal law
+H-LAW-01028,law,B,B,1,2,0,B,defamation public figure actual malice New York Times v. Sullivan newspaper liability
+H-LAW-01248,law,D,D,1,3,1,D,dormant Commerce Clause state medical optometry licensing statute constitutional defense legitimate state interest
+H-LAW-01661,law,A,A,1,2,0,A,Osman v UK 1998 European Court of Human Rights positive obligation test elements Article 2 right to life
+H-LAW-01567,law,H,I,0,3,1,I,first-degree murder definition knowingly willfully causing death mens rea acquittal accidental discharge trick gun mistake of fact bar exam
+H-PSY-02283,psychology,H,H,1,2,0,H,rules governing the placement of words and phrases in a sentence syntax definition
+H-PSY-02566,psychology,B,B,1,2,0,B,strategies to reduce intergroup hostility among junior high school students cooperative learning superordinate goals intergroup contact
+H-PSY-02164,psychology,C,C,1,2,0,C,Kohler ape studies insight learning Gestalt psychology
+H-PSY-02022,psychology,I,I,1,2,0,I,afterimage complementary color opponent process yellow stare white paper
+H-PSY-02575,psychology,D,D,1,3,1,D,Stress Inoculation Training skills acquisition rehearsal practice cognition preparation definitions incorrect step inexperienced therapist
+H-PSY-02351,psychology,B,B,1,2,0,B,affiliation need psychology definition motivation social interaction
+H-PSY-02494,psychology,G,G,1,2,0,G,construct validity definition psychometrics theoretical construct measurement
+H-PSY-02800,psychology,C,C,1,2,0,C,Freud psychosexual stages of development oral anal phallic latency genital
+H-PSY-02385,psychology,I,H,0,3,1,H,clinical psychologist vacation absence ethical guidelines client communication emergency coverage
+H-PSY-02501,psychology,C,C,1,2,0,C,phobic reactions acquired through association with fear stimulus classical conditioning behavioral perspective
+H-PSY-02238,psychology,J,J,1,2,0,J,fatigue and workplace accidents accident frequency
+H-PSY-02779,psychology,H,H,1,2,0,H,variable ratio vs fixed ratio reinforcement schedules extinction resistance habituation
+H-PSY-02051,psychology,F,F,1,2,0,F,human discrimination learning definition two stimuli rewarded punished
+H-PSY-02144,psychology,D,G,0,3,1,G,reticular formation reticular activating system functions alertness consciousness sleep-wake cycle pain hunger thirst auditory decussation taste speech memory coordination
+H-PSY-02457,psychology,A,A,1,2,0,A,statistical power significance nonsignificance informativeness hypothesis testing
+H-PSY-02624,psychology,E,E,1,3,1,E,maternal recall accuracy children's developmental social history most accurate domain
+H-PSY-02235,psychology,A,A,1,2,0,A,money as an extrinsic goal psychology classification
+H-PSY-02050,psychology,D,I,0,2,0,I,three theories of intelligence names and descriptions
+H-PSY-02484,psychology,G,G,1,2,0,G,factor analysis intelligence underlying traits descriptive categories
+H-PSY-02205,psychology,D,D,1,2,0,D,Strange Situation Procedure attachment types secure resistant insecure avoidant disorganized infant behavior
+H-PSY-02610,psychology,J,J,1,2,0,J,function of theories of personality in psychology research and understanding human behavior
+H-PSY-02043,psychology,J,J,1,2,0,J,Baumrind 1967 preschooler personality discipline parenting styles socializing agent family
+H-PSY-02535,psychology,D,D,1,2,0,D,identical twins raised apart behavior differences attributed to environment
+H-PSY-02693,psychology,G,G,1,2,0,G,secondary prevention community mental health definition goal
+H-PSY-02726,psychology,C,C,1,2,0,C,repetitive checking behavior psychology obsessive-compulsive compulsive behavior definition
+H-PSY-02092,psychology,E,C,0,3,1,C,inoculation theory weak refutations psychological resistance to persuasion
+H-PSY-02743,psychology,D,D,1,2,0,D,definition of language and its elements phonemes morphemes syntax prosody linguistics
+H-PSY-02802,psychology,G,G,1,2,0,G,psychosomatic disorders definition treatment psychological factors organic pathology
+H-PSY-02000,psychology,H,H,1,2,0,H,Attentional load theory definition processing ignored stimulus attended stimulus
+H-PSY-02137,psychology,A,D,0,3,1,D,countertransference management therapist referral ethics psychotherapy
+H-BUS-00677,business,H,J,0,3,1,J,automobile insurance policy cancellation refund calculation premium prorated
+H-BUS-00471,business,F,F,1,2,0,F,"how to calculate tax rate in dollars per $1,000 of assessed valuation with capital budget and other revenue"
+H-BUS-00814,business,I,I,1,2,0,I,Fred Lowes typewriter salesman commission 12 typewriters $15 each
+H-BUS-00495,business,B,C,0,2,0,C,normative theory most similar to corporate profit maximization Friedman shareholder theory
+H-BUS-00849,business,B,B,1,3,1,B,installment plan interest rate calculation down payment monthly payments annual interest rate formula
+H-BUS-00723,business,H,H,1,2,0,H,revenue maximization linear demand price quantity calculus optimal price
+H-BUS-00771,business,G,G,1,2,0,G,bond pricing formula present value coupon payments market interest rate fair value calculation
+H-BUS-00655,business,F,F,1,2,0,F,installment payment flat fee service charge true interest rate calculation lawn mower
+H-BUS-00842,business,A,A,1,2,0,A,selling price is 135 percent of cost price find percent of gain
+H-BUS-00297,business,E,J,0,2,0,J,net price trade discount calculation list price minus discount
+H-BUS-00773,business,J,J,1,2,0,J,50/100 bodily injury insurance coverage limits per person per accident total damages payment calculation
+H-BUS-00859,business,I,I,1,2,0,I,straight-line depreciation formula annual depreciation cost salvage value useful life
+H-BUS-00691,business,F,D,0,3,1,D,SMART acronym definition Specific Measurable Achievable Relevant Time-bound
+H-BUS-00622,business,D,D,1,2,0,D,ethical absolutism vs ethical relativism vs ethical subjectivism rational determination of moral principles context dependent subjective morality
+H-BUS-00648,business,I,I,1,2,0,I,monthly telephone bill averaged 17.05 last year 10% more than previous year what was previous year charge
+H-BUS-00467,business,D,D,1,2,0,D,installment plan finance charge monthly payment calculation amount to be financed truck purchase
+H-BUS-00365,business,H,H,1,2,0,H,assumptions of the rational decision making model not an assumption
+H-BUS-00497,business,C,C,1,3,1,C,"Replacing supply chains with"" ""product"" ""redesign"" ""firm"" ""produces"" sentence completion"
+H-BUS-00226,business,H,H,1,2,0,H,real estate tax calculation assessed value mills per dollar formula
+H-BUS-00215,business,A,A,1,2,0,A,how to calculate stock option price using average of high and low prices 95% of daily average
+H-BUS-00533,business,I,I,1,2,0,I,draft discount proceeds calculation 5% 90 days 5.5% 30 days before maturity collection fee 360 day year
+H-BUS-00182,business,A,A,1,2,0,A,Steven Fox Maxi-Power Vacuum Cleaner salesman income calculation 14 cleaners 25% commission accessories supplies
+H-BUS-00662,business,B,J,0,2,0,J,percent markdown formula original price sale price calculation
+H-BUS-00083,business,D,H,0,2,0,H,"ensuring that one individual does not carry the burden of a whole work task"" referred to as work delegation workload balancing work distribution work specialisation work rotation work redundancy work shift work division work schedule work design"
+H-BUS-00457,business,E,E,1,2,0,E,simple interest exact time calculation days March 15 to August 12 8% annual rate
+H-BUS-00124,business,A,A,1,2,0,A,gig economy definition flexibility risk autonomy social welfare structures
+H-BUS-00815,business,D,A,0,2,0,,term insurance semiannual premium calculation 5-year policy education insurance payout death benefit
+H-BUS-00418,business,E,E,1,2,0,E,sum of sales representative expenses Danvers 203.75 Halleck 187.50 Isaac 185 Meade 176.85 Munez 163.90 Wooten 214
+H-BUS-00752,business,F,F,1,2,0,F,trade discount percentage formula list price discount amount
+H-BUS-00557,business,B,B,1,2,0,B,optimal bid for contractor uniform distribution low bid expected profit maximization
+H-PHI-10927,philosophy,I,I,1,2,0,I,fallacy suppressing evidence by claiming source is flawed no true relationship between flaw and reliability poisoning the well
+H-PHI-11266,philosophy,I,B,0,2,0,B,"Peter Singer ""All Animals Are Equal"" principle of equal consideration"
+H-PHI-11255,philosophy,B,B,1,2,0,B,epistemic circularity impossibility justifying internal perspective without external standard philosophical problem
+H-PHI-10942,philosophy,F,F,1,2,0,F,Anscombe critique Sidgwick badness of action consequentialism duties
+H-PHI-10951,philosophy,A,A,1,2,0,A,"predicate logic translation ""Abdul and Cleopatra are Egyptian"" conjunction predicate logic"
+H-PHI-11010,philosophy,G,G,1,2,0,G,"horse laugh fallacy"" sarcastic response ""yeah right"" logical fallacy definition"
+H-PHI-11030,philosophy,D,D,1,2,0,D,Socrates virtue is knowledge unexamined life not worth living relationship
+H-PHI-11229,philosophy,I,F,0,2,0,F,Peter Singer principle of equality equal consideration differential treatment
+H-PHI-11034,philosophy,C,C,1,3,1,C,"predicate logic translation ""if and only if"" biconditional atomic predicates individual constants"
+H-PHI-10991,philosophy,C,C,1,2,0,C,"predicate logic translation ""some CEO is wealthier than everyone"" quantifier scope"
+H-PHI-10788,philosophy,E,B,0,2,0,B,"most common form of cosmopolitanism"" obligation assist those in need poverty basic human rights"
+H-PHI-11088,philosophy,E,E,1,2,0,E,"Stephen Macedo Rawls theory of justice ""well-off"" standpoint policies justifiability"
+H-PHI-11201,philosophy,E,J,0,3,1,J,Arthur critique Singer world hunger poverty principles ignored
+H-PHI-11161,philosophy,H,H,1,2,0,H,"predicate logic translation ""some firefighters rescue victims from danger"" Rxyz Dx Fx Vx"
+H-PHI-10923,philosophy,I,G,0,3,1,G,first Jaina temples appearance century history
+H-PHI-11198,philosophy,D,D,1,3,1,D,Nathanson retributivism theory components except death penalty
+H-PHI-11208,philosophy,B,B,1,2,0,B,"misuse of statistics"" ""questionable statistics"" ""questionable use of statistics"" fallacy name"
+H-PHI-10974,philosophy,C,C,1,2,0,C,Fatihah recited how many times a day Islamic daily recitation count
+H-PHI-10928,philosophy,A,H,0,3,1,H,appeal to pride logical fallacy definition argumentum ad vanitatem
+H-PHI-10914,philosophy,H,H,1,3,1,H,Joseph Carens liberal egalitarianism immigration open borders conclusion
+H-PHI-11153,philosophy,E,E,1,3,1,E,Nagel moral assessment factors beyond control prior to reflection
+H-PHI-11186,philosophy,F,F,1,2,0,F,Philo Cleanthes analogy design argument Hume Dialogues Concerning Natural Religion critique
+H-PHI-11282,philosophy,C,C,1,2,0,C,Kant laws of nature laws of freedom everything ought to happen everything will happen
+H-PHI-11037,philosophy,J,J,1,2,0,J,"predicate logic translation ""all first-year students take a swim test"" universal quantifier implication"
+H-PHI-11151,philosophy,C,C,1,3,1,C,Hume sympathy moral sentiment virtue vice indifference human happiness misery
+H-PHI-10920,philosophy,F,F,1,2,0,F,murtis meaning translation Sanskrit idol worship
+H-PHI-11223,philosophy,D,D,1,2,0,D,"predicate logic translation ""some blue herons migrate"" existential quantifier"
+H-PHI-10989,philosophy,A,A,1,2,0,A,indirect truth table validity counterexample logic H ≡ (I · ~J) K ≡ ~H ~(K ⊃ J) I ≡ J
+H-PHI-11008,philosophy,E,E,1,2,0,E,Synoptic Gospels Matthew Mark Luke definition
+H-PHI-11253,philosophy,D,D,1,3,1,D,Wolf morality cultural artifact comprehensive guide to conduct philosophical claim
+H-HIS-04862,history,J,B,0,3,1,B,"Aboriginal occupation of Australia's harsh interior earliest evidence 40,000 60,000 years ago"
+H-HIS-04683,history,D,F,0,2,0,F,Lyndon Johnson vs Richard Nixon Vietnam War approach escalation de-escalation Vietnamization troop withdrawal
+H-HIS-04847,history,C,C,1,2,0,C,Puritan emigration from England 1649 to 1660 reasons halt migration English government persecution
+H-HIS-04985,history,B,H,0,3,1,H,Bacon empirical reasoning method 1800s scientific revolution history of science development
+H-HIS-05056,history,A,C,0,2,0,C,Industrial Revolution impact on Portuguese China Japan silver trade 1750-1900
+H-HIS-04700,history,B,B,1,2,0,B,Alfred Crosby Ecological Imperialism Western Europe colonization Americas 1450-1750 response development
+H-HIS-05050,history,G,G,1,2,0,G,Herbert Spencer Social Statistics 1851 government role poor relief opposition to welfare state
+H-HIS-04975,history,C,C,1,2,0,C,Treaty of Versailles United States Senate rejection League of Nations 1919
+H-HIS-04780,history,G,G,1,2,0,G,Chinese stamped pounded earth construction technique house walls defensive structures historical term
+H-HIS-04758,history,I,I,1,2,0,I,opportunistic foraging definition characteristics anthropology
+H-HIS-05015,history,H,H,1,3,1,H,Alexander Hamilton Federalist No. 15 problems causes weak central government
+H-HIS-04737,history,E,C,0,3,1,C,"premodern Homo sapiens temporal range 500,000 to 100,000 years ago fossil evidence"
+H-HIS-05054,history,C,C,1,2,0,C,Stalin's industrialization and collectivization results Soviet Union industry agriculture 1928 1930s
+H-HIS-04825,history,I,B,0,3,1,B,women entering workforce public dining 1905 New York Times economic necessity social change legislation
+H-HIS-04782,history,I,I,1,2,0,I,taphonomy definition archaeology study of how materials ended up in a particular place
+H-HIS-04974,history,I,I,1,2,0,I,Federalist #15 Hamilton problems solutions federal government taxation
+H-HIS-04953,history,H,H,1,2,0,H,"Poor Winter King"" seventeenth-century song Frederick V Bohemia Ferdinand II royal succession Bohemian Revolt"
+H-HIS-04902,history,D,B,0,3,1,B,C3 C4 plant pathways ancient hominid diet transition grasses fruits nuts
+H-HIS-05003,history,C,C,1,3,1,C,Egyptian hieroglyphics origin development structure usage decipherment history
+H-HIS-04698,history,H,H,1,2,0,H,literacy rates Russian-speaking population late Imperial Russia Soviet Union 1897 1955 rural peasantry social class
+H-HIS-04672,history,E,I,0,2,0,I,Moche urban center heart of their city what did they build
+H-HIS-04790,history,H,F,0,3,1,F,1864 United States presidential election Lincoln McClellan results causes of victory demographics states won
+H-HIS-04761,history,B,B,1,3,1,B,Homo habilis emergence time Homo erectus emergence time years ago
+H-HIS-04978,history,B,D,0,3,1,D,Eleanor Roosevelt 1940 civil liberties speech Cold War threat historical context
+H-HIS-04898,history,F,F,1,2,0,F,Athenian democracy citizenship requirements adult male born citizens 5th century BCE political participation
+H-HIS-05020,history,H,B,0,2,0,B,causes of Populist Party success 1890s Western farmers economic depression
+H-HIS-04926,history,D,D,1,3,1,D,Ancestral Pueblo elite power emergence food storage redistribution theory
+H-HIS-04753,history,C,C,1,2,0,C,Huaca del Sol mud-brick markings purpose archaeology
+H-HIS-05016,history,E,J,0,3,1,J,Richard Hakluyt 1582 passage English colonization America ideas influence Renaissance colonialism mercantilism
+H-HIS-05014,history,D,D,1,2,0,D,Brown v. Board of Education desegregation response to unfulfilled promises Reconstruction era civil rights education

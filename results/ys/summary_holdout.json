@@ -1,0 +1,170 @@
+{
+ "llm_only": {
+  "n_runs": 2,
+  "runs": [
+   {
+    "n": 150,
+    "acc": 65.33,
+    "avg_calls": 1.0,
+    "max_calls": 1,
+    "fallback": 0,
+    "forced": 0,
+    "avg_latency": 3.3
+   },
+   {
+    "n": 150,
+    "acc": 68.0,
+    "avg_calls": 1.0,
+    "max_calls": 1,
+    "fallback": 1,
+    "forced": 0,
+    "avg_latency": 3.3
+   }
+  ],
+  "by_subject": {
+   "law": 45.0,
+   "psychology": 83.33,
+   "business": 73.34,
+   "philosophy": 71.66,
+   "history": 60.0
+  },
+  "mean_acc": 66.66
+ },
+ "v9": {
+  "n_runs": 2,
+  "runs": [
+   {
+    "n": 150,
+    "acc": 70.0,
+    "avg_calls": 3.27,
+    "max_calls": 4,
+    "fallback": 0,
+    "forced": 0,
+    "avg_latency": 53.0
+   },
+   {
+    "n": 150,
+    "acc": 71.33,
+    "avg_calls": 3.26,
+    "max_calls": 4,
+    "fallback": 0,
+    "forced": 0,
+    "avg_latency": 49.4
+   }
+  ],
+  "by_subject": {
+   "law": 55.0,
+   "psychology": 81.66,
+   "business": 80.0,
+   "philosophy": 70.0,
+   "history": 66.67
+  },
+  "mean_acc": 70.66
+ },
+ "ys_repro": {
+  "n_runs": 2,
+  "runs": [
+   {
+    "n": 150,
+    "acc": 70.0,
+    "avg_calls": 2.4,
+    "max_calls": 3,
+    "fallback": 1,
+    "forced": 60,
+    "avg_latency": 91.5
+   },
+   {
+    "n": 150,
+    "acc": 72.67,
+    "avg_calls": 2.35,
+    "max_calls": 3,
+    "fallback": 1,
+    "forced": 52,
+    "avg_latency": 153.2
+   }
+  ],
+  "by_subject": {
+   "law": 56.66,
+   "psychology": 81.66,
+   "business": 76.67,
+   "philosophy": 80.0,
+   "history": 61.66
+  },
+  "mean_acc": 71.34
+ },
+ "ys_mq": {
+  "n_runs": 1,
+  "runs": [
+   {
+    "n": 150,
+    "acc": 71.33,
+    "avg_calls": 2.37,
+    "max_calls": 3,
+    "fallback": 0,
+    "forced": 55,
+    "avg_latency": 119.8
+   }
+  ],
+  "by_subject": {
+   "law": 53.33,
+   "psychology": 80.0,
+   "business": 80.0,
+   "philosophy": 73.33,
+   "history": 70.0
+  },
+  "mean_acc": 71.33
+ },
+ "ys_med": {
+  "n_runs": 2,
+  "runs": [
+   {
+    "n": 150,
+    "acc": 71.33,
+    "avg_calls": 2.34,
+    "max_calls": 3,
+    "fallback": 1,
+    "forced": 51,
+    "avg_latency": 110.6
+   },
+   {
+    "n": 150,
+    "acc": 72.0,
+    "avg_calls": 2.33,
+    "max_calls": 3,
+    "fallback": 0,
+    "forced": 50,
+    "avg_latency": 133.7
+   }
+  ],
+  "by_subject": {
+   "law": 60.0,
+   "psychology": 78.34,
+   "business": 78.34,
+   "philosophy": 73.34,
+   "history": 68.34
+  },
+  "mean_acc": 71.66
+ },
+ "ys_adapt": {
+  "n_runs": 1,
+  "runs": [
+   {
+    "n": 150,
+    "acc": 68.67,
+    "avg_calls": 2.98,
+    "max_calls": 5,
+    "fallback": 2,
+    "forced": 49,
+    "avg_latency": 158.9
+   }
+  ],
+  "by_subject": {
+   "law": 50.0,
+   "psychology": 76.67,
+   "business": 76.67,
+   "philosophy": 76.67,
+   "history": 63.33
+  },
+  "mean_acc": 68.67
+ }
+}

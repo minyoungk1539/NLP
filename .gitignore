@@ -16,3 +16,7 @@ index/mock_*/
 # OS
 .DS_Store
 Thumbs.db
+
+# 외부 Corpus 벡터 캐시 (Chroma v1 릴리스에서 scripts/export_ext_corpus.py로 만든다, 약 140MB)
+index/ext_v1/
+chroma_db/

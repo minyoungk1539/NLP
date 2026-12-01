@@ -33,6 +33,8 @@ class CallRecord:
     usage: dict | None
     latency_s: float
     error: str | None = None
+    reasoning: str | None = None          # 모델의 숨은 추론 텍스트 (응답의 message.reasoning)
+    finish_reason: str | None = None      # 'length'면 max_tokens에서 잘림
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -81,7 +83,8 @@ class UpstageChat:
         return call_with_retry(self.client.chat.completions.create, before=self._limiter.wait,
                                model=config.CHAT_MODEL, messages=messages, **params)
 
-    def complete(self, messages: list[dict], **params) -> tuple[str, dict | None]:
+    def complete(self, messages: list[dict], **params) -> tuple[str, dict | None, dict]:
+        """(본문, usage, extra) 반환. extra = {'reasoning': 추론 텍스트, 'finish_reason': ...}"""
         from openai import BadRequestError
 
         params = dict(params)
@@ -99,9 +102,11 @@ class UpstageChat:
                 resp = self._create(messages, params)
             else:
                 raise
-        text = resp.choices[0].message.content or ""
+        choice = resp.choices[0]
+        text = choice.message.content or ""
         usage = resp.usage.model_dump() if getattr(resp, "usage", None) else None
-        return text, usage
+        reasoning = getattr(choice.message, "reasoning", None) or (choice.message.model_extra or {}).get("reasoning")
+        return text, usage, {"reasoning": reasoning, "finish_reason": choice.finish_reason}
 
 
 class MockChat:
@@ -113,7 +118,8 @@ class MockChat:
         letters = re.findall(r"[A-J]", m.group(1)) if m else list("ABCD")
         h = int(hashlib.md5(last.encode("utf-8")).hexdigest(), 16)
         letter = letters[h % len(letters)]
-        return f"(mock) placeholder reasoning.\n[ANSWER]: ({letter})", {"prompt_tokens": 0, "completion_tokens": 0}
+        return (f"(mock) placeholder reasoning.\n[ANSWER]: ({letter})", {"prompt_tokens": 0, "completion_tokens": 0},
+                {"reasoning": None, "finish_reason": "stop"})
 
 
 class QuestionSession:
@@ -127,6 +133,7 @@ class QuestionSession:
         self.defaults = dict(config.DEFAULT_GEN_PARAMS if defaults is None else defaults)
         self.records: list[CallRecord] = []
         self.calls_used = 0
+        self.last: CallRecord | None = None      # 직전 호출 기록 (reasoning·finish_reason 확인용)
 
     @property
     def remaining(self) -> int:
@@ -152,13 +159,18 @@ class QuestionSession:
         self.calls_used += 1
         t0 = time.perf_counter()
         try:
-            text, usage = self.backend.complete(messages, **p)
+            res = self.backend.complete(messages, **p)
         except Exception as e:  # 기록만 남기고 위로 전달
-            self.records.append(CallRecord(self.question_id, self.calls_used, tag, p, messages, None, None,
-                                           round(time.perf_counter() - t0, 3), error=repr(e)))
+            self.last = CallRecord(self.question_id, self.calls_used, tag, p, messages, None, None,
+                                   round(time.perf_counter() - t0, 3), error=repr(e))
+            self.records.append(self.last)
             raise
-        self.records.append(CallRecord(self.question_id, self.calls_used, tag, p, messages, text, usage,
-                                       round(time.perf_counter() - t0, 3)))
+        text, usage = res[0], res[1]
+        extra = res[2] if len(res) > 2 else {}
+        self.last = CallRecord(self.question_id, self.calls_used, tag, p, messages, text, usage,
+                               round(time.perf_counter() - t0, 3),
+                               reasoning=extra.get("reasoning"), finish_reason=extra.get("finish_reason"))
+        self.records.append(self.last)
         return text
 
 
