@@ -166,5 +166,27 @@
    "history": 63.33
   },
   "mean_acc": 68.67
+ },
+ "ys_vote3": {
+  "n_runs": 1,
+  "runs": [
+   {
+    "n": 150,
+    "acc": 72.0,
+    "avg_calls": 4.44,
+    "max_calls": 5,
+    "fallback": 0,
+    "forced": 66,
+    "avg_latency": 412.7
+   }
+  ],
+  "by_subject": {
+   "law": 60.0,
+   "psychology": 76.67,
+   "business": 83.33,
+   "philosophy": 73.33,
+   "history": 66.67
+  },
+  "mean_acc": 72.0
  }
 }
