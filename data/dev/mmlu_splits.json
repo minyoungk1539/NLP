@@ -1,0 +1,36 @@
+{
+  "seed": 2026,
+  "per_subject": 60,
+  "subjects": {
+    "law": {
+      "val_seen": 45,
+      "val_new": 15,
+      "test": 60,
+      "pool": 1098
+    },
+    "psychology": {
+      "val_seen": 45,
+      "val_new": 15,
+      "test": 60,
+      "pool": 796
+    },
+    "business": {
+      "val_seen": 45,
+      "val_new": 15,
+      "test": 60,
+      "pool": 786
+    },
+    "philosophy": {
+      "val_seen": 45,
+      "val_new": 15,
+      "test": 60,
+      "pool": 497
+    },
+    "history": {
+      "val_seen": 45,
+      "val_new": 15,
+      "test": 60,
+      "pool": 376
+    }
+  }
+}

@@ -10,7 +10,7 @@ PIPELINES: dict[str, type[Pipeline]] = {
     for cls in (
         LLMOnly,
         RAGBaseline,
-        *YS_VARIANTS,  # 윤서(oesnooy) 파이프라인 재현·개선 (rag/pipelines/ys.py)
+        *YS_VARIANTS,  # 윤서 파이프라인 재현·개선 (rag/pipelines/ys.py)
         *VARIANTS,     # 개선 실험 v1~v7 (rag/pipelines/improved.py)
         # MyMethod,   ← 새 파이프라인 등록
     )

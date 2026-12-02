@@ -20,3 +20,10 @@ Thumbs.db
 # 외부 Corpus 벡터 캐시 (Chroma v1 릴리스에서 scripts/export_ext_corpus.py로 만든다, 약 140MB)
 index/ext_v1/
 chroma_db/
+
+# 큰 로컬 산출물 (재현에 필요 없음 / 따로 받기)
+index/ext_v1/
+index/fewshot_val_q.npy
+data/wiki_cache/
+ys/*/logs/
+ys/*/out/

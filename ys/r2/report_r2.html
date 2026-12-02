@@ -1,0 +1,192 @@
+<title>12/02 강건성 확인</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (~760px) that opens with the verdict; tables widen to 920px. Same system as the 12/02 truncation page. */
+:root {
+  --bg: #f7f8fa; --panel: #ffffff; --fg: #1b2230; --muted: #5d6779; --rule: #dde2ea; --grid: #e9edf3;
+  --accent: #257de0; --accent-soft: #e3eefc; --ref: #8a94a6; --warn: #b4590f; --warn-soft: #fdf0e4;
+  --good: #0b7a35; --good-soft: #e3f4e8; --bad: #b42318; --bad-soft: #fde8e6;
+  --font-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Consolas", monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12151b; --panel: #1a1f27; --fg: #e8ecf2; --muted: #9aa4b5; --rule: #2c333f; --grid: #252c37;
+  --accent: #4a98ef; --accent-soft: #1d2e45; --ref: #7f8899; --warn: #f0a15e; --warn-soft: #3a2a1b;
+  --good: #4cc27a; --good-soft: #17301f; --bad: #f2867b; --bad-soft: #3a1d1a; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12151b; --panel: #1a1f27; --fg: #e8ecf2; --muted: #9aa4b5; --rule: #2c333f; --grid: #252c37;
+  --accent: #4a98ef; --accent-soft: #1d2e45; --ref: #7f8899; --warn: #f0a15e; --warn-soft: #3a2a1b;
+  --good: #4cc27a; --good-soft: #17301f; --bad: #f2867b; --bad-soft: #3a1d1a; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.65;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 40px 64px; }
+main { max-width: 920px; margin: 0 auto; display: grid; gap: 44px; }
+.col { max-width: 760px; min-width: 0; }
+h1, h2, h3 { text-wrap: balance; line-height: 1.3; margin: 0; }
+h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.01em; }
+h2 { font-size: 20px; font-weight: 600; }
+h3 { font-size: 15.5px; font-weight: 600; }
+p { margin: 0; }
+.eyebrow { font-size: 12px; letter-spacing: 0.08em; color: var(--muted); font-weight: 500; }
+.meta { color: var(--muted); font-size: 13px; }
+section { display: grid; gap: 14px; min-width: 0; }
+.step { font-family: var(--font-mono); font-size: 12px; color: var(--accent); letter-spacing: 0.04em; }
+ul.points { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.verdict { background: var(--panel); border: 1px solid var(--rule); border-radius: 12px; padding: 20px 22px; display: grid; gap: 12px; }
+.callout { border-radius: 10px; padding: 14px 18px; display: grid; gap: 6px; }
+.callout.warn { background: var(--warn-soft); }
+.callout.good { background: var(--good-soft); }
+.figure { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 16px 18px; display: grid; gap: 10px; min-width: 0; }
+.scroll { overflow-x: auto; min-width: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--rule); white-space: nowrap; vertical-align: top; }
+th:first-child, td:first-child { text-align: left; }
+td.text, th.text { text-align: left; white-space: normal; min-width: 220px; }
+th { font-weight: 500; color: var(--muted); font-size: 12.5px; }
+td.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+tr.base td { background: var(--accent-soft); }
+tr.pick td { background: var(--good-soft); }
+.pill { display: inline-block; font-size: 11.5px; padding: 1px 8px; border-radius: 999px; font-weight: 500; white-space: nowrap; }
+.pill.no { background: var(--bad-soft); color: var(--bad); }
+.pill.flat { background: var(--grid); color: var(--muted); }
+.pill.yes { background: var(--good-soft); color: var(--good); }
+.bar { display: inline-block; height: 9px; border-radius: 0 4px 4px 0; background: var(--accent); vertical-align: middle; }
+.bar.ref { background: var(--ref); }
+.bar.warn { background: var(--warn); }
+.barcell { min-width: 170px; text-align: left !important; }
+.barcell span.num { margin-left: 8px; font-size: 12.5px; font-family: var(--font-mono); }
+.q { background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; padding: 12px 14px; display: grid; gap: 4px; font-size: 14px; }
+.q b { font-family: var(--font-mono); font-size: 12.5px; }
+.ex { display: grid; gap: 10px; }
+code { font-family: var(--font-mono); font-size: 13px; background: var(--grid); padding: 1px 5px; border-radius: 4px; }
+a { color: var(--accent); }
+.refs { font-size: 13.5px; display: grid; gap: 6px; margin: 0; padding-left: 1.1em; }
+footer { color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--rule); padding-top: 16px; }
+</style>
+
+<main>
+  <header class="col" style="display:grid;gap:10px">
+    <div class="eyebrow">NLP RAG 팀 · 태희 · 2026-12-02 12:00 – 16:00 KST</div>
+    <h1>12/02 강건성 확인과 추가 개선 실험</h1>
+    <p class="meta">오전 결론(MMLU 문항은 검색 없이 푸는 편이 낫다)이 새 표본에서도 성립하는지 확인했다. 그다음 과제 문서를 다시 읽고, 그 파이프라인 위에서 개선 실험 10가지를 돌렸다. 모델 solar-mini4-260922, 문항당 LLM 호출 ≤5회. 표본은 MMLU-Pro 문항 1,450개(새로 뽑은 500문항, 잠가 두었던 300문항 포함)와 학칙 47문항이다.</p>
+  </header>
+
+  <section class="col">
+    <div class="verdict">
+      <h2>결론</h2>
+      <ul class="points">
+        <li><b>검색을 빼는 효과는 새 표본에서도 재현됐다.</b> 기존 세트와 겹치지 않게 새로 뽑은 500문항에서 원본(검색) 68.6% → 검색 없음 73.4%(+4.8%p, 95% 구간 +1.2 ~ +8.2). 지금까지 한 번도 쓰지 않은 잠근 300문항에서도 64.7% → 69.3%(+4.7%p, +0.7 ~ +8.7)였다. 네 표본 모두 같은 방향이다.</li>
+        <li><b>추가 개선 10가지 중 확실히 나아진 것은 없다.</b> 650문항에서 유의하게 좋아 보인 두 가지 중 문제 다시 읽기(+1.8%p)는 새 500문항에서 −1.0%p로 뒤집혔다. 선택지 순서 바꿔 투표(+2.3%p)는 새 500문항 −0.4%p, 잠근 300문항 +1.5%p(각 2회 평균)로 줄었다. 여러 변형 중 가장 좋은 것을 고르면 우연한 이득이 섞인다. 같은 설정을 두 번 돌려도 500문항 정확도가 72.8%와 75.6%로 2.8%p 차이가 났다.</li>
+        <li><b>채택할 것은 버그 수정 하나다.</b> 모델이 추론만 하고 빈 본문으로 끝나면(finish_reason=stop) 지금은 (A)로 찍힌다. 이때도 강제 답변 호출을 하도록 고쳤다(<code>force_stop</code>). 정확도 이득은 +0.1~0.2%p로 작지만, 찍기 답이 0개가 된다. 학칙 공식 샘플 3번이 바로 이 경우였다.</li>
+        <li><b>권장안:</b> MMLU 분기는 검색 없이 low 풀이 + 적응형 다수결(<code>ys_noctx_sc_fx</code>, 평균 2.8호출) 또는 1회 풀이(<code>ys_noctx_fx</code>, 1.35호출)로 간다. 학칙 분기는 검색을 유지하고 fx만 더한다(47문항 95.7~97.9%). 선택지 순서 투표(<code>ys_sc_perm_fx</code>)는 호출 수가 같고 전체 1,450문항에서 +1.2%p(0.0 ~ +2.5)다. 고를 때 쓰지 않은 두 표본만 보면 +0.3%p라 확정은 아니다. 넣어도 손해라는 증거는 없으니 선택 사항으로 둔다.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="col">
+    <div class="step">1 · 강건성</div>
+    <h2>검색을 빼는 효과는 표본·과목을 바꿔도 남는다</h2>
+    <p>오전에는 같은 650문항으로 찾고 확인까지 했다. 이번에는 처음 보는 문항으로 다시 쟀다. 새 500문항(big2, 과목당 100)은 이전 개발셋·holdout·big과 겹치지 않게 뽑았다. 잠근 300문항(mmlu_test, 과목당 60)은 프로젝트 초기에 최종 확인용으로 떼어 두고 한 번도 쓰지 않은 세트다.</p>
+    <div class="figure scroll">
+      <table>
+        <thead><tr><th>표본</th><th>문항 × 실행</th><th>원본(검색)</th><th>검색 없음</th><th>검색 없음 + 다수결</th><th>검색 제거 효과</th><th class="text">95% 구간</th></tr></thead>
+        <tbody>
+          <tr><td>big (오전)</td><td class="num">500 × 2</td><td class="num">73.6</td><td class="num">76.0</td><td class="num">77.0</td><td class="num">+2.4</td><td class="text num">+0.1 ~ +4.6</td></tr>
+          <tr><td>holdout (오전)</td><td class="num">150 × 2</td><td class="num">71.3</td><td class="num">74.3</td><td class="num">74.0</td><td class="num">+3.0</td><td class="text num">−0.7 ~ +7.0</td></tr>
+          <tr class="pick"><td><b>big2 (새 표본)</b></td><td class="num">500 × 1</td><td class="num">68.6</td><td class="num">73.4</td><td class="num">74.6</td><td class="num"><b>+4.8</b></td><td class="text num">+1.2 ~ +8.2</td></tr>
+          <tr class="pick"><td><b>잠근 300</b></td><td class="num">300 × 1</td><td class="num">64.7</td><td class="num">69.3*</td><td class="num">71.0*</td><td class="num"><b>+4.7</b></td><td class="text num">+0.7 ~ +8.7</td></tr>
+          <tr class="base"><td>합계 (잠근 세트 제외)</td><td class="num">1,800</td><td class="num">71.8</td><td class="num">75.0</td><td class="num">75.8</td><td class="num">+3.2</td><td class="text num">+1.5 ~ +4.8 (148승 91패)</td></tr>
+        </tbody>
+      </table>
+      <p class="meta">정확도 %, 차이 %p. 구간은 문항×실행 단위 paired bootstrap 2,000회. * 잠근 세트는 fx(빈 본문 복구)를 넣은 버전이다(원본은 찍기 3개). 다수결은 2회 평균(70.7, 71.3). 다수결은 검색 없음보다 평균 +0.8%p(−0.6 ~ +2.2)로, 유의하지 않다.</p>
+    </div>
+    <div class="figure scroll">
+      <table>
+        <thead><tr><th>과목</th><th>원본 → 검색 없음 (1,800)</th><th>차이</th><th>원본 → 검색 없음 (잠근 300)</th><th>차이</th></tr></thead>
+        <tbody>
+          <tr><td>법</td><td class="num">57.8 → 64.2</td><td class="num">+6.4</td><td class="num">46.7 → 51.7</td><td class="num">+5.0</td></tr>
+          <tr><td>심리</td><td class="num">79.4 → 79.7</td><td class="num">+0.3</td><td class="num">73.3 → 81.7</td><td class="num">+8.3</td></tr>
+          <tr><td>경영</td><td class="num">83.3 → 82.5</td><td class="num">−0.8</td><td class="num">85.0 → 86.7</td><td class="num">+1.7</td></tr>
+          <tr><td>철학</td><td class="num">73.6 → 75.3</td><td class="num">+1.7</td><td class="num">58.3 → 71.7</td><td class="num">+13.3</td></tr>
+          <tr><td>역사</td><td class="num">65.0 → 73.3</td><td class="num">+8.3</td><td class="num">60.0 → 55.0</td><td class="num">−5.0</td></tr>
+        </tbody>
+      </table>
+      <p class="meta">과목별 차이는 표본마다 크게 흔들린다(과목당 60~360문항). 검색이 이기는 과목이 꾸준히 나오지 않으므로 과목별로 검색을 켜고 끄는 규칙은 근거가 없다.</p>
+    </div>
+    <div class="callout good">
+      <h3>학칙 분기는 검색이 필요하고, 결과도 안정적이다</h3>
+      <p>학칙 47문항(공식 12 + 직접 만든 35)을 3번 돌려 95.7%, 95.7%, 97.9%. 틀린 문항은 매번 1~2개(S-003 부칙 성적점 표, E-017, S-010)였다. 공식 샘플 25문항 중 12문항이 학칙이므로, 최종 점수의 절반 가까이가 이 분기에서 나온다.</p>
+    </div>
+  </section>
+
+  <section class="col">
+    <div class="step">2 · 문서 재확인</div>
+    <h2>과제 문서에서 다시 짚은 것</h2>
+    <ul class="points">
+      <li><b>평가 틀은 LLM only → Baseline RAG → Improved RAG 비교다</b>(project_desc p.15). MMLU에서 검색을 빼면 "RAG를 안 쓴다"로 보일 수 있다. 하지만 슬라이드 p.11의 컨텍스트 조건 실험(외부 정보 없음 = 기준, 관련 문단 ↑, 무관한 문단 ↓)에 우리 데이터가 그대로 답한다. 결정적 근거가 있는 청크는 이득이 없고(오전 분석 89.1 vs 88.4), 어중간한 청크는 정확도를 깎는다. 발표에서는 "어디에 검색을 쓰고 어디에 쓰지 않을지 정하는 라우팅"을 Improved RAG의 설계로 내세울 수 있다.</li>
+      <li><b>실패 유형</b>(p.12) 중 어려운 문항에서는 <b>Missing source</b>가 지배적이다. 다수결로도 틀리는 문항 가운데 Corpus 상위 5개에 결정적 근거가 있던 비율은 18~19%, 두 풀이가 갈린 문항에서는 7~14%였다. 검색 방식을 바꾸는 개선(쿼리 재작성·리랭킹)은 상한이 낮다.</li>
+      <li><b>참고 방법</b>(Self-Consistency, CRITIC, 후보 비교)을 이번 실험에서 모두 시험했다(아래 3절). 모든 변형은 문항당 5회 이내이고 외부 API는 쓰지 않았다. few-shot(MMLU-Pro validation 예시)은 최종안에 넣지 않는다.</li>
+    </ul>
+  </section>
+
+  <section class="col">
+    <div class="step">3 · 추가 개선 실험</div>
+    <h2>10가지를 시험했고, 새 표본에서 확실히 살아남은 것은 없다</h2>
+    <p>기준은 검색 없는 적응형 다수결(<code>ys_noctx_sc</code>: t=0으로 두 번 풀고, 답이 다르면 세 번째)이다. 1~6번은 두 표가 갈린 문항(≈16%)의 세 번째 호출만 바꾼다. 그래서 기존 실행의 호출 기록을 그대로 재사용하고 새 호출만 API로 보내는 재생 방식(replay)으로, 5개 실행(1,800 문항×실행)에서 정확히 비교했다. 재생이 원래 실행을 그대로 재현하는지는 호출 420개 전부 기록에서 나와 정확도가 같은지로 확인했다.</p>
+    <div class="figure scroll">
+      <table>
+        <thead><tr><th>#</th><th class="text">시도 (겨냥한 오류 · 참고)</th><th>개발 표본</th><th>새 500</th><th>잠근 300</th><th>판정</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td class="text">갈리면 두 풀이를 비교 판정 (결정 못 함 · Universal SC, 후보 비교)</td><td class="num">+0.00 [−0.7, +0.7]</td><td class="num">재생 포함</td><td class="num">–</td><td><span class="pill flat">효과 없음</span></td></tr>
+          <tr><td>2</td><td class="text">갈리면 후보별 근거 검색 + 비교 판정 (CRITIC)</td><td class="num">−0.28 [−0.9, +0.4]</td><td class="num">재생 포함</td><td class="num">–</td><td><span class="pill flat">효과 없음</span></td></tr>
+          <tr><td>3</td><td class="text">갈릴 때만 검색해서 세 번째 풀이 (적응형 검색 · Mallen 2023, FLARE)</td><td class="num">+0.00 [−0.7, +0.7]</td><td class="num">재생 포함</td><td class="num">–</td><td><span class="pill flat">효과 없음</span></td></tr>
+          <tr><td>4</td><td class="text">갈리면 두 후보 선택지별로 근거 검색해서 풀이</td><td class="num">−0.28 [−0.9, +0.3]</td><td class="num">재생 포함</td><td class="num">–</td><td><span class="pill flat">효과 없음</span></td></tr>
+          <tr><td>5</td><td class="text">갈리면 medium으로 세 번째 풀이</td><td class="num">+0.00 [−0.6, +0.6]</td><td class="num">재생 포함</td><td class="num">–</td><td><span class="pill flat">효과 없음</span></td></tr>
+          <tr><td>6</td><td class="text">세 표가 모두 다르면 5표까지</td><td class="num">±0 (예산상 발동 0회)</td><td class="num">–</td><td class="num">–</td><td><span class="pill flat">효과 없음</span></td></tr>
+          <tr class="pick"><td>7</td><td class="text">빈 본문(stop)도 강제 답변으로 복구 (찍기 방지 · 버그 수정)</td><td class="num">+0.17 [−0.1, +0.5] 5승 2패</td><td class="num">재생 포함</td><td class="num">찍기 3 → 0</td><td><span class="pill yes">채택</span></td></tr>
+          <tr><td>8</td><td class="text">문제 다시 읽기 RE2 (잘못 읽음 · Xu 2024)</td><td class="num">+1.77 [+0.2, +3.5]</td><td class="num">−1.0 [−4.0, +2.2]</td><td class="num">+1.0 (vs 1회 풀이)</td><td><span class="pill no">재현 안 됨</span></td></tr>
+          <tr><td>9</td><td class="text">Step-Back: 원리 먼저 쓰고 적용 (지식 · Zheng 2024)</td><td class="num">+0.23 [−1.5, +1.9]</td><td class="num">–</td><td class="num">–</td><td><span class="pill flat">효과 없음</span></td></tr>
+          <tr><td>10</td><td class="text">2·3번째 표는 선택지 순서를 뒤집거나 돌려서 (위치 편향 · Zheng 2024, Pezeshkpour 2024, Tang 2024)</td><td class="num">+2.31 [+0.9, +3.8]</td><td class="num">−0.4 [−2.9, +2.1] (2회)</td><td class="num">+1.5 [−0.5, +3.5] (2회)</td><td><span class="pill flat">약한 경향</span></td></tr>
+        </tbody>
+      </table>
+      <p class="meta">차이는 기준 대비 %p, 괄호는 95% 구간. 개발 표본: 1~7번은 big·holdout·big2 다섯 실행 재생(1,800), 8~10번은 650문항(big+holdout) 새 실행 1회를 기준 2회와 비교. RE2·Step-Back은 1회 풀이(<code>ys_noctx</code>) 대비, 10번은 다수결 대비.</p>
+    </div>
+    <div class="callout warn">
+      <h3>세 번째 호출을 바꾸는 개선은 상한이 작다</h3>
+      <p>두 표가 갈리는 문항은 15~16%뿐이고, 그중 정답이 두 후보 안에 있는 경우는 53~74%다. 완벽한 판정자라도 전체 정확도를 최대 4%p쯤밖에 못 올린다. 틀린 문항의 약 60%는 두 표가 같은 오답에 동의한 "자신 있는 오답"이다. 이런 문항은 다수결·판정으로 고칠 수 없고, 필요한 지식이 Corpus에도 거의 없다.</p>
+    </div>
+    <div class="figure">
+      <h3>선택지 순서 투표가 하는 일</h3>
+      <p>모델은 앞쪽 글자(A~C)를 1~2%p 더 고르고, 오답도 앞쪽에 몰린다. 두 번째 표에서 선택지 순서를 뒤집으면, 위치 때문에 생긴 동의는 깨지고 내용으로 같은 답을 고른 경우만 남는다. 650문항에서는 두 표가 동의한 문항의 정확도가 82.8% → 86.5%로 올랐다. 갈린 문항은 15% → 20%로 늘었고, 그 문항의 정확도도 41.8% → 47.3%로 올랐다. 다만 이 효과가 표본마다 일정하지 않다(위 표 10번). 1,450문항 전체로는 +1.2%p(0.0 ~ +2.5)다.</p>
+    </div>
+  </section>
+
+  <section class="col">
+    <div class="step">4 · 교훈</div>
+    <h2>개발셋에서 고른 최고 변형은 새 표본에서 줄어든다</h2>
+    <p>500문항 한 번 실행의 정확도는 실행마다 ±1.5~2%p 흔들린다. 오늘 오전·오후에 MMLU 변형 20개 이상을 시험했다. 그중 가장 좋아 보이는 것을 고르면, 실제 효과가 0이어도 +2%p 정도가 나오는 것이 자연스럽다. 이번에 그 두 개가 새 표본에서 뒤집히거나 줄었다. 반대로 검색 제거 효과는 처음 찾은 표본보다 새 표본에서 더 컸다. 실제 효과는 이렇게 버틴다.</p>
+    <ul class="points">
+      <li>앞으로 MMLU 프롬프트 미세 조정은 그만하고, 남은 시간은 학칙 분기 점검·제출 재현·발표에 쓰는 편이 낫다.</li>
+      <li>발표용 숫자는 잠근 300문항 1회 실행이다. 원본 64.7 / 검색 없음 69.3 / 다수결 71.0 (2회 평균) / 선택지 순서 투표 72.5 (2회 평균).</li>
+    </ul>
+  </section>
+
+  <section class="col">
+    <div class="step">참고 문헌</div>
+    <ol class="refs">
+      <li>Wang et al. (2023). Self-Consistency Improves Chain of Thought Reasoning in Language Models. ICLR. <a href="https://arxiv.org/abs/2203.11171">arXiv:2203.11171</a></li>
+      <li>Chen et al. (2023). Universal Self-Consistency for Large Language Model Generation. <a href="https://arxiv.org/abs/2311.17311">arXiv:2311.17311</a></li>
+      <li>Gou et al. (2024). CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing. ICLR. <a href="https://arxiv.org/abs/2305.11738">arXiv:2305.11738</a></li>
+      <li>Mallen et al. (2023). When Not to Trust Language Models. ACL. <a href="https://arxiv.org/abs/2212.10511">arXiv:2212.10511</a></li>
+      <li>Jiang et al. (2023). Active Retrieval Augmented Generation (FLARE). EMNLP. <a href="https://arxiv.org/abs/2305.06983">arXiv:2305.06983</a></li>
+      <li>Xu et al. (2024). Re-Reading Improves Reasoning in Large Language Models. EMNLP. <a href="https://arxiv.org/abs/2309.06275">arXiv:2309.06275</a></li>
+      <li>Zheng et al. (2024). Take a Step Back: Evoking Reasoning via Abstraction in Large Language Models. ICLR. <a href="https://arxiv.org/abs/2310.06117">arXiv:2310.06117</a></li>
+      <li>Zheng et al. (2024). Large Language Models Are Not Robust Multiple Choice Selectors. ICLR. <a href="https://arxiv.org/abs/2309.03882">arXiv:2309.03882</a></li>
+      <li>Pezeshkpour &amp; Hruschka (2024). Large Language Models Sensitivity to The Order of Options in Multiple-Choice Questions. NAACL Findings. <a href="https://arxiv.org/abs/2308.11483">arXiv:2308.11483</a></li>
+      <li>Tang et al. (2024). Found in the Middle: Permutation Self-Consistency Improves Listwise Ranking in Large Language Models. NAACL. <a href="https://arxiv.org/abs/2310.07712">arXiv:2310.07712</a></li>
+    </ol>
+  </section>
+
+  <footer class="col">코드: <code>Experiments/rag/pipelines/ys.py</code> (새 변형 ys_sc_*, ys_noctx_re2/sb, force_stop), 재생 실행기 <code>ys/r2/replay_run.py</code>, 비교 스크립트 <code>ys/r2/compare.py · cmp650.py · robust.py</code>, 새 표본 <code>data/dev/dev_mmlu_big2.csv</code>. GitHub에는 올리지 않았다.</footer>
+</main>

@@ -1,0 +1,279 @@
+<title>최종 파이프라인 정리</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (~760px) that opens with the verdict; tables widen to 920px. Same system as the 12/02 truncation page. */
+:root {
+  --bg: #f7f8fa; --panel: #ffffff; --fg: #1b2230; --muted: #5d6779; --rule: #dde2ea; --grid: #e9edf3;
+  --accent: #257de0; --accent-soft: #e3eefc; --ref: #8a94a6; --warn: #b4590f; --warn-soft: #fdf0e4;
+  --good: #0b7a35; --good-soft: #e3f4e8; --bad: #b42318; --bad-soft: #fde8e6;
+  --font-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Consolas", monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12151b; --panel: #1a1f27; --fg: #e8ecf2; --muted: #9aa4b5; --rule: #2c333f; --grid: #252c37;
+  --accent: #4a98ef; --accent-soft: #1d2e45; --ref: #7f8899; --warn: #f0a15e; --warn-soft: #3a2a1b;
+  --good: #4cc27a; --good-soft: #17301f; --bad: #f2867b; --bad-soft: #3a1d1a; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12151b; --panel: #1a1f27; --fg: #e8ecf2; --muted: #9aa4b5; --rule: #2c333f; --grid: #252c37;
+  --accent: #4a98ef; --accent-soft: #1d2e45; --ref: #7f8899; --warn: #f0a15e; --warn-soft: #3a2a1b;
+  --good: #4cc27a; --good-soft: #17301f; --bad: #f2867b; --bad-soft: #3a1d1a; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.65;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 40px 64px; }
+main { max-width: 920px; margin: 0 auto; display: grid; gap: 44px; }
+.col { max-width: 760px; min-width: 0; }
+h1, h2, h3 { text-wrap: balance; line-height: 1.3; margin: 0; }
+h1 { font-size: 30px; font-weight: 700; letter-spacing: -0.01em; }
+h2 { font-size: 20px; font-weight: 600; }
+h3 { font-size: 15.5px; font-weight: 600; }
+p { margin: 0; }
+.eyebrow { font-size: 12px; letter-spacing: 0.08em; color: var(--muted); font-weight: 500; }
+.meta { color: var(--muted); font-size: 13px; }
+section { display: grid; gap: 14px; min-width: 0; }
+.step { font-family: var(--font-mono); font-size: 12px; color: var(--accent); letter-spacing: 0.04em; }
+ul.points { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+.verdict { background: var(--panel); border: 1px solid var(--rule); border-radius: 12px; padding: 20px 22px; display: grid; gap: 12px; }
+.callout { border-radius: 10px; padding: 14px 18px; display: grid; gap: 6px; }
+.callout.warn { background: var(--warn-soft); }
+.callout.good { background: var(--good-soft); }
+.figure { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 16px 18px; display: grid; gap: 10px; min-width: 0; }
+.scroll { overflow-x: auto; min-width: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--rule); white-space: nowrap; vertical-align: top; }
+th:first-child, td:first-child { text-align: left; }
+td.text, th.text { text-align: left; white-space: normal; min-width: 220px; }
+th { font-weight: 500; color: var(--muted); font-size: 12.5px; }
+td.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+tr.base td { background: var(--accent-soft); }
+tr.pick td { background: var(--good-soft); }
+.pill { display: inline-block; font-size: 11.5px; padding: 1px 8px; border-radius: 999px; font-weight: 500; white-space: nowrap; }
+.pill.no { background: var(--bad-soft); color: var(--bad); }
+.pill.flat { background: var(--grid); color: var(--muted); }
+.pill.yes { background: var(--good-soft); color: var(--good); }
+.bar { display: inline-block; height: 9px; border-radius: 0 4px 4px 0; background: var(--accent); vertical-align: middle; }
+.bar.ref { background: var(--ref); }
+.bar.warn { background: var(--warn); }
+.barcell { min-width: 170px; text-align: left !important; }
+.barcell span.num { margin-left: 8px; font-size: 12.5px; font-family: var(--font-mono); }
+.q { background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; padding: 12px 14px; display: grid; gap: 4px; font-size: 14px; }
+.q b { font-family: var(--font-mono); font-size: 12.5px; }
+.ex { display: grid; gap: 10px; }
+code { font-family: var(--font-mono); font-size: 13px; background: var(--grid); padding: 1px 5px; border-radius: 4px; }
+a { color: var(--accent); }
+.refs { font-size: 13.5px; display: grid; gap: 6px; margin: 0; padding-left: 1.1em; }
+footer { color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--rule); padding-top: 16px; }
+/* diagram */
+.dg { width: 100%; height: auto; display: block; }
+.dg text { font-family: var(--font-body); }
+.d-box { fill: var(--panel); stroke: var(--fg); stroke-width: 1.2; }
+.d-new { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.6; }
+.d-gone { fill: none; stroke: var(--ref); stroke-width: 1.2; stroke-dasharray: 5 4; }
+.d-out { fill: var(--good-soft); stroke: var(--good); stroke-width: 1.4; }
+.d-t { font-size: 13px; font-weight: 600; fill: var(--fg); }
+.d-s { font-size: 11px; fill: var(--muted); }
+.d-gt { font-size: 13px; font-weight: 500; fill: var(--ref); text-decoration: line-through; }
+.d-gs { font-size: 11px; fill: var(--ref); }
+.d-bad { font-size: 12px; font-weight: 600; fill: var(--bad); }
+.d-line { stroke: var(--fg); stroke-width: 1.3; fill: none; }
+.d-line.acc { stroke: var(--accent); stroke-width: 1.6; }
+.d-line.gone { stroke: var(--ref); stroke-dasharray: 5 4; }
+.d-head { fill: var(--fg); } .d-head.acc { fill: var(--accent); }
+.d-lbl { font-size: 11.5px; fill: var(--muted); }
+.d-lane { font-size: 12px; font-weight: 600; fill: var(--muted); letter-spacing: 0.02em; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 12.5px; color: var(--muted); }
+.legend i { display: inline-block; width: 14px; height: 10px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+.headline { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+.stat { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; display: grid; gap: 2px; }
+.stat .k { font-size: 12px; color: var(--muted); }
+.stat .v { font-family: var(--font-mono); font-size: 22px; font-weight: 500; }
+.stat .d { font-size: 12px; color: var(--muted); }
+td.chg { color: var(--accent); font-weight: 500; }
+</style>
+
+<main>
+  <header class="col" style="display:grid;gap:10px">
+    <div class="eyebrow">NLP RAG 팀 · 태희 · 2026-12-02 정리</div>
+    <h1>최종 파이프라인 정리</h1>
+    <p class="meta">윤서 파이프라인(ys_repro)에서 무엇을 바꿨는지, 최종 파이프라인이 문항을 어떻게 처리하는지, 그리고 주어진 데이터셋과 MMLU-Pro 추가 데이터셋에서 낸 성능을 정리했다. 모델 solar-mini4-260922, max_tokens 4096, 문항당 LLM 호출 ≤5회. 모든 정확도는 같은 설정의 실행 1~2회를 문항×실행 단위로 평균한 값이다.</p>
+  </header>
+
+  <section class="col">
+    <div class="verdict">
+      <h2>요약</h2>
+      <ul class="points">
+        <li><b>MMLU 문항에서는 외부 Corpus 검색을 빼고, 검색 없이 두 번 풀어 답이 갈릴 때만 세 번째로 푼다.</b> 학칙 문항은 윤서 방식의 검색을 그대로 쓴다. 바뀐 것은 이 두 가지와 빈 본문 복구 버그 수정 하나다.</li>
+        <li><b>주어진 데이터셋</b>(공식 25문항 포함 dev 135문항): 최종 78.1%. 윤서 원본 76.7%, Baseline RAG 67.4%, LLM only 54.8%. 공식 25문항만 보면 최종 82.0%로 윤서 원본 90.0%보다 낮다. 차이는 MMLU 3문항(S-016·S-018·S-021)이다. 그중 두 문항은 Corpus 상위 청크에 정답 근거가 그대로 있던 문항이다(아래 3절).</li>
+        <li><b>MMLU-Pro 추가 1,450문항</b>: 최종 74.7%, 윤서 원본 69.8%. 마지막에 한 번만 쓴 잠근 300문항에서도 71.0% vs 64.7%로 같은 방향이다.</li>
+        <li>학칙은 검색이 꼭 필요하다(학칙 47문항: 최종 96.8%). 공식 샘플의 절반이 학칙이라, 이 분기는 손대지 않았다.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="col">
+    <div class="step">1 · 바꾼 것</div>
+    <h2>윤서 파이프라인에서 바꾼 것</h2>
+    <p>라우팅, 학칙 검색, 풀이 프롬프트, 추론 설정(reasoning low, temperature 0)은 윤서 원본을 그대로 쓴다. MMLU 분기의 앞단(검색)을 떼어 내고, 그 호출을 같은 풀이를 한 번 더 하는 데 썼다.</p>
+    <div class="figure scroll">
+      <table>
+        <thead><tr><th class="text">구성 요소</th><th class="text">윤서 원본 (ys_repro)</th><th class="text">최종 (ys_noctx_sc_fx)</th><th class="text">근거</th></tr></thead>
+        <tbody>
+          <tr><td class="text">라우팅</td><td class="text">문제에 한글 또는 “Ewha”가 있으면 학칙, 아니면 MMLU (규칙, 호출 0)</td><td class="text">그대로</td><td class="text">–</td></tr>
+          <tr><td class="text">학칙 분기</td><td class="text">문항 전체로 Dense + BM25 검색(RRF) Top5 → 풀이(low) → 잘리면 강제 답변</td><td class="text">그대로 (+ 빈 본문 복구)</td><td class="text">학칙 47문항 95~98%. 검색 없이는 못 푸는 문항이다.</td></tr>
+          <tr><td class="text">MMLU 검색 분석 호출</td><td class="text">reasoning none으로 검색 질의 1개 생성 (호출 1)</td><td class="text chg">삭제</td><td class="text">질의가 쓰이는 검색 자체를 뺐다.</td></tr>
+          <tr><td class="text">MMLU 외부 Corpus</td><td class="text">위키백과 + 공개 교재 27,930청크에서 Dense Top5를 컨텍스트로 넣음</td><td class="text chg">삭제 (문항만 준다)</td><td class="text">같은 풀이에서 검색만 빼면 1,800 문항×실행 기준 +3.2%p(95% 구간 +1.5 ~ +4.8). 결정적 근거가 있는 청크도 이득이 없었고(89.1 vs 88.4), 어중간한 청크가 답을 끌어갔다.</td></tr>
+          <tr><td class="text">시스템 프롬프트</td><td class="text">“검색 문단이 주어지며, 관련 있으면 쓰라”는 문장 포함</td><td class="text chg">그 두 문장만 뺌</td><td class="text">컨텍스트가 없으므로.</td></tr>
+          <tr><td class="text">MMLU 풀이 횟수</td><td class="text">1회 (low, t=0)</td><td class="text chg">2회 (low, t=0). 두 답이 다르면 3회째, 다수결 (동률이면 1회째 답)</td><td class="text">같은 t=0 풀이도 답이 16%쯤 갈린다. 갈린 문항에만 호출을 더 쓴다. 1회 풀이 대비 +0.8%p(유의하지 않음). 새 표본 big2 +0.8%p, 잠근 300 +1.7%p로 방향은 일정하다.</td></tr>
+          <tr><td class="text">강제 답변 조건</td><td class="text">풀이가 max_tokens에서 잘렸을 때(finish_reason = length)만</td><td class="text chg">잘렸을 때 + 추론만 하고 본문이 빈 채 끝났을 때(stop)</td><td class="text">빈 본문이면 답 태그가 없어 (A)로 찍혔다(MMLU 0.8%, 공식 샘플 학칙 3번). 수정 후 찍기 0건.</td></tr>
+          <tr><td class="text">문항당 호출</td><td class="text">MMLU 2~3회 (평균 2.4), 학칙 1~2회</td><td class="text">MMLU 2~5회 (평균 2.9), 학칙 1~2회</td><td class="text">한도 5회 안.</td></tr>
+        </tbody>
+      </table>
+      <p class="meta">선택안 <code>ys_sc_perm_fx</code>는 최종안에서 2·3번째 풀이에만 선택지 순서를 바꿔(뒤집기, 절반 회전) 보여 주고 답 글자를 원래대로 돌려 받는다. 모델이 앞쪽 글자(A~C)를 1~2%p 더 고르는 위치 편향을 줄이려는 것이다. 호출 수는 같다. 1,450문항 전체로 +1.2%p(0.0 ~ +2.5)라 약한 경향만 있다.</p>
+    </div>
+  </section>
+
+  <section class="col">
+    <div class="step">2 · 도식</div>
+    <h2>최종 파이프라인</h2>
+    <figure class="figure" style="margin:0">
+      <div class="scroll">
+      <svg class="dg" viewBox="0 0 960 400" role="img" aria-label="최종 파이프라인: 라우팅 후 학칙 문항은 학칙 청크 Top5 검색과 풀이, MMLU 문항은 윤서 원본의 검색 분석과 외부 Corpus 검색을 없애고, 문항만으로 두 번 풀어 같으면 그 답, 다르면 세 번째 풀이로 다수결" style="min-width:760px">
+        <defs>
+          <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-head" d="M0,0 L10,5 L0,10 z"/></marker>
+          <marker id="ahA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-head acc" d="M0,0 L10,5 L0,10 z"/></marker>
+          <marker id="ahG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-head" style="fill:var(--ref)" d="M0,0 L10,5 L0,10 z"/></marker>
+        </defs>
+
+        <!-- 입력·라우팅 -->
+        <rect class="d-box" x="14" y="170" width="84" height="44" rx="6"/>
+        <text class="d-t" x="56" y="189" text-anchor="middle">문항</text>
+        <text class="d-s" x="56" y="205" text-anchor="middle">본문 + 선택지</text>
+        <line class="d-line" x1="98" y1="192" x2="126" y2="192" marker-end="url(#ah)"/>
+        <rect class="d-box" x="128" y="166" width="122" height="52" rx="6"/>
+        <text class="d-t" x="189" y="187" text-anchor="middle">라우팅</text>
+        <text class="d-s" x="189" y="204" text-anchor="middle">한글·Ewha 포함? (호출 0)</text>
+
+        <!-- 분기 선 -->
+        <polyline class="d-line" points="250,180 274,180 274,64 296,64" marker-end="url(#ah)"/>
+        <text class="d-lbl" x="280" y="124">예</text>
+        <polyline class="d-line gone" points="274,172 296,172" marker-end="url(#ahG)"/>
+        <polyline class="d-line acc" points="250,204 274,204 274,271 296,271" marker-end="url(#ahA)"/>
+        <polyline class="d-line acc" points="274,271 274,329 296,329" marker-end="url(#ahA)"/>
+        <text class="d-lbl" x="280" y="240">아니오</text>
+
+        <!-- 학칙 분기 -->
+        <text class="d-lane" x="300" y="28">학칙 분기 · 윤서 원본 그대로</text>
+        <rect class="d-box" x="300" y="40" width="200" height="48" rx="6"/>
+        <text class="d-t" x="400" y="60" text-anchor="middle">Dense + BM25 검색 (RRF)</text>
+        <text class="d-s" x="400" y="77" text-anchor="middle">학칙 청크 Top5 · 호출 0</text>
+        <line class="d-line" x1="500" y1="64" x2="526" y2="64" marker-end="url(#ah)"/>
+        <rect class="d-box" x="528" y="40" width="140" height="48" rx="6"/>
+        <text class="d-t" x="598" y="60" text-anchor="middle">풀이 · low</text>
+        <text class="d-s" x="598" y="77" text-anchor="middle">청크 + 문항</text>
+        <line class="d-line" x1="668" y1="64" x2="826" y2="64" marker-end="url(#ah)"/>
+        <rect class="d-out" x="828" y="40" width="122" height="48" rx="6"/>
+        <text class="d-t" x="889" y="69" text-anchor="middle">[ANSWER]: (X)</text>
+
+        <!-- 제거된 경로 -->
+        <text class="d-lane" x="300" y="140" style="fill:var(--ref)">MMLU 분기 · 윤서 원본 (삭제)</text>
+        <rect class="d-gone" x="300" y="150" width="170" height="44" rx="6"/>
+        <text class="d-gt" x="385" y="169" text-anchor="middle">검색 분석 · none</text>
+        <text class="d-gs" x="385" y="185" text-anchor="middle">질의 1개 생성 (호출 1)</text>
+        <line class="d-line gone" x1="470" y1="172" x2="496" y2="172" marker-end="url(#ahG)"/>
+        <rect class="d-gone" x="498" y="150" width="170" height="44" rx="6"/>
+        <text class="d-gt" x="583" y="169" text-anchor="middle">외부 Corpus Top5</text>
+        <text class="d-gs" x="583" y="185" text-anchor="middle">위키 + 교재 27,930청크</text>
+        <text class="d-bad" x="688" y="168">검색 청크 → 정확도 −3.2%p</text>
+        <text class="d-s" x="688" y="185">그래서 떼어 냄</text>
+
+        <!-- 최종 MMLU 분기 -->
+        <text class="d-lane" x="300" y="238" style="fill:var(--accent)">MMLU 분기 · 최종</text>
+        <rect class="d-new" x="300" y="248" width="170" height="46" rx="6"/>
+        <text class="d-t" x="385" y="267" text-anchor="middle">풀이 1 · low, t=0</text>
+        <text class="d-s" x="385" y="284" text-anchor="middle">문항만 (검색 없음)</text>
+        <rect class="d-new" x="300" y="306" width="170" height="46" rx="6"/>
+        <text class="d-t" x="385" y="325" text-anchor="middle">풀이 2 · low, t=0</text>
+        <text class="d-s" x="385" y="342" text-anchor="middle">같은 입력 (선택안: 순서 뒤집기)</text>
+        <polyline class="d-line acc" points="470,271 490,271 490,300 508,300" marker-end="url(#ahA)"/>
+        <polyline class="d-line acc" points="470,329 490,329 490,300"/>
+        <rect class="d-new" x="510" y="277" width="140" height="46" rx="6"/>
+        <text class="d-t" x="580" y="297" text-anchor="middle">두 답이 같은가?</text>
+        <text class="d-s" x="580" y="313" text-anchor="middle">규칙 비교 · 호출 0</text>
+        <line class="d-line acc" x1="650" y1="300" x2="826" y2="300" marker-end="url(#ahA)"/>
+        <text class="d-lbl" x="664" y="292">같음 → 그 답 (≈84%)</text>
+        <rect class="d-out" x="828" y="277" width="122" height="46" rx="6"/>
+        <text class="d-t" x="889" y="305" text-anchor="middle">[ANSWER]: (X)</text>
+        <polyline class="d-line acc" points="580,323 580,366 676,366" marker-end="url(#ahA)"/>
+        <text class="d-lbl" x="588" y="356">다름 (≈16%)</text>
+        <rect class="d-new" x="678" y="343" width="132" height="46" rx="6"/>
+        <text class="d-t" x="744" y="362" text-anchor="middle">풀이 3 · low, t=0</text>
+        <text class="d-s" x="744" y="379" text-anchor="middle">세 표 다수결</text>
+        <polyline class="d-line acc" points="810,366 889,366 889,325" marker-end="url(#ahA)"/>
+      </svg>
+      </div>
+      <div class="legend"><span><i style="background:var(--accent-soft);border:1.5px solid var(--accent)"></i>최종안에서 바뀐 부분</span><span><i style="border:1.2px dashed var(--ref)"></i>윤서 원본에서 삭제</span><span><i style="background:var(--panel);border:1.2px solid var(--fg)"></i>그대로</span></div>
+      <figcaption class="meta">모든 풀이 상자 공통: 답 태그 <code>[ANSWER]: (X)</code>가 없으면 남은 호출로 강제 답변 1회(reasoning none, 앞선 추론을 보여 주고 고르게 함)를 한다. 조건은 잘림(length)과, 이번에 추가한 빈 본문(stop)이다. MMLU 최악의 경우는 풀이 3번 + 강제 답변 2번 = 5호출이다.</figcaption>
+    </figure>
+  </section>
+
+  <section class="col">
+    <div class="step">3 · 성능</div>
+    <h2>주어진 데이터셋</h2>
+    <p>공식 연습 문항 25개(<code>data/test_samples.csv</code>: 학칙 12 + MMLU 13)와, 그것을 포함한 팀 개발셋 135개(<code>data/dev/dev_all.csv</code>: 학칙 47 = 공식 12 + 직접 만든 35, MMLU 88 = 공식 13 + MMLU-Pro 75)로 쟀다. 파이프라인마다 2회 실행 평균이다. 굵은 글씨는 열에서 가장 높은 값이다.</p>
+    <div class="figure scroll">
+      <table><thead><tr><th class="text">파이프라인</th><th>공식 25 전체</th><th>학칙 12</th><th>MMLU 13</th><th>dev 135 전체</th><th>학칙 47</th><th>MMLU 88</th><th>평균 호출</th><th>실행별 (135)</th></tr></thead><tbody><tr><td class="text">LLM only<br><span class="meta">검색 없음 · reasoning none · 1회</span></td><td class="num">64.0</td><td class="num">58.3</td><td class="num">69.2</td><td class="num">54.8</td><td class="num">50.0</td><td class="num">57.4</td><td class="num">1.00</td><td class="num meta">52.6, 57.0</td></tr><tr><td class="text">Baseline RAG<br><span class="meta">모든 문항에 학칙 Top5 · none · 1회</span></td><td class="num">72.0</td><td class="num">91.7</td><td class="num">53.8</td><td class="num">67.4</td><td class="num">95.7</td><td class="num">52.3</td><td class="num">1.00</td><td class="num meta">68.2, 66.7</td></tr><tr class="base"><td class="text">윤서 원본<br><span class="meta">ys_repro</span></td><td class="num" style="font-weight:600">90.0</td><td class="num">95.8</td><td class="num" style="font-weight:600">84.6</td><td class="num">76.7</td><td class="num">96.8</td><td class="num">65.9</td><td class="num">1.90</td><td class="num meta">76.3, 77.0</td></tr><tr><td class="text">MMLU 검색 제거, 1회 풀이<br><span class="meta">ys_noctx_fx</span></td><td class="num">84.0</td><td class="num" style="font-weight:600">100.0</td><td class="num">69.2</td><td class="num">76.7</td><td class="num">97.9</td><td class="num">65.3</td><td class="num">1.27</td><td class="num meta">77.8, 75.6</td></tr><tr class="pick"><td class="text"><b>최종: 검색 제거 + 적응형 다수결</b><br><span class="meta">ys_noctx_sc_fx</span></td><td class="num">82.0</td><td class="num">95.8</td><td class="num">69.2</td><td class="num">78.1</td><td class="num">96.8</td><td class="num">68.2</td><td class="num">2.30</td><td class="num meta">79.3, 77.0</td></tr><tr><td class="text">선택안: + 선택지 순서 바꾸기<br><span class="meta">ys_sc_perm_fx</span></td><td class="num">88.0</td><td class="num" style="font-weight:600">100.0</td><td class="num">76.9</td><td class="num" style="font-weight:600">80.0</td><td class="num" style="font-weight:600">98.9</td><td class="num" style="font-weight:600">69.9</td><td class="num">2.28</td><td class="num meta">78.5, 81.5</td></tr></tbody></table>
+      <p class="meta">문항이 적어 한 문항이 공식 25에서는 4%p(학칙 12는 8.3%p, MMLU 13은 7.7%p), dev 135에서는 0.7%p다. 같은 설정을 다시 돌리면 MMLU 답이 15~20% 바뀐다. 그래서 파이프라인 간 비교는 아래 추가 데이터셋 결과를 기준으로 본다.</p><p class="meta"><b>공식 25에서 윤서 원본이 앞서는 이유:</b> S-018(아리스토텔레스 본질)과 S-021(외국 판결 승인)은 외부 Corpus 상위 청크에 정답 근거(형상론 설명, 외국 판결 집행 조약)가 그대로 들어 있었다. Corpus가 개발셋 문항 주제를 보며 모은 문서라면 이 세트에서는 검색이 유리하게 나온다(윤서에게 확인 필요). 이런 근거가 있는 경우는 처음 보는 MMLU-Pro 문항에서는 드물었다(틀린 문항의 7~19%).</p>
+    </div>
+    <h3>주어진 데이터셋 MMLU 88문항, 과목별</h3>
+    <div class="figure scroll">
+      <table><thead><tr><th class="text">파이프라인</th><th>법 (18)</th><th>심리 (17)</th><th>경영 (17)</th><th>철학 (16)</th><th>역사 (20)</th><th>MMLU 88</th></tr></thead><tbody><tr><td class="text">LLM only<br><span class="meta">검색 없음 · reasoning none · 1회</span></td><td class="num">44.4</td><td class="num" style="font-weight:600">79.4</td><td class="num">35.3</td><td class="num">71.9</td><td class="num">57.5</td><td class="num">57.4</td></tr><tr><td class="text">Baseline RAG<br><span class="meta">모든 문항에 학칙 Top5 · none · 1회</span></td><td class="num">47.2</td><td class="num">67.6</td><td class="num">38.2</td><td class="num">56.2</td><td class="num">52.5</td><td class="num">52.3</td></tr><tr class="base"><td class="text">윤서 원본<br><span class="meta">ys_repro</span></td><td class="num">55.6</td><td class="num" style="font-weight:600">79.4</td><td class="num" style="font-weight:600">79.4</td><td class="num">62.5</td><td class="num">55.0</td><td class="num">65.9</td></tr><tr><td class="text">MMLU 검색 제거, 1회 풀이<br><span class="meta">ys_noctx_fx</span></td><td class="num">50.0</td><td class="num">76.5</td><td class="num">67.6</td><td class="num">71.9</td><td class="num">62.5</td><td class="num">65.3</td></tr><tr class="pick"><td class="text"><b>최종: 검색 제거 + 적응형 다수결</b><br><span class="meta">ys_noctx_sc_fx</span></td><td class="num" style="font-weight:600">58.3</td><td class="num" style="font-weight:600">79.4</td><td class="num">73.5</td><td class="num">68.8</td><td class="num">62.5</td><td class="num">68.2</td></tr><tr><td class="text">선택안: + 선택지 순서 바꾸기<br><span class="meta">ys_sc_perm_fx</span></td><td class="num">50.0</td><td class="num" style="font-weight:600">79.4</td><td class="num">73.5</td><td class="num" style="font-weight:600">78.1</td><td class="num" style="font-weight:600">70.0</td><td class="num" style="font-weight:600">69.9</td></tr></tbody></table>
+      <p class="meta">괄호는 과목별 문항 수. 과목당 17~18문항이라 한 문항이 5.6%p다.</p>
+    </div>
+  </section>
+
+  <section class="col">
+    <h2>MMLU-Pro 추가 데이터셋</h2>
+    <p>MMLU-Pro test 분할에서 법·심리·경영·철학·역사 문항을 과목별로 같은 수만큼 뽑은 4개 세트다. 서로 겹치지 않고, 공식 샘플과도 겹치지 않는다. big·holdout은 개선 실험을 고르는 데 썼다. big2는 강건성 확인용으로 새로 뽑았다. 잠근 300은 프로젝트 초기에 떼어 두고 마지막에 처음 썼다.</p>
+    <div class="figure scroll">
+      <table><thead><tr><th class="text">파이프라인</th><th>big 500</th><th>holdout 150</th><th>big2 500 (새 표본)</th><th>잠근 300</th><th>합계 1,450</th><th>평균 호출</th><th>실행 수</th></tr></thead><tbody><tr><td class="text">LLM only<br><span class="meta">검색 없음 · reasoning none · 1회</span></td><td class="num">65.6</td><td class="num">66.7</td><td class="num">–</td><td class="num">62.3</td><td class="num">–</td><td class="num">1.00</td><td class="num meta">1/2/0/1</td></tr><tr><td class="text">Baseline RAG<br><span class="meta">모든 문항에 학칙 Top5 · none · 1회</span></td><td class="num">–</td><td class="num">63.7</td><td class="num">–</td><td class="num">56.0</td><td class="num">–</td><td class="num">1.00</td><td class="num meta">0/2/0/1</td></tr><tr class="base"><td class="text">윤서 원본<br><span class="meta">ys_repro</span></td><td class="num">73.6</td><td class="num">71.3</td><td class="num">68.6</td><td class="num">64.7</td><td class="num">69.8</td><td class="num">2.38</td><td class="num meta">2/2/1/1</td></tr><tr><td class="text">MMLU 검색 제거, 1회 풀이<br><span class="meta">ys_noctx_fx</span></td><td class="num">76.1</td><td class="num">74.3</td><td class="num">73.8</td><td class="num">69.3</td><td class="num">73.7</td><td class="num">1.34</td><td class="num meta">2/2/1/1</td></tr><tr class="pick"><td class="text"><b>최종: 검색 제거 + 적응형 다수결</b><br><span class="meta">ys_noctx_sc_fx</span></td><td class="num">77.1</td><td class="num">74.0</td><td class="num" style="font-weight:600">74.6</td><td class="num">71.0</td><td class="num">74.7</td><td class="num">2.86</td><td class="num meta">2/2/1/2</td></tr><tr><td class="text">선택안: + 선택지 순서 바꾸기<br><span class="meta">ys_sc_perm_fx</span></td><td class="num" style="font-weight:600">79.4</td><td class="num" style="font-weight:600">76.0</td><td class="num">74.2</td><td class="num" style="font-weight:600">72.5</td><td class="num" style="font-weight:600">75.8</td><td class="num">2.92</td><td class="num meta">1/1/2/2</td></tr></tbody></table>
+      <p class="meta">“–”는 아직 실행 중이라 비어 있는 칸이다(LLM only·Baseline RAG의 big2·big). 합계는 네 세트가 모두 있는 파이프라인만 냈다. 실행 수는 세트별(big/holdout/big2/잠근 300). LLM only·Baseline RAG의 holdout 값은 11/24 같은 코드로 돌린 2회다. 선택안의 big·holdout 값은 그 변형을 고른 세트에서 나온 것이라 실제보다 높게 나오기 쉽다. 새 세트(big2·잠근 300)만 보면 최종안 대비 +0.3%p다. Baseline RAG는 MMLU 문항에도 학칙 청크를 붙이는 과제 기준선이다.</p>
+    </div>
+    <h3>과목별 정답률: 추가 데이터셋 합계 1,450문항</h3>
+    <div class="figure scroll">
+      <table><thead><tr><th class="text">파이프라인</th><th>법 (290)</th><th>심리 (290)</th><th>경영 (290)</th><th>철학 (290)</th><th>역사 (290)</th><th>전체</th></tr></thead><tbody><tr><td class="text">LLM only<br><span class="meta">검색 없음 · reasoning none · 1회</span></td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num">–</td></tr><tr><td class="text">Baseline RAG<br><span class="meta">모든 문항에 학칙 Top5 · none · 1회</span></td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num">–</td><td class="num">–</td></tr><tr class="base"><td class="text">윤서 원본<br><span class="meta">ys_repro</span></td><td class="num">55.2</td><td class="num">78.3</td><td class="num">83.3</td><td class="num">69.6</td><td class="num">62.6</td><td class="num">69.8</td></tr><tr><td class="text">MMLU 검색 제거, 1회 풀이<br><span class="meta">ys_noctx_fx</span></td><td class="num">61.9</td><td class="num">80.3</td><td class="num">83.6</td><td class="num">73.8</td><td class="num">69.0</td><td class="num">73.7</td></tr><tr class="pick"><td class="text"><b>최종: 검색 제거 + 적응형 다수결</b><br><span class="meta">ys_noctx_sc_fx</span></td><td class="num">60.7</td><td class="num">80.2</td><td class="num">86.7</td><td class="num">75.5</td><td class="num">70.2</td><td class="num">74.7</td></tr><tr><td class="text">선택안: + 선택지 순서 바꾸기<br><span class="meta">ys_sc_perm_fx</span></td><td class="num" style="font-weight:600">63.1</td><td class="num" style="font-weight:600">81.2</td><td class="num" style="font-weight:600">87.6</td><td class="num" style="font-weight:600">76.2</td><td class="num" style="font-weight:600">71.0</td><td class="num" style="font-weight:600">75.8</td></tr></tbody></table>
+      <p class="meta">괄호는 과목별 문항 수(big 100 + holdout 30 + big2 100 + 잠근 60). 실행이 여러 번인 세트는 실행 평균을 쓴 뒤 문항 수로 가중했다.</p>
+    </div>
+    <h3>과목별 정답률: 잠근 300문항 (마지막에 한 번만 쓴 세트)</h3>
+    <div class="figure scroll">
+      <table><thead><tr><th class="text">파이프라인</th><th>법 (60)</th><th>심리 (60)</th><th>경영 (60)</th><th>철학 (60)</th><th>역사 (60)</th><th>전체</th></tr></thead><tbody><tr><td class="text">LLM only<br><span class="meta">검색 없음 · reasoning none · 1회</span></td><td class="num">35.0</td><td class="num">80.0</td><td class="num">80.0</td><td class="num">65.0</td><td class="num">51.7</td><td class="num">62.3</td></tr><tr><td class="text">Baseline RAG<br><span class="meta">모든 문항에 학칙 Top5 · none · 1회</span></td><td class="num">40.0</td><td class="num">76.7</td><td class="num">68.3</td><td class="num">50.0</td><td class="num">45.0</td><td class="num">56.0</td></tr><tr class="base"><td class="text">윤서 원본<br><span class="meta">ys_repro</span></td><td class="num">46.7</td><td class="num">73.3</td><td class="num">85.0</td><td class="num">58.3</td><td class="num">60.0</td><td class="num">64.7</td></tr><tr><td class="text">MMLU 검색 제거, 1회 풀이<br><span class="meta">ys_noctx_fx</span></td><td class="num">51.7</td><td class="num" style="font-weight:600">81.7</td><td class="num">86.7</td><td class="num">71.7</td><td class="num">55.0</td><td class="num">69.3</td></tr><tr class="pick"><td class="text"><b>최종: 검색 제거 + 적응형 다수결</b><br><span class="meta">ys_noctx_sc_fx</span></td><td class="num">53.3</td><td class="num">80.8</td><td class="num">90.0</td><td class="num">70.0</td><td class="num">60.8</td><td class="num">71.0</td></tr><tr><td class="text">선택안: + 선택지 순서 바꾸기<br><span class="meta">ys_sc_perm_fx</span></td><td class="num" style="font-weight:600">55.0</td><td class="num">80.8</td><td class="num" style="font-weight:600">91.7</td><td class="num" style="font-weight:600">72.5</td><td class="num" style="font-weight:600">62.5</td><td class="num" style="font-weight:600">72.5</td></tr></tbody></table>
+    </div>
+    <ul class="points">
+      <li><b>검색 제거로 가장 크게 오른 과목은 역사(약 +6.6%p)와 철학(약 +5.8%p)이고, 법이 그다음(약 +4%p)이다.</b> 외부 Corpus 청크가 비슷한 사건·사상가·판례로 답을 끌어가던 과목이다. 경영은 원본도 높고(계산형이 많음) 차이가 작다.</li>
+      <li><b>법이 여전히 가장 약하다(50~65%).</b> 틀린 법 문항 대부분은 두 풀이가 같은 오답을 고른 경우였고, Corpus에도 결정적 근거가 거의 없었다(Missing source).</li>
+    </ul>
+  </section>
+
+  <section class="col">
+    <div class="step">4 · 검증 과정</div>
+    <h2>어떻게 확인했나</h2>
+    <ul class="points">
+      <li><b>검색 제거 효과는 처음 보는 문항에서 더 컸다.</b> 찾은 세트(big·holdout) +2.4 / +3.0%p, 새로 뽑은 big2 +4.8%p(+1.2 ~ +8.2), 잠근 300 +4.7%p(+0.7 ~ +8.7).</li>
+      <li><b>추가 개선 시도 10가지는 새 표본에서 확실히 남지 않았다.</b> 두 풀이가 갈린 문항에 비교 판정·근거 검색·medium 풀이를 쓰는 방식은 모두 ±0.3%p였다. 문제 다시 읽기(RE2)와 Step-Back도 효과가 없었다. 650문항에서 +1.8%p였던 RE2는 새 표본에서 −1.0%p였다. 그래서 최종안은 가장 단순한 형태로 둔다.</li>
+      <li><b>잡음 크기.</b> 같은 설정을 두 번 돌려도 500문항 정확도가 최대 2.8%p 달랐다. 그래서 이 페이지의 비교는 여러 세트·여러 실행을 합친 값으로 한다.</li>
+      <li>모든 변형은 문항당 5회 이내이고, 외부 API는 쓰지 않았다. few-shot(MMLU-Pro validation 예시)은 규칙 확인 전이라 최종안에 넣지 않았다.</li>
+    </ul>
+  </section>
+
+  <section class="col">
+    <div class="step">참고 문헌</div>
+    <ol class="refs">
+      <li>Shi et al. (2023). Large Language Models Can Be Easily Distracted by Irrelevant Context. ICML. <a href="https://arxiv.org/abs/2302.00093">arXiv:2302.00093</a></li>
+      <li>Mallen et al. (2023). When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories. ACL. <a href="https://arxiv.org/abs/2212.10511">arXiv:2212.10511</a></li>
+      <li>Wang et al. (2023). Self-Consistency Improves Chain of Thought Reasoning in Language Models. ICLR. <a href="https://arxiv.org/abs/2203.11171">arXiv:2203.11171</a></li>
+      <li>Zheng et al. (2024). Large Language Models Are Not Robust Multiple Choice Selectors. ICLR. <a href="https://arxiv.org/abs/2309.03882">arXiv:2309.03882</a></li>
+      <li>Pezeshkpour &amp; Hruschka (2024). Large Language Models Sensitivity to The Order of Options in Multiple-Choice Questions. NAACL Findings. <a href="https://arxiv.org/abs/2308.11483">arXiv:2308.11483</a></li>
+    </ol>
+  </section>
+
+  <footer class="col">코드: <code>Experiments/rag/pipelines/ys.py</code>(최종 <code>ys_noctx_sc_fx</code>, 선택안 <code>ys_sc_perm_fx</code>, 원본 <code>ys_repro</code>). 표 집계: <code>ys/final/agg.py</code> → <code>ys/final/build.py</code>. 데이터: <code>data/dev/dev_all.csv · dev_mmlu_big.csv · dev_mmlu_holdout.csv · dev_mmlu_big2.csv · mmlu_test.csv</code>. GitHub에는 올리지 않았다.</footer>
+</main>

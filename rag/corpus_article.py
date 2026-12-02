@@ -56,9 +56,16 @@ def _restore_grade_tables(lines: list[tuple[int, str]]) -> list[tuple[int, str]]
             grades = []
             while j < len(lines) and _GRADE_RE.match(lines[j][1].strip()):
                 grades.append(lines[j][1].strip()); j += 1
+            while j < len(lines) and re.fullmatch(r"[\s\ue000-\uf8ff]+", lines[j][1]):
+                j += 1                                            # 표의 괄호 그림 문자(사설 영역) 줄 건너뛰기
             nums = []
             while j < len(lines) and _NUM_RE.match(lines[j][1].strip()):
                 nums.append(lines[j][1].strip()); j += 1
+            groups = list(dict.fromkeys(g[0] for g in grades))
+            if grades and len(groups) == len(nums) < len(grades):
+                # 1981 부칙 표: A+·A·A-가 괄호로 묶여 성적점 하나를 공유 → 글자 묶음별로 같은 값을 준다
+                by_letter = dict(zip(groups, nums))
+                nums = [by_letter[g[0]] for g in grades]
             if grades and len(grades) == len(nums):
                 pairs = ", ".join(f"{g}={n}" for g, n in zip(grades, nums))
                 table = f"[성적 등급표] 등급별 성적점: {pairs}"
