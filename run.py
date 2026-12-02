@@ -36,7 +36,7 @@ from rag.parser import load_questions  # noqa: E402
 from rag.pipelines import PIPELINES, Prediction  # noqa: E402
 from rag.scoring import format_summary, parse_pages, summarize  # noqa: E402
 
-DEFAULT_PIPELINE = "ys_noctx_sc_fx"    # 최종: MMLU 검색 없이 적응형 다수결 + 학칙 검색 (ys.py)
+DEFAULT_PIPELINE = "ys_sc_perm_fx"     # 최종: MMLU 검색 없이 선택지 순서를 바꿔 적응형 다수결 + 학칙 검색 (ys.py)
 
 for stream in (sys.stdout, sys.stderr):          # Windows 콘솔(cp949)에서 한글·기호 깨짐 방지
     try:

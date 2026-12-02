@@ -9,10 +9,10 @@ LABEL = {
     "rag_baseline": ("Baseline RAG", "모든 문항에 학칙 Top5 · none · 1회"),
     "ys_repro": ("윤서 원본", "ys_repro"),
     "ys_noctx_fx": ("MMLU 검색 제거, 1회 풀이", "ys_noctx_fx"),
-    "ys_noctx_sc_fx": ("최종: 검색 제거 + 적응형 다수결", "ys_noctx_sc_fx"),
-    "ys_sc_perm_fx": ("선택안: + 선택지 순서 바꾸기", "ys_sc_perm_fx"),
+    "ys_noctx_sc_fx": ("MMLU 검색 제거 + 적응형 다수결", "ys_noctx_sc_fx"),
+    "ys_sc_perm_fx": ("최종: + 선택지 순서 바꿔 다수결", "ys_sc_perm_fx"),
 }
-ROWCLS = {"ys_repro": "base", "ys_noctx_sc_fx": "pick"}
+ROWCLS = {"ys_repro": "base", "ys_sc_perm_fx": "pick"}
 SUBJ = [("LAW", "법"), ("PSY", "심리"), ("BUS", "경영"), ("PHI", "철학"), ("HIS", "역사")]
 SETS = [("big", "big 500"), ("hold", "holdout 150"), ("big2", "big2 500 (새 표본)"), ("lock", "잠근 300")]
 
@@ -112,15 +112,15 @@ def f(x):
 
 
 out.update({
-    "N_OFF_FINAL": f(v("ys_noctx_sc_fx", "given", "off")), "N_OFF_REPRO": f(v("ys_repro", "given", "off")),
+    "N_OFF_FINAL": f(v("ys_sc_perm_fx", "given", "off")), "N_OFF_REPRO": f(v("ys_repro", "given", "off")),
     "N_OFF_LLM": f(v("llm_only", "given", "off")), "N_OFF_RAG": f(v("rag_baseline", "given", "off")),
-    "N_DEV_FINAL": f(v("ys_noctx_sc_fx", "given", "ALL")), "N_DEV_REPRO": f(v("ys_repro", "given", "ALL")),
+    "N_DEV_FINAL": f(v("ys_sc_perm_fx", "given", "ALL")), "N_DEV_REPRO": f(v("ys_repro", "given", "ALL")),
     "N_DEV_LLM": f(v("llm_only", "given", "ALL")), "N_DEV_RAG": f(v("rag_baseline", "given", "ALL")),
-    "N_POOL_FINAL": f(pooled("ys_noctx_sc_fx")), "N_POOL_REPRO": f(pooled("ys_repro")),
+    "N_POOL_FINAL": f(pooled("ys_sc_perm_fx")), "N_POOL_REPRO": f(pooled("ys_repro")),
     "N_POOL_LLM": f(pooled("llm_only")), "N_POOL_RAG": f(pooled("rag_baseline")),
-    "N_LOCK_FINAL": f(v("ys_noctx_sc_fx", "lock", "ALL")), "N_LOCK_REPRO": f(v("ys_repro", "lock", "ALL")),
+    "N_LOCK_FINAL": f(v("ys_sc_perm_fx", "lock", "ALL")), "N_LOCK_REPRO": f(v("ys_repro", "lock", "ALL")),
     "N_LOCK_LLM": f(v("llm_only", "lock", "ALL")), "N_LOCK_RAG": f(v("rag_baseline", "lock", "ALL")),
-    "N_EWHA_FINAL": f(v("ys_noctx_sc_fx", "given", "ewha")),
+    "N_EWHA_FINAL": f(v("ys_sc_perm_fx", "given", "ewha")),
 })
 t = open("ys/final/template.html", encoding="utf-8").read()
 for k, x in out.items():
