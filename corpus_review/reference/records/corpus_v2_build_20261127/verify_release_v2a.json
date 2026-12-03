@@ -1,0 +1,85 @@
+{
+ "corpus_version": "ext-7f5a4fe828",
+ "base": "ext-d61ec9ca52",
+ "counts": {
+  "db": 34223,
+  "manifest": 34223,
+  "snapshot": 34223,
+  "ids_equal_snapshot": true,
+  "manifest_versions": [
+   "ext-7f5a4fe828"
+  ]
+ },
+ "chunk_text_matches_processed": {
+  "docs": 337,
+  "mismatch": [],
+  "extra_docs_in_db": []
+ },
+ "base_unchanged": {
+  "base_chunks": 27930,
+  "compared_active": 27930,
+  "reprocessed_sources": [],
+  "not_compared_now_inactive": 0,
+  "changed_or_missing": 0,
+  "examples": []
+ },
+ "new_vectors": {
+  "new_chunks": 6293,
+  "new_sources": [
+   "american-yawp-ch01",
+   "american-yawp-ch02",
+   "american-yawp-ch03",
+   "american-yawp-ch04",
+   "american-yawp-ch05",
+   "american-yawp-ch06",
+   "american-yawp-ch07",
+   "american-yawp-ch08",
+   "american-yawp-ch09",
+   "american-yawp-ch10",
+   "american-yawp-ch11",
+   "american-yawp-ch12",
+   "american-yawp-ch13",
+   "american-yawp-ch14",
+   "american-yawp-ch15",
+   "american-yawp-ch16",
+   "american-yawp-ch17",
+   "american-yawp-ch18",
+   "american-yawp-ch19",
+   "american-yawp-ch20",
+   "american-yawp-ch21",
+   "american-yawp-ch22",
+   "american-yawp-ch23",
+   "american-yawp-ch24",
+   "american-yawp-ch25",
+   "american-yawp-ch26",
+   "american-yawp-ch27",
+   "american-yawp-ch28",
+   "american-yawp-ch29",
+   "american-yawp-ch30",
+   "bourgeois-info-systems-business-2019",
+   "cummings-abnormal-psychology",
+   "nara-amendments-11-27",
+   "nara-bill-of-rights-transcript",
+   "nara-declaration-transcript",
+   "price-research-methods-psych-3am",
+   "rebus-intro-phil-religion",
+   "welker-history-of-our-tribe-hominini"
+  ],
+  "dim": 1024,
+  "nan": 0,
+  "norm_min": 0.9999999403953552,
+  "norm_max": 1.000000238418579,
+  "snapshot_vectors_equal_db": true
+ },
+ "retrieval": {
+  "self_top1": "300/300",
+  "new_nn_same_source": 0.927,
+  "base_textbook_nn_same_source": 0.928
+ },
+ "excluded_not_in_db": {
+  "excluded_sources": 115,
+  "found_in_db": []
+ },
+ "fails": [],
+ "verdict": "PASS"
+}

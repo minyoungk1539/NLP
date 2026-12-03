@@ -1,0 +1,380 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Declaration+of+the+Rights+of+Man+and+of+the+Citizen",
+ "retrieved_at": "2026-11-24T10:10:26+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 8217,
+     "ns": 0,
+     "title": "Declaration of the Rights of Man and of the Citizen",
+     "extract": "The Declaration of the Rights of Man and of the Citizen (French: Déclaration des droits de l'Homme et du citoyen de 1789), set by France's National Constituent Assembly in 1789, is a human and civil rights document from the French Revolution; the French title can be translated in the modern era as \"Declaration of Human and Civil Rights\". Inspired by Enlightenment philosophers, the declaration was a core statement of the values of the French Revolution and had a significant impact on the development of popular conceptions of individual liberty and democracy in Europe and worldwide.\nThe declaration was initially drafted by Marquis de Lafayette with assistance from Thomas Jefferson, but the majority of the final draft came from Abbé Sieyès. Influenced by the doctrine of natural right, human rights are held to be universal: valid at all times and in every place. It became the basis for a nation of free individuals protected equally by the law. It is included at the beginning of the constitutions of both the French Fourth Republic (1946) and French Fifth Republic (1958) and is considered valid as constitutional law.\n\n\n== History ==\nThe content of the document emerged largely from the ideals of the Enlightenment. Marquis de Lafayette prepared the principal drafts in consultation with his close friend Thomas Jefferson. In August 1789, Abbé Emmanuel Joseph Sieyès and Honoré Mirabeau played a central role in conceptualizing and drafting the final Declaration of the Rights of Man and of the Citizen.\nThe last article of the Declaration of the Rights of Man and the Citizen was adopted on 26 August 1789 by the National Constituent Assembly, during the period of the French Revolution, as the first step towards writing a constitution for the Kingdom of France. Inspired by the Enlightenment, the original version of the declaration of rights of man was discussed by the representatives based on a 24-article draft proposed by the sixth bureau, one of thirty conference groups in the Assembly, led by Jérôme Champion de Cicé. The draft was later modified during debates. A second and longer declaration, also known as the Declaration of the Rights of Man and Citizen of 1793, was written out in 1793 but never formally adopted.\n\n\n== Background ==\n\nThe concepts in the declaration come from the philosophical and political duties of the Enlightenment, such as individualism, the social contract as theorized by the Genevan philosopher Jean-Jacques Rousseau, and the separation of powers espoused by the Baron de Montesquieu. As can be seen in the texts, the French declaration was heavily influenced by the political philosophy of the Enlightenment and principles of human rights, as was the U.S. Declaration of Independence which preceded it (4 July 1776).\nThese principles were widely shared throughout European society, rather than confined to a small elite as in the past. This took different forms, such as 'English coffeehouse culture', and extended to areas colonised by Europeans, particularly British North America. Contacts between diverse groups in Edinburgh, Geneva, Boston, Amsterdam, Paris, London, or Vienna were much greater than often appreciated.\nTransnational elites who shared ideas and styles were not new; what changed was their extent and the numbers involved. Under Louis XIV, Versailles was the centre of French culture, fashion and political power. Improvements in education and literacy over the course of the 18th century meant larger audiences for newspapers and journals, with Masonic lodges, coffee houses and reading clubs providing areas where people could debate and discuss ideas. The emergence of this \"public sphere\" led to Paris replacing Versailles as the cultural and intellectual centre, leaving the Court isolated and less able to influence opinion.\nAssisted by Jefferson, then American diplomat to France, Lafayette prepared a draft which echoed some of the provisions of the U.S. declaration. However, there was no consensus on the role of the Crown, and until this question was settled it was impossible to create political institutions. When presented to the legislative committee on 11 July 1789, it was rejected by pragmatists such as Jean Joseph Mounier, President of the Assembly, who feared creating expectations that could not be satisfied.\nConservatives like Gérard de Lally-Tollendal wanted a bicameral system, with an upper house appointed by the king who would have the right of veto. On 10 September, the majority led by Sieyès and Talleyrand rejected this in favour of a single assembly, while Louis XVI retained only a \"suspensive veto\"; this meant he could delay the implementation of a law but not block it. With these questions settled, a new committee was convened to agree on a constitution; the most controversial remaining issue was citizenship, itself linked to the debate on the balance between individual rights and obligations. Ultimately, the 1791 Constitution distinguished between active citizens and passive citizens. As a result, it was never fully accepted by radicals in the Jacobin club.\nAfter editing by Mirabeau, it was published on 26 August as a statement of principle. The final draft contained provisions then considered radical in any European society, let alone France in 1789. French historian Georges Lefebvre argues that combined with the elimination of privilege and feudalism, it \"highlighted equality in a way the (American Declaration of Independence) did not\". More importantly, the two differed in intent; Jefferson saw the U.S. Constitution and Bill of Rights as fixing the political system at a specific point in time, claiming they 'contained no original thought...but expressed the American mind' at that stage. The 1791 French Constitution was viewed as a starting point, the declaration providing an aspirational vision, a key difference between the two revolutions. Attached as a preamble to the French Constitution of 1791, and that of the 1870 to 1940 French Third Republic, it was incorporated into the current Constitution of France in 1958.\n\n\n== Summary of principles ==\n\nThe declaration defines a single set of individual and collective rights for all men. Influenced by the doctrine of natural rights, these rights are held to be universal and valid in all times and places. For example, \"Men are born and remain free and equal in rights. Social distinctions may be founded only upon the general good.\" They have certain natural rights to property, to liberty, and to life. According to this theory, the role of government is to recognize and secure these rights. Furthermore, the government should be carried on by elected representatives.\nWhen it was written, the rights contained in the declaration were only awarded to men. Furthermore, the declaration was a statement of vision rather than reality. The declaration was not deeply rooted in either the practice of the West or even France at the time. The declaration emerged in the late 18th century out of war and revolution. It encountered opposition, as democracy and individual rights were frequently regarded as synonymous with anarchy and subversion. This declaration embodies ideals and aspirations towards which France pledged to struggle in the future.\n\n\n== Substance ==\nThe declaration is introduced by a preamble describing the fundamental characteristics of the rights, which are qualified as \"natural, unalienable and sacred\" and \"simple and incontestable principles\" on which citizens could base their demands. In the second article, \"the natural and imprescriptible rights of man\" are defined as \"liberty, property, security and resistance to oppression\". It called for the destruction of aristocratic privileges by proclaiming an end to feudalism and to exemptions from taxation, freedom, and equal rights for all \"Men\" and access to public office based on talent. The monarchy was restricted, and all citizens had the right to participate in the legislative process. Freedom of speech and press were declared, and arbitrary arrests were outlawed.\nThe declaration also asserts the principles of popular sovereignty, in contrast to the divine right of kings that characterized the French monarchy, and social equality among citizens, \"All the citizens, being equal in the eyes of the law, are equally admissible to all public dignities, places, and employments, according to their capacity and without distinction other than that of their virtues and of their talents,\" eliminating the special rights of the nobility and clergy.\n\n\n=== Articles ===\n\nArticle I – Men are born and remain free and equal in rights. Social distinctions may be founded only upon the general good.\nArticle II – The goal of any political association is the conservation of the natural and imprescriptible rights of man. These rights are liberty, property, safety and resistance against oppression.\nArticle III – The principle of any sovereignty resides essentially in the Nation. No body, no individual may exercise any authority which does not proceed directly from the nation.\nArticle IV – Liberty consists of doing anything which does not harm others: thus, the exercise of the natural rights of each man has only those borders which assure other members of the society the fruition of these same rights. These borders can be determined only by the law.\nArticle V – The law has the right to forbid only actions harmful to society. Anything which is not forbidden by the law cannot be impeded, and no one can be constrained to do what it does not order.\nArticle VI – The law is the expression of the general will. All the citizens have the right of contributing personally or through their representatives to its formation. It must be the same for all, either that it protects, or that it punishes. All the citizens, being equal in its eyes, are equally admissible to all public dignities, places, and employments, according to their capacity and without distinction other than that of their virtues and of their talents.\nArticle VII – No man can be accused, arrested nor detained but in the cases determined by the law, and according to the forms which it has prescribed. Those who solicit, dispatch, carry out or cause to be carried out arbitrary orders, must be punished; but any citizen called or seized under the terms of the law must obey at once; he renders himself culpable by resistance.\nArticle VIII – The law should establish only penalties that are strictly and evidently necessary, and no one can be punished but under a law established and promulgated before the offense and legally applied.\nArticle IX – Any man being presumed innocent until he is declared culpable if it is judged indispensable to arrest him, any rigor which would not be necessary for the securing of his person must be severely reprimanded by the law.\nArticle X – No one may be disquieted for his opinions, even religious ones, provided that their manifestation does not trouble the public order established by the law.\nArticle XI – The free communication of thoughts and of opinions is one of the most precious rights of man: any citizen thus may speak, write, print freely, but shall be responsible for such abuses of this freedom as shall be defined by law.\nArticle XII – The guarantee of the rights of man and of the citizen necessitates a public force: this force is thus instituted for the advantage of all and not for the particular utility of those in whom it is trusted.\nArticle XIII – For the maintenance of the public force and for the expenditures of administration, a common contribution is indispensable; it must be equally distributed to all the citizens, according to their ability to pay.\nArticle XIV – Each citizen has the right to ascertain, by himself or through his representatives, the need for a public tax, to consent to it freely, to know the uses to which it is put, and of determining the proportion, basis, collection, and duration.\nArticle XV – The society has the right of requesting an account from any public agent of its administration.\nArticle XVI – Any society in which the guarantee of rights is not assured, nor the separation of powers determined, has no constitution.\nArticle XVII – Property being an inviolable and sacred right, no one can be deprived of private usage, if it is not when the public necessity, legally noted, evidently requires it, and under the condition of a just and prior indemnity.\n\n\n=== Active and passive citizenship ===\n\nWhile the French Revolution provided rights to a larger portion of the population, there remained a distinction between those who obtained the political rights in the Declaration of the Rights of Man and of the Citizen and those who did not. Those who were deemed to hold these political rights were called active citizens. Active citizenship was granted to men who were French, at least 25 years old, paid taxes equal to three days work, and could not be defined as servants. This meant that at the time of the declaration, only male property owners held these rights. The deputies in the National Assembly believed that only those who held tangible interests in the nation could make informed political decisions. This distinction directly affects articles 6, 12, 14, and 15 of the Declaration of the Rights of Man and of the Citizen, as each of these rights is related to the right to vote and to participate actively in the government. With the decree of 29 October 1789, the term active citizen became embedded in French politics.\nThe concept of passive citizens was created to encompass those populations excluded from political rights in the declaration. Because of the requirements set down for active citizens, the vote was granted to approximately 4.3 million Frenchmen out of a population of around 29 million. These omitted groups included women, the poor, domestic servants, enslaved people, children, and foreigners. As the General Assembly voted upon these measures, they limited the rights of certain groups of citizens while implementing the democratic process of the French First Republic. This legislation, passed in 1789, was amended by the creators of the Constitution of the Year III to eliminate the label of an active citizen. The power to vote was then, however, to be granted solely to substantial property owners.\nTensions arose between active and passive citizens throughout the revolution. This happened when passive citizens started to call for more rights or openly refused to listen to the ideals set forth by active citizens. Women in particular were strong passive citizens who played a significant role in the revolution. Olympe de Gouges penned her Declaration of the Rights of Woman and of the Female Citizen in 1791 and drew attention to the need for gender equality. By supporting the ideals of the French Revolution and wishing to expand them to women, she represented herself as a revolutionary citizen. Madame Roland also established herself as an influential figure throughout the revolution. She saw women of the French Revolution as holding three roles; \"inciting revolutionary action, formulating policy, and informing others of revolutionary events.\" By working with men, as opposed to working apart from men, she may have been able to further the fight for revolutionary women. As players in the French Revolution, women occupied a significant role in the civic sphere by forming social movements and participating in popular clubs, allowing them societal influence, despite their lack of direct political power.\n\n\n=== Women's rights ===\nThe declaration recognizes many rights as belonging to citizens (who could only be male). This was despite the fact that after the Women's March on Versailles on 5 October 1789, women presented the Women's Petition to the National Assembly in which they proposed a decree giving women equal rights. In 1790, Nicolas de Condorcet and Etta Palm d'Aelders unsuccessfully called on the National Assembly to extend civil and political rights to women. Condorcet declared \"he who votes against the right of another, whatever the religion, color, or sex of that other, has henceforth abjured his own\". The French Revolution did not lead to a recognition of women's rights, and this prompted de Gouges to publish her Declaration of the Rights of Woman and of the Female Citizen in September 1791, modeled after the Declaration of the Rights of Man and of the Citizen. It is ironic in the formulation and exposes the failure of the French Revolution, which had been devoted to equality. It states: \"This revolution will only take effect when all women become fully aware of their deplorable condition, and of the rights, they have lost in society.\"\nThe Declaration of the Rights of Woman and of the Female Citizen follows the 17 articles of the Declaration of the Rights of Man and of the Citizen point for point. Camille Naish has described it as \"almost a parody... of the original document\". The first article of the Declaration of the Rights of Man and of the Citizen proclaims that \"Men are born and remain free and equal in rights. Social distinctions may be based only on common utility.\" The first article of the Declaration of the Rights of Woman and the Female Citizen replies: \"Woman is born free and remains equal to man in rights. Social distinctions may only be based on common utility\". De Gouges also draws attention to the fact that under French law, women were fully punishable yet denied equal rights, declaring, \"Women have the right to mount the scaffold, they must also have the right to mount the speaker's rostrum\".\n\n\n=== Slavery ===\nThe declaration did not revoke the institution of slavery in the French colonies, as lobbied for by Jacques-Pierre Brissot's Les Amis des Noirs and opposed by the group of colonial planters called the Club Massiac, because they met at the Hôtel Massiac. Despite the lack of explicit mention of slavery in the declaration, it inspired the slave uprisings in Saint-Domingue in the Haitian Revolution, as discussed in C. L. R. James's history of the Haitian Revolution, The Black Jacobins. In Louisiana, the organizers of the Pointe Coupée Slave Conspiracy of 1795 also drew information from the declaration.\nDeplorable conditions for the thousands of enslaved people in Saint-Domingue, the most profitable slave colony in the world, led to the uprisings known as the first successful slave revolt in the New World. Free persons of color were part of the first wave of revolt, but later formerly enslaved people took control. In 1794, the convention was dominated by the Jacobins and abolished slavery, including in the colonies of Saint-Domingue and Guadeloupe. However, Napoleon Bonaparte reinstated it in 1802 and attempted to regain control of Saint-Domingue by sending in thousands of troops. After suffering the losses of two-thirds of the men, many to yellow fever, the French withdrew from Saint-Domingue in 1803. Napoleon gave up on North America and agreed to the Louisiana Purchase by the United States. In 1804, the leaders of Saint-Domingue declared it an independent state, the Republic of Haiti, the second republic of the New World. Napoleon abolished the slave trade in 1815. Slavery in France was finally abolished in 1848.\n\n\n=== Homosexuality ===\nThe vast amount of personal freedom given to citizens by the document created a situation where homosexuality was decriminalized by the French Penal Code of 1791, which covered felonies; the law simply failed to mention sodomy as a crime, and thus no one could be prosecuted for it. The 1791 Code of Municipal Police did provide misdemeanor penalties for \"gross public indecency,\" which the police could use to punish anyone having sex in public places or otherwise violating social norms. This approach to punishing homosexual conduct was reiterated in the French Penal Code of 1810.\n\n\n== Recognition and legacy ==\nIn 2003, UNESCO added the 1789 version of the declaration (the first printed version) to its Memory of the World International Register, recognising it as documentary heritage of global importance.\n\n\n== See also ==\n\nBill of rights\nHuman rights in France\nNatural person in French law\nRights of Man (1791) by Thomas Paine\nDeclaration of the Rights of Man and of the Citizen of 1793\nUniversality\nInfluence of the American Revolution on the French Revolution\n\n\n=== Other early declarations of rights ===\nThe decreta of León (Kingdom of León (Modern Spain) 1188)\nMagna Carta (England, 1215)\nKouroukan Fouga (Mali Empire, c. 1236)\nStatute of Kalisz (Poland, 1264)\nHenrician Articles and Pacta conventa (Poland, 1573)\nPetition of Right (England, 1628)\nBill of Rights (England, 1689)\nClaim of Right (Scotland, 1689)\nVirginia Declaration of Rights (United States, 1776)\nPennsylvania Declaration of Rights (United States, 1776)\nBill of Rights (United States, 1789)\nDeclaration of the Rights of Man and Citizen of Franchimont (modern-day Belgium, 16 September 1789)\n\"Belgian\" Declaration of the Rights of Man and Citizen (exiled Belgian and Liégeois revolutionaries in Paris, 23 April 1792)\nProclamation of Połaniec – Proclamation that sought to abolish serfdom in the Polish–Lithuanian Commonwealth (Poland, 7 May 1794)\n\"Batavian\" Declaration of the Rights of Man and Citizen (Batavian Republic, The Hague, 31 January 1795)\n\n\n== Citations ==\n\n\n== General and cited sources ==\nBaker, Keith (1995). \"The Idea of a Declaration of Rights\". In Van Kley, Dale (ed.). The French Idea of Freedom: The Old Regime and the Declaration of Rights of 1789. Stanford University Press. ISBN 978-0-8047-2355-8.\nBlanning, Timothy C. W (1997). The French Revolution: Class War or Culture Clash?. Palgrave Macmillan. ISBN 978-0-333-67064-4.\nCenser, Jack; Hunt, Lynn (2001). Liberty, Equality, Fraternity: Exploring the French Revolution. University Park: Pennsylvania State University Press.\nDalton, S. (2001). \"Gender and the Shifting Ground of Revolutionary Politics: The Case of Madame Roland\". Canadian Journal of History. 36 (2): 259–282. doi:10.3138/cjh.36.2.259. PMID 18711850.\nDoyle, William (1989). The Oxford History of the French Revolution. Oxford: Oxford University Press.\nFremont-Barnes, Gregory (2007). Encyclopedia of the Age of Political Revolutions and New Ideologies, 1760–1815. Greenwood. ISBN 978-0-313-04951-4.\nJefferson, Thomas (1903). Ford, Paul (ed.). The Works of Thomas Jefferson, Vol. XII: Correspondence and Papers 1808–1816 (2010 ed.). Cosimo Classics. ISBN 978-1-61640-215-0. {{cite book}}: ISBN / Date incompatibility (help)\nJourdan, Annie (2007). \"The 'Alien Origins' of the French Revolution: American, Scottish, Genevan, and Dutch Influences\". The Western Society for French History. 35 (2). University of Amsterdam. hdl:2027/spo.0642292.0035.012.\nLefebvre, Georges (1962). The French Revolution: From Its Origins to 1793. Columbia University Press. ISBN 978-0-231-08598-4. {{cite book}}: ISBN / Date incompatibility (help)\nLevy, Darline; Applewhite, Harriet (2002). \"A Political Revolution for Women? The Case of Paris\". The French Revolution: Conflicting Interpretations (5th ed.). Malabar, Fla.: Krieger Pub. Co. pp. 317–346.\nLudwikowski, Rhett (1990). \"The French Declaration of the Rights of Man and Citizen and the American Constitutional Development\". The American Journal of Comparative Law. 2: 445–462. doi:10.2307/840552. JSTOR 840552. S2CID 143656851.\nPopkin, Jeremy (2006). A History of Modern France. Upper Saddle River: Pearson Education.\n\"Active Citizen/Passive Citizen\". Liberty, Equality, Fraternity: Exploring the French Revolution. Project History. 1791. Retrieved 30 October 2011.\nSchama, Simon (1989). Citizens: A Chronicle of the French Revolution (2004 ed.). Penguin. ISBN 978-0-14-101727-3.\n\n\n== Further reading ==\nGérard Conac, Marc Debene, Gérard Teboul, eds, La Déclaration des droits de l'homme et du citoyen de 1789; histoire, analyse et commentaires (in French), Economica, Paris, 1993, ISBN 978-2-7178-2483-4.\nMcLean, Iain. \"Thomas Jefferson, John Adams, and the Déclaration des Droits de l'Homme et du Citoyen\" in The Future of Liberal Democracy: Thomas Jefferson and the Contemporary World (Palgrave Macmillan, 2004)\n\n\n== External links ==\n\"Déclaration des Droits de l'Homme et du Citoyen de 1789\". Conseil constitutionnel (in French). Retrieved 14 May 2012.\n\"Declaration of human and civic rights of 26 August 1789\" (PDF). Conseil constitutionnel. Retrieved 14 May 2012.",
+     "revisions": [
+      {
+       "revid": 1375474466,
+       "parentid": 1375458916,
+       "timestamp": "2026-09-18T00:31:27Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-20T21:34:40Z",
+     "lastrevid": 1375474466,
+     "length": 38852,
+     "fullurl": "https://en.wikipedia.org/wiki/Declaration_of_the_Rights_of_Man_and_of_the_Citizen",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Declaration_of_the_Rights_of_Man_and_of_the_Citizen&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Declaration_of_the_Rights_of_Man_and_of_the_Citizen"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=8217&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 8217,
+       "ns": 0,
+       "title": "Declaration of the Rights of Man and of the Citizen",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:Annotated link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Br"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Break"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Circa"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite journal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Constitutional block sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Constitutional block sidebar/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Constitutions of France"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Continent topic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Austrian Empire"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Dutch Republic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data French First Republic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Kingdom of Great Britain"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Prussia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Russian Empire"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Spain"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DMCA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category (articles)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Distinguish"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FULLROOTPAGENAME"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag icon/core"
+        },
+        {
+         "ns": 10,
+         "title": "Template:French Revolution"
+        },
+        {
+         "ns": 10,
+         "title": "Template:French Revolution navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:George Mason"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Gilbert du Motier, Marquis de Lafayette"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hierarchy of norms in French law"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Human rights"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISBN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISO 639 name"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ill"
+        },
+        {
+         "ns": 10,
+         "title": "Template:In lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Interlanguage link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Langx"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Longitem"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Military navigation"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Multiple image"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Multiple image/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Nowrap"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ns has subpages"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sfn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ship"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister bar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Small"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Thomas Jefferson"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:USS"
+        },
+        {
+         "ns": 10,
+         "title": "Template:United States Ship"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Use dmy dates"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikisource"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikisource/inner core"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikisource/outer core"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikisourcelang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

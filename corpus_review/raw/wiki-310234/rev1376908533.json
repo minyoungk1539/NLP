@@ -1,0 +1,252 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Battery+%28crime%29",
+ "retrieved_at": "2026-11-24T10:10:34+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 310234,
+     "ns": 0,
+     "title": "Battery (crime)",
+     "extract": "Battery is a criminal offense involving \"unlawful intentional infliction of harmful or offensive physical contact with another person without consent\". It may be either simple or aggravated, and is distinct from assault, which is the act of creating reasonable fear or apprehension of such contact.\n\nBattery is a specific common law offense, although the term is used more generally to refer to any unlawful offensive physical contact with another person. Battery is defined by American common law as \"any unlawful and/or unwanted touching of the person of another by the aggressor, or by a substance put in motion by them\". In more severe cases, and for all types in some jurisdictions, it is chiefly defined by statutory wording. Assessment of the severity of a battery is determined by local law.\n\n\n== Generally ==\nSpecific rules regarding battery vary among different jurisdictions, but some elements remain constant across jurisdictions. Battery generally requires that:\n\nan offensive touch or contact is made upon the victim, instigated by the actor; and\nthe actor intends or knows that their action will cause the offensive touching.\nUnder the US Model Penal Code and in some jurisdictions, there is battery when the actor acts recklessly without specific intent of causing an offensive contact. Battery is typically classified as either simple or aggravated. Although battery typically occurs in the context of physical altercations, it may also occur under other circumstances, such as in medical cases where a doctor performs a non-consented medical procedure.\n\n\n== Specific countries ==\n\n\n=== Canada ===\nBattery is not defined in the Canadian Criminal Code. Instead, the Code has an offense of assault, and assault causing bodily harm.\n\n\n=== England and Wales ===\nBattery is a common law offence within England and Wales.\nAs with the majority of offences in the UK, it has two elements:\n\nActus reus: The defendant unlawfully touched or applied force to the victim\nMens rea: The defendant intended or was reckless as to the unlawful touch or application of force\nThis offence is a crime against autonomy, with more violent crimes such as ABH and GBH being statutory offences under the Offences against the Person Act 1861.\nAs such, even the slightest of touches can amount to an unlawful application of force. However, it is assumed that everyday encounters (such as making contact with others on public transportation) are consented to and not punishable.\nMuch confusion can come between the terms \"assault\" and \"battery\". In everyday use the term assault may be used to describe a physical attack, which is indeed a battery. An assault is causing someone to apprehend that they will be the victim of a battery. This issue is so prevalent that the crime of sexual assault would be better labelled a sexual battery. This confusion stems from the fact that both assault and battery can be referred to as common assault. In practice, if charged with such an offence, the wording will read \"assault by beating\", but this means the same as \"battery\".\nThere is no separate offence for a battery relating to domestic violence; however, the introduction of the crime of \"controlling or coercive behaviour in an intimate or family relationship\" in section 76 of the Serious Crime Act 2015 has given rise to new sentencing guidelines that take into account significant aggravating factors such as abuse of trust, resulting in potentially longer sentences for acts of battery within the context of domestic violence.\n\n\n==== Whether it is a statutory offence ====\nIn DPP v Taylor, DPP v Little, it was held that battery is a statutory offence, contrary to section 39 of the Criminal Justice Act 1988, although it provides no definition. The court compared the construction of the offence to the treatment of buggery under section 61 of the Offences against the Person Act 1861, which is intended by Parliament to have been abolished when that section was repealed by the Sexual Offences Act 1956. This decision was contradicted in Haystead v DPP where the Divisional Court expressed the obiter opinion that battery remains a common law offence.\nTherefore, whilst it may be a better view that battery and assault have statutory penalties, rather than being statutory offences, it is still the case that until review by a higher court, DPP v Little is the preferred authority.\n\n\n==== Mode of trial and sentence ====\nIn England and Wales, battery is a summary offence under section 39 of the Criminal Justice Act 1988. However, by virtue of section 40, it can be tried on indictment where another indictable offence is also charged which is founded on the same facts or together with which it forms part of a series of offences of similar character. Where it is tried on indictment a Crown Court has no greater powers of sentencing than a magistrates' court would, unless the battery itself constitutes actual bodily harm or greater.\nIt is punishable with imprisonment for a term not exceeding six months, or a fine not exceeding level 5 on the standard scale, or both.\n\n\n==== Defences ====\nThere are numerous defences to a charge of assault, namely\n\nIntoxication due to drugs/alcohol - voluntary or involuntary (does not apply to offences which may be committed recklessly, intentionally or with negligence i.e. assault/battery)\nDefence of self or others\nPrevention of crime\nMistake\nDuress\nNecessity\nInsanity\nAutomatism\nProvocation\nAlibi\nDiminished responsibility\nConsent (does not apply when the assault/battery results in ABH or greater)\nSuperior orders\nReasonable chastisement of a child\nMedical procedure\nSporting activities\nArrest by Constable\nArrest by citizen\nFor provocation, see Tuberville v Savage.\n\n\n=== Russia ===\nThere is an offence which could be (loosely) described as battery in Russia. Article 116 of the Russian Criminal Code provides that battery or similar violent actions which cause pain are an offence.\n\n\n=== Scotland ===\nThere is no distinct offence of battery in Scotland. The offence of assault includes acts that could be described as battery.\n\n\n=== United States ===\nIn the United States, criminal battery, or simple battery, is the use of force against another, resulting in harmful or offensive contact, including sexual contact. At common law, simple battery is a misdemeanor. The prosecutor must prove all three elements beyond a reasonable doubt:\n\nan unlawful application of force\nto the person of another\nresulting in either bodily injury or offensive touching.\nThe common-law elements serve as a basic template, but individual jurisdictions may alter them, and they may vary slightly from state to state.\nUnder modern statutory schemes, battery is often divided into grades that determine the severity of punishment. For example:\n\nSimple battery may include any form of non-consensual harmful or insulting contact, regardless of the injury caused. Criminal battery requires intent to inflict an injury on another.\nSexual battery may be defined as non-consensual touching of the intimate parts of another. At least in Florida, \"Sexual battery means oral, anal, or vaginal penetration by, or union with, the sexual organ of another or the anal or vaginal penetration of another by any other object\": See section 794.011.\nFamily-violence battery may be limited in its scope between persons within a certain degree of relationship: statutes for this offense have been enacted in response to increasing awareness of the problem of domestic violence.\nAggravated battery generally is seen as a serious offense of felony grade. Aggravated battery charges may occur when a battery causes serious bodily injury or permanent disfigurement. As a successor to the common law crime of mayhem, this is sometimes subsumed in the definition of assault. In Florida, aggravated battery is the intentional infliction of great bodily harm and is a second-degree felony, whereas battery that unintentionally causes great bodily harm is considered a third-degree felony.\n\n\n==== Kansas ====\nIn the state of Kansas, battery is defined as follows:\n\nBattery.\n(a) Battery is:\n(1) Knowingly or recklessly causing bodily harm to another person; or\n(2) knowingly causing physical contact with another person when done in a rude, insulting, or angry manner.\n\n\n==== Louisiana ====\nThe law on battery in Louisiana reads:\n\n§ 33.  Battery defined:\nBattery is the intentional use of force or violence upon the person of another; or the intentional administration of a poison or other noxious liquid or substance to another.\n\n\n== See also ==\n\nAssault (tort)\nAssault occasioning actual bodily harm\nBattery (tort)\n The dictionary definition of beat up at Wiktionary\nNon-fatal offences against the person in English law\nRight of self-defense\n\n\n== References ==",
+     "revisions": [
+      {
+       "revid": 1376908533,
+       "parentid": 1376908493,
+       "timestamp": "2026-09-26T22:53:27Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-19T14:26:39Z",
+     "lastrevid": 1376908533,
+     "length": 15399,
+     "fullurl": "https://en.wikipedia.org/wiki/Battery_(crime)",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Battery_(crime)&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Battery_(crime)"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=310234&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 310234,
+       "ns": 0,
+       "title": "Battery (crime)",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:Anchor"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citationneeded"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite BAILII"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite legislation UK"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Colon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Criminal law"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DMCA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Date"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category (articles)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:English criminal law"
+        },
+        {
+         "ns": 10,
+         "title": "Template:English criminal law navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Excerpt"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FULLROOTPAGENAME"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:For-multi"
+        },
+        {
+         "ns": 10,
+         "title": "Template:For multi"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hatnote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ifnumber"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Law sidebar style/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ns has subpages"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sp"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Types of crime"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Use mdy dates"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wiktionary"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wiktionary-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wiktionary inline"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

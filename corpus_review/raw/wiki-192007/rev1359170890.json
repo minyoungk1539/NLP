@@ -1,0 +1,280 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Christian+philosophy",
+ "retrieved_at": "2026-11-24T10:20:12+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 192007,
+     "ns": 0,
+     "title": "Christian philosophy",
+     "extract": "Christian philosophy encompasses the philosophical ideas and systems developed by Christians or in direct relation to the religion of Christianity. Christian philosophy emerged with the aim of reconciling science, reason, and faith, starting from natural rational explanations with the help of Christian revelation. Several early thinkers such as Origen and Augustine of Hippo believed that there was a harmonious relationship between science and faith, others such as Tertullian claimed that there was contradiction, while others tried to differentiate them.\nFrom a Catholic perspective, the relationship between faith and reason has been formally articulated in magisterial documents such as Pope John Paul II's 1998 encyclical Fides et ratio (Faith and Reason), which famously describes faith and reason as \"two wings on which the human spirit rises to the contemplation of truth.\" The Catholic Church does not endorse a single official \"Catholic philosophy,\" but it maintains that human reason can attain truths about God and morality. The Church often points to the work of Thomas Aquinas as an exemplar of the synthesis of philosophical inquiry and theological truth, an approach heavily emphasized in Pope Leo XIII's 1879 encyclical Aeterni Patris.\nSome scholars question the existence of a distinct Christian philosophy, claiming that there is no originality in Christian thought, and that its concepts and ideas are inherited from Greek philosophy. Under this view, Christian philosophy simply protects or adopts philosophical thought that was already definitively elaborated by the Greeks. However, Catholic scholars such as Philotheus Boehner and Étienne Gilson argue that Christian philosophy is not a simple repetition of ancient philosophy. Although they acknowledge that Christian thinkers owe much to the knowledge developed by Plato, Aristotle, and the Neoplatonists, they claim that in Christian philosophy, Greek culture survives in a newly organic and transformed form.\n\n\n== Historical aspects ==\nChristian philosophy began around the 3rd century through the movement of the Christian community called Patristics, which initially had the defense of Christianity as its main objective. As Early Christianity spread, patristic authors increasingly engaged with the philosophical schools of the hellenized Roman Empire. Ultimately, they utilized aspects of these surrounding ideas to better articulate Christianity's own revelation of Jesus Christ as God incarnate and one with God the Father and God the Spirit. Many scholars consider Origen to be the first Christian teacher to fully present Christian philosophy and metaphysics as a robust alternative to other schools (especially Platonism). Origen Against Plato by Mark J. Edwards and the introduction to Origen: On First Principles by John Behr are two prominent examples exploring the history of a specifically Christian philosophy and metaphysics.\nFrom the 11th century onwards, Christian philosophy manifested primarily through Scholasticism. This was the period of medieval philosophy that extended until the 15th century, as pointed out by scholar T. Adão Lara. From the 16th century onwards, Christian philosophy started to coexist alongside increasingly independent secular scientific and philosophical theories.\nThe development of Christian ideas represents a break with the philosophy of the Greeks, bearing in mind that the fundamental starting point of Christian philosophy is the Christian religious message. Lara divides Christian philosophy into three eras:\n\nEarly philosophy: Patristics (2nd–7th centuries)\nMedieval philosophy: Scholastics (9th–13th centuries)\nPre-modern philosophy (14th–15th centuries)\n\n\n== Characteristics ==\n\n\n=== Natural demonstration ===\n\nThe philosophical starting point of Christian philosophy is logic, not excluding Christian theology. Although there is a relationship between theological doctrines and philosophical reflection in Christian philosophy, its reflections are strictly rational. On this way of seeing the two disciplines, if at least one of the premises of an argument is derived from revelation, the argument falls in the domain of theology; otherwise it falls into philosophy's domain. Catholic teaching strongly upholds that human reason, by its own natural light, can arrive at certain truths, such as the existence of God, independent of divine revelation—a principle formally declared at the First Vatican Council.\n\n\n=== Justification of truths of faith ===\nFundamentally, Christian philosophical ideals strive to make religious convictions rationally evident through natural reason. The Christian philosopher's attitude is determined by faith in matters relating to cosmology and everyday life. Unlike secular philosophers, Christian philosophers seek conditions for the identification of eternal truth, being characterized by religiosity. In the Catholic tradition, philosophy is often seen as the ancilla theologiae (handmaid of theology). This means that while philosophy is an autonomous discipline with its own methods, it can serve to clarify, defend, and further articulate theological truths.\nThere is criticism of Christian philosophy based on the fact that during the Middle Ages, the Christian religion was hegemonic and centralized the elaboration of all values. The coexistence of philosophy and religion is sometimes questioned, as philosophy itself is critical while religion is founded on revelation and established dogmas. Lara observes that there was questioning and writings with distinct philosophical characteristics in the Middle Ages, although religion and theology predominated. The establishment of dogmas did not prevent significant philosophical constructions from being elaborated.\n\n\n=== Tradition ===\nChristian philosophy developed from predecessor philosophies. Justin Martyr based his thought on Greek philosophy, which was subsequently utilized by Augustine and other Patristic writers. It was also shaped by the tradition of Jewish thought inherited from the Old Testament, and fundamentally by the Gospel message advocated by Christianity.\nScholasticism also received influence from both Jewish philosophy and Islamic philosophy. Christian Europe did not develop exclusively in isolation, but absorbed strong philosophical influences from other cultures and traditions.\n\n\n=== Systematizing view ===\nChristian philosophy attempts to systematically and comprehensively understand the problems of reality within a coherent whole. The overall vision provided by Christian revelation offers the Christian philosopher a comprehensive framework to interpret the world. For instance, the scholastic syntheses of thinkers like Thomas Aquinas aimed to build a complete architectural structure of knowledge, harmonizing Aristotelian logic and metaphysics with Christian revelation.\n\n\n== See also ==\n\nArguments for the existence of God\nBiblical studies\nByzantine philosophy\nChristian apologetics\nChristian humanism\nCatholic theology\nEthics in the Bible\nJudeo-Christian ethics\nTheism\nThomism\n\n\n== Citations ==\n\n\n== References ==\nBoehner, Philotheus. Gilson, Étienne. História da filosofia cristã: desde às origens até Nicolau de Cusa, 8a edição, Petrópolis, Vozes, 2003.\nLara, Tiago Adão. Curso de história da filosofia: A filosofia nos tempos e contratempos da cristandade ocidental, Petrópolis, Vozes, 1999.\nStörig, Hans Joachim. História Geral da Filosofia, Petrópolis, Vozes, 2008.\n\n\n== Further reading ==\nBaird, Forrest E.; Walter Kaufmann (2008). From Plato to Derrida. Upper Saddle River, New Jersey: Pearson Prentice Hall. ISBN 978-0-13-158591-1.\nHillar, Marian (2012). From Logos to Trinity. The Evolution of Religious Beliefs from Pythagoras to Tertullian. Cambridge, UK; New York: Cambridge University Press. ISBN 978-1-107-01330-8.\nRichmond, James (1966). Faith and Philosophy. Knowing Christianity. London: Hodder and Stoughton.\n\n\n== External links ==\n\nThe Institute for Faithful Research",
+     "revisions": [
+      {
+       "revid": 1359170890,
+       "parentid": 1357960057,
+       "timestamp": "2026-06-13T15:42:57Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-21T03:10:15Z",
+     "lastrevid": 1359170890,
+     "length": 12678,
+     "fullurl": "https://en.wikipedia.org/wiki/Christian_philosophy",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Christian_philosophy&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Christian_philosophy"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=192007&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 192007,
+       "ns": 0,
+       "title": "Christian philosophy",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:About"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ambox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Category-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Christianity"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Christianity footer"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Christianity sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Circa"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cleanup rewrite"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Horizontal list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:More footnotes needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Multiple issues"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Multiple issues/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox with collapsible groups"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Nowrap"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Page needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Philosophy sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Philosophy sidebar/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Philosophy topics"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Rewrite"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:See also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Western culture"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Western world"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikiquote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

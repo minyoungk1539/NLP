@@ -1,0 +1,21 @@
+domain,candidate,decision,reason,relation_to_held_openstax_or_duplicates
+Psychology,"Saylor: Introduction to Psychology (Stangor 원저, FWK)",제외(같은 원저 판본 중 1개 선택),같은 원저의 정식 각색판 1st Canadian Edition(eCampusOntario 315)을 선택. Saylor판 자체도 아래 Saylor 공통 사유로 불명확,OpenStax 보류분과 겹침 0.03%
+Psychology,Saylor: Principles of Social Psychology,제외,"Saylor 공통: 공식 정책(saylor.org/OpenContent)을 읽을 수 없음(JS 렌더링, 웹 읽기 도구도 본문 없음) + 원저자 요청으로 저자 표시 없는 FWK 판 + GitHub Pages 장별 HTML 수백 쪽 자동 수집이 GitHub 이용 정책 스크래핑 조항에 해당하는지 불명확",
+Psychology,Lifespan/Dev Psych (pressbooks.pub/mccdevpsych),제외,pressbooks.pub 403,
+Psychology,Introduction to Psychology – 1st Canadian Edition (Jhangiani & Tarry; eCampusOntario 315),승인,"PDF 판권 면: Stangor 원저 CC BY-NC-SA 3.0 + 추가분 CC BY 4.0, 저작권 이미지는 공개 이미지로 교체. 제한 표기 0(본문 설명 2줄만). 저장소 약관 링크 없음",OpenStax Psychology 2e(보류)와 주제 중복·텍스트 겹침 0.03% → 복원 시 둘 다 유지 가능
+Psychology,Abnormal Psychology (saskoer.ca),제외,403,
+Business,"Principles of Financial Accounting (Jonick, GALILEO)",제외,bepress(Digital Commons) 호스팅 — Elsevier 웹사이트 약관이 자동 다운로드·색인과 AI 도구 사용을 '관련 라이선스가 허용하는 경우'만 허용 → CC와의 관계 불명확,Lyryx 재무회계와 범위 중복
+Business,"Principles of Managerial Accounting (Jonick, UNG Press)",승인,"PDF: CC BY-SA 4.0, ND·특별 허락 자료 안내문은 있으나 실제 표기 0. UNG 사이트 약관 링크 없음(개인정보 페이지만)",OpenStax Accounting v1(보류)은 재무회계 — 관리회계는 겹치지 않음
+Business,Saylor: Principles of Marketing v2.0,제외,Saylor 공통 사유,OpenStax Marketing(보류)과 별개 원저
+Business,Saylor: Principles of Management v1.1,제외,Saylor 공통 사유,OpenStax Management(보류)과 별개 원저
+Business,"Introduction to Financial Accounting – Lyryx 2023-A (Dauderis & Annand, eCampusOntario 1963)",승인,"PDF: 'This text, including the art and illustrations' CC BY-NC-SA 3.0(저장소 페이지 4.0 표기와 달라 PDF 표기 적용). 제한 표기 0. 연습·해답 구간 제외(pdf-outline-v2b)","OpenStax Accounting v1(보류)과 주제 중복, 텍스트 겹침 0 → 복원 시 둘 다 유지 가능"
+Business,International Finance: Theory and Policy (Marshall 미러),제외,bepress 약관(위와 같음) + 원 출판처 아닌 미러(Saylor/FWK 원저),
+Business,CAUL Business Finance,제외,403,
+History,"World History: Cultures, States, and Societies to 1500 (UNG)",제외,원본 PDF에 '© … Used with permission' 지도·그림 다수 + ND 라이선스 편입 자료 고지 → 원본 재배포·가공 불명확,
+History,World History Since 1500 (ETSU),제외,bepress 약관(위와 같음),
+History,History in the Making (UNG),제외,"책 전체 라이선스 표기 없음(그림별 라이선스만, 페이지 '© 2013 USG')",OpenStax U.S. History(보류)와 같은 범위
+History,Introduction to Anthropology: Holistic and Applied (IUP),제외,"사이트는 CC BY-SA 4.0이나 PDF에 'Copyright © 2022 Author Name … All rights reserved'·Getty 이미지 표기 → 모순, 불명확",
+History,The Art of Being Human (Marshall 미러),제외,bepress 약관 + 미러,
+Philosophy,"An Introduction to Philosophy (Payne, Bellevue)",제외,403,
+Philosophy,"Learning from Arguments (Korman, UCSB PDF)",제외,'Published open access by the PhilPapers Foundation'만 있고 라이선스 표기 없음 → 무료 공개 ≠ 재배포 허락,
+Philosophy,Open Book Publishers 10.11647/OBP.0087,제외,429(요청 거부) 2회 — 우회·반복 요청 안 함,

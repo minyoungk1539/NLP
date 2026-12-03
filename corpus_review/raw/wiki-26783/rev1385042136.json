@@ -1,0 +1,216 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Statute",
+ "retrieved_at": "2026-11-24T10:13:46+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 26783,
+     "ns": 0,
+     "title": "Statute",
+     "extract": "A statute is a law or formal written enactment of a legislature. Statutes typically declare, command or prohibit something. Statutes are distinguished from court law and unwritten law (also known as common law) in that they are the expressed will of a legislative body, whether that be on the behalf of a country, state or province, county, municipality, or so on. They are also distinguished from secondary legislation, or regulations, that are issued by an executive body under authority granted by a statute. Depending on the legal system, a statute may also be referred to as an \"act\".\n\n\n== Etymology ==\nThe word appears in use in English as early as the 14th century. \"Statute\" and earlier English spellings were derived from the Old French words statut, estatut, estatu, meaning \"(royal) promulgation, (legal) statute.\" These terms were in turn derived from the Late Latin statutum, meaning \"a law, decree\".\n\n\n== Publication and organization ==\nIn virtually all countries, newly enacted statutes are published and distributed so that everyone can look up the statutory law. This can be done in the form of a government gazette, which may include other kinds of legal notices released by the government, or in the form of a series of books whose content is limited to legislative acts. In either form, statutes are traditionally published in chronological order based on date of enactment.\nA universal problem encountered by lawmakers throughout human history is how to organize published statutes. Such publications have a habit of starting small but growing rapidly over time, as new statutes are enacted in response to the exigencies of the moment. Eventually, persons trying to find the law are forced to sort through an enormous number of statutes enacted at various points in time to determine which portions are still in effect.\nThe solution adopted in many countries is to organize existing statutory law in topical arrangements (or \"codified\") within publications called codes, then ensure that new statutes are consistently drafted so that they add, amend, repeal or move various code sections. In turn, in theory, the code will thenceforth reflect the current cumulative state of the statutory law in that jurisdiction. In many nations statutory law is distinguished from and subordinate to constitutional law.\n\n\n== Alternative meanings ==\n\n\n=== International law ===\nThe term \"statute\" is also used to refer to an International treaty that establishes an institution, such as the Statute of the European Central Bank, a protocol to the international courts as well, such as the Statute of the International Court of Justice and the Rome Statute of the International Criminal Court. \"Statute\" is also another word for law. The term was adapted from England in about the 18th century.\n\n\n=== Autonomy statute ===\nIn the autonomous communities of Spain, an autonomy statute is a legal document similar to the constitution of a federated state, save that it is enacted by the national legislature, rather than the autonomous community it governs. The autonomy statutes in Spain have the rank of ley orgánica (organic law), a category of special legislation reserved for the main institutions and issues and mentioned in the constitution (the highest ranking legal instrument in Spain). Leyes orgánicas rank between the constitution and ordinary laws. The name was chosen, among others, to avoid confusion with the term constitution (i.e. the Spanish constitution of 1978).\n\n\n=== Organizational statutes ===\n\nThe by-laws of some universities, particularly in the United Kingdom, are termed statutes. Revision of these normally requires permission from the Privy Council. An episcopal conference of national Catholic bishops is required by canon law to adopt statutes which govern its functions and operations.\n\n\n== Types ==\nPublic and private bills\nOrganic statute\nSuper statute\n\n\n== See also ==\nStatutory interpretation\n\n\n== References ==\n\n\n== External links ==",
+     "revisions": [
+      {
+       "revid": 1385042136,
+       "parentid": 1385042091,
+       "timestamp": "2026-11-11T15:38:51Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-17T19:23:27Z",
+     "lastrevid": 1385042136,
+     "length": 8565,
+     "fullurl": "https://en.wikipedia.org/wiki/Statute",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Statute&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Statute"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=26783&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 26783,
+       "ns": 0,
+       "title": "Statute",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:Also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Commons category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Distinguish"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Law"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Library link about"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Library resources box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Other uses"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:See also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikiquote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wiktionary"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

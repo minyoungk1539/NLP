@@ -1,0 +1,280 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Ethnology",
+ "retrieved_at": "2026-11-24T10:23:58+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 9928,
+     "ns": 0,
+     "title": "Ethnology",
+     "extract": "Ethnology (from the Ancient Greek: ἔθνος, ethnos meaning 'nation') is an academic field and discipline that compares and analyzes the characteristics of different peoples and the relationships between them (compare cultural, social, or sociocultural anthropology).\n\n\n== Scientific discipline ==\n\nCompared to ethnography, the study of single groups through direct contact with the culture, ethnology takes the research that ethnographers have compiled and then compares and contrasts different cultures.\nThe term ethnologia (ethnology) is credited to Adam Franz Kollár (1718–1783) who used and defined it in his Historiae ivrisqve pvblici Regni Vngariae amoenitates published in Vienna in 1783. as: \"the science of nations and peoples, or, that study of learned men in which they inquire into the origins, languages, customs, and institutions of various nations, and finally into the fatherland and ancient seats, in order to be able better to judge the nations and peoples in their own times.\"\nKollár's interest in linguistic and cultural diversity was aroused by the situation in his native multi-ethnic and multilingual Kingdom of Hungary and his roots among its Slovaks, and by the shifts that began to emerge after the gradual retreat of the Ottoman Empire in the more distant Balkans.\nAmong the goals of ethnology have been the reconstruction of human history, and the formulation of cultural invariants, such as the incest taboo and culture change, and the formulation of generalizations about \"human nature\", a concept which has been criticized since the 19th century by various philosophers (Hegel, Marx, structuralism, etc.). In some parts of the world, ethnology has developed along independent paths of investigation and pedagogical doctrine, with cultural anthropology becoming dominant especially in the United States, and social anthropology in Great Britain.  The distinction between the three terms is increasingly blurry. Ethnology has been considered an academic field since the late 18th century, especially in Europe and is sometimes conceived of as any comparative study of human groups.\n\nThe 15th-century exploration of America by European explorers had an important role in formulating new notions of the Occident (the Western world), such as the notion of the \"Other\".  This term was used in conjunction with \"savages\", which was either seen as a brutal barbarian, or alternatively, as the \"noble savage\". Thus, civilization was opposed in a dualist manner to barbary, a classic opposition constitutive of the even more commonly shared ethnocentrism. The progress of ethnology, for example with Claude Lévi-Strauss's structural anthropology, led to the criticism of conceptions of a linear progress, or the pseudo-opposition between \"societies with histories\" and \"societies without histories\", judged too dependent on a limited view of history as constituted by accumulative growth.\nLévi-Strauss often referred to Montaigne's essay on cannibalism as an early example of ethnology. Lévi-Strauss aimed, through a structural method, at discovering universal invariants in human society, chief among which he believed to be the incest taboo. However, the claims of such cultural universalism have been criticized by various 19th- and 20th-century social thinkers, including Marx, Nietzsche, Foucault, Derrida, Althusser, and Deleuze.\nThe French school of ethnology was particularly significant for the development of the discipline, since the early 1950s. Important figures in this movement have included Lévi-Strauss, Paul Rivet, Marcel Griaule, Germaine Dieterlen, and Jean Rouch.\n\n\n== Scholars ==\n\n\n== See also ==\n\n\n== References ==\n\n\n== Bibliography ==\nForster, Johann Georg Adam. Voyage round the World in His Britannic Majesty's Sloop, Resolution, Commanded by Capt. James Cook, during the Years 1772, 3, 4, and 5 (2 vols), London (1777).\nLévi-Strauss, Claude. The Elementary Structures of Kinship, (1949), Structural Anthropology (1958)\nMauss, Marcel. originally published as Essai sur le don. Forme et raison de l'échange dans les sociétés archaïques in 1925, this classic text on gift economy appears in the English edition as  The Gift: The Form and Reason for Exchange in Archaic Societies.\nMaybury-Lewis, David. Akwe-Shavante society (1967), The Politics of Ethnicity: Indigenous Peoples in Latin American States (2003).\nClastres, Pierre. Society Against the State (1974).\nPop, Mihai and Glauco Sanga. \"Problemi generali dell'etnologia europea\", La Ricerca Folklorica, No. 1, La cultura popolare. Questioni teoriche (April 1980), pp. 89–96.\n\n\n== External links ==\n\nWhat is European Ethnology?\nWebpage \"History of German Anthropology/Ethnology 1945/49-1990\nLanguages describes the languages and ethnic groups found worldwide, grouped by host nation-state.\nDivision of Anthropology, American Museum of Natural History – over 160,000 objects from Pacific, North American, African, Asian ethnographic collections with images and detailed description, linked to the original catalogue pages, field notebooks, and photographs are available online.\nNational Museum of Ethnology – Osaka, Japan\n Texts on Wikisource:\nRhyn, G. A. F. Van (1879). \"Ethnology\". The American Cyclopædia.\nMcGee, W. J. (1905). \"Ethnology\". New International Encyclopedia.\n\"Ethnology\". The Nuttall Encyclopædia. 1907.\n\"Ethnology and ethnography\". Encyclopædia Britannica (11th ed.). 1911.\n\"Ethnology\". The New Student's Reference Work. 1914.\nButler, Amos W. (1920). \"Ethnology\". Encyclopedia Americana.\n\"Ethnology\". Collier's New Encyclopedia. 1921.",
+     "revisions": [
+      {
+       "revid": 1368566815,
+       "parentid": 1359130494,
+       "timestamp": "2026-08-09T21:13:52Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-22T14:50:55Z",
+     "lastrevid": 1368566815,
+     "length": 9183,
+     "fullurl": "https://en.wikipedia.org/wiki/Ethnology",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Ethnology&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Ethnology"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=9928&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 9928,
+       "ns": 0,
+       "title": "Ethnology",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:Anthropology"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Category-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite AmCyc"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite Americana"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite Collier's"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite EB1911"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite NIE"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite NSRW"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite Nuttall"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite encyclopedia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite wikisource/make link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Commons category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Distinguish"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col end"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ethnicity"
+        },
+        {
+         "ns": 10,
+         "title": "Template:For"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Further"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Horizontal list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Langx"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Longitem"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sidebar with collapsible lists"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Str left"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikisource-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikisource inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wrap"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        },
+        {
+         "ns": 10,
+         "title": "Template:\\"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

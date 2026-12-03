@@ -1,0 +1,1328 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=World+economy",
+ "retrieved_at": "2026-11-24T10:17:35+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 227630,
+     "ns": 0,
+     "title": "World economy",
+     "extract": "The world economy or global economy is the economy of all humans in the world, referring to the global economic system, which includes all economic activities conducted both within and between nations, including production, consumption, economic management, work in general, financial transactions and trade of goods and services. In some contexts, the two terms are distinct: the \"international\" or \"global economy\" is measured separately and distinguished from national economies, while the \"world economy\" is simply an aggregate of the separate countries' measurements. Beyond the minimum standard concerning value in production, use and exchange, the definitions, representations, models and valuations of the world economy vary widely. It is inseparable from the geography and ecology of planet Earth.\nIt is common to limit questions of the world economy exclusively to human economic activity, and the world economy is typically judged in monetary terms, even in cases in which there is no efficient market to help valuate certain goods or services, or in cases in which a lack of independent research, genuine data or government cooperation makes calculating figures difficult. Typical examples are illegal drugs and other black market goods, which by any standard are a part of the world economy, but for which there is, by definition, no legal market of any kind.\nEven in cases in which there is a clear and efficient market to establish monetary value, economists do not typically use the current or official exchange rate to translate the monetary units of this market into a single unit for the world economy since exchange rates typically do not closely reflect worldwide value — for example, in cases where the volume or price of transactions is closely regulated by the government. Rather, market valuations in a local currency are typically translated to a single monetary unit using the idea of purchasing power. This is the method used below, which is used for estimating worldwide economic activity in terms of real United States dollars or euros; however, the world economy can be evaluated and expressed in many more ways. For example, it is unclear how many of the world's 7.8 billion people, as of March 2020, have most of their economic activity reflected in these valuations.\nUntil the middle of the 19th century, global output was dominated by China and India. Waves of the Industrial Revolution in Western Europe and Northern America shifted the shares to the Western Hemisphere. As of 2026, the following 12 countries and 2 collectives account for at least 2.0% of global economy by either Gross Domestic Product (GDP) in nominal or Purchasing Power Parity (PPP) terms: Brazil, Canada, China, France, Germany, India, Indonesia, Italy, Japan, Russia, the United Kingdom, the United States, the African Union and the European Union.\nBetween 1820 and 2000, global income inequality increased with almost 50%; however, this change occurred mostly before 1950. Afterwards, the level of inequality remained mostly stable. It is important to differentiate between between-country inequality, which was the driving force for this pattern, and within country inequality, which remained largely constant. Global income inequality peaked approximately in the 1970s, when world income was distributed bimodally into \"rich\" and \"poor\" countries with little overlap. Since then, inequality has been rapidly decreasing, and this trend seems to be accelerating. Income distribution is now unimodal, with most people living in middle-income countries.\nIn the 2000s, a study by the World Institute for Development Economics Research at United Nations University found that the richest 1% of adults owned 40% of global assets, and that the richest 10% of adults accounted for 85% of the world total. The bottom half of the world adult population owned barely 1% of global wealth. Oxfam International reported that the richest 1 percent of people owned 48 percent of global wealth as of 2013, and would own more than half of global wealth by 2016. In 2014, Oxfam reported that the 85 wealthiest individuals in the world had a combined wealth equal to that of the bottom half of the world's population, or about 3.5 billion people. Despite high levels of government investment, the global economy decreased by 3.4% in 2020 in the midst of the COVID-19 pandemic, an improvement from the World Bank's initial prediction of a 5.2 percent decrease. Cities account for 80% of global GDP, thus they faced the brunt of this decline. The world economy increased again in 2021 with an estimated 5.5 percent rebound.\n\n\n== Overview ==\n\n\n=== World economy by country groups ===\n\n\n=== World economy by continent ===\n\n\n=== Current world economic league table of largest economies in the world by GDP and share of global economic growth ===\n\n\n=== Twenty largest economies in the world by nominal GDP ===\n\n\n=== Twenty largest economies in the world by GDP (PPP) ===\n\n\n== Statistical indicators ==\n\n\n=== Finance ===\n\nGDP (GWP) (gross world product): (purchasing power parity exchange rates) – $110.06 trillion (2025 estimate), $117.165 trillion (2023) . The GWP is the combined gross national income of all the countries in the world. When calculating the GWP, add GDP of all countries. Also, GWP shows that imports and exports are equal. Because imports and exports balance exactly when considering the whole world, this also equals the total global gross domestic product (GDP).\nGDP (GWP) (gross world product): (market exchange rates) – $60.69 trillion (2008). The market exchange rates increased from 1990 to 2008. The reason for this increase is the world's advancement in terms of technology.\nGDP (real growth rate): The following part shows the GDP growth rate and the expected value after one year.\nDeveloped Economies. A developed country, industrialized country, more developed country (MDC), or more economically developed country (MEDC), is a sovereign state that has a developed economy and advanced technological infrastructure relative to other less industrialized nations. Most commonly, the criteria for evaluating the degree of economic development are gross domestic product (GDP), gross national product (GNP), the per capita income, level of industrialization, amount of widespread infrastructure and general standard of living. Which criteria are to be used and which countries can be classified as being developed are subjects of debate. The GDP of the developed countries is predicted to fall from 2.2% in 2017 to 2.0% in 2018 due to the fall in dollar value.\nDeveloping Countries. A developing country is a country with a less developed industrial base (industries) and a low Human Development Index (HDI) relative to other countries. However, this definition is not universally agreed upon. There is also no clear agreement on which countries fit this category. A nation's GDP per capita, compared with other nations, can also be a reference point. In general, the United Nations accepts any country's claim of itself being \"developing\". The GDP of the developing countries is expected to rise from 4.3% in 2017 to 4.6% in 2018 due to political stability in those countries and advancement in technology.\nLeast developed countries. The least developed countries (LDCs) is a list of developing countries that, according to the United Nations, exhibit the lowest indicators of socioeconomic development, with the lowest Human Development Index ratings of all countries in the world. The concept of LDCs originated in the late 1960s and the first group of LDCs was listed by the UN in its resolution 2768 (XXVI) of 18 November 1971. This is a group of countries that are expected to improve their GDP from 4.8% in 2017 to 5.4% in 2018. The predicted growth is associated advancement in technology and industrialization of those countries for the past decade.\nGDP – per capita: purchasing power parity – $9,300, €7,500 (2005 est.), $8,200, €6,800 (92) (2003), $7,900, €5,000 (2002)\nWorld median income: purchasing power parity $1,041, €950 (1993)\nGDP – composition by sector: agriculture: 4%; industry: 32%; services: 64% (2004 est.)\nInflation rate (consumer prices); In economics, inflation is a general rise in the price level in an economy over a period of time, resulting in a sustained drop in the purchasing power of money. When the general price level rises, each unit of currency buys fewer goods and services; consequently, inflation reflects a reduction in the purchasing power per unit of money – a loss of real value in the medium of exchange and unit of account within the economy. The opposite of inflation is deflation, a sustained decrease in the general price level of goods and services. The common measure of inflation is the inflation rate, the annualized percentage change in a general price index, usually the consumer price index, over time. national inflation rates vary widely in individual cases, from declining prices in Japan to hyperinflation (In economics, hyperinflation is very high and typically accelerating inflation) in several Third World countries (2003):\nWorld 2.6% (2017), 2.8% (predicted 2018);\nDeveloped Economies 1% to 4% typically\nDeveloping Countries 5% to 60% typically\nLeast developed countries 11.4% (2017), 8.3% (predicted 2018)\nDerivatives OTC outstanding notional amount: $601 trillion (Dec 2010) ([1])\nDerivatives exchange traded outstanding notional amount: $82 trillion (June 2011) ([2])\nGlobal debt issuance: $5.187 trillion, €3 trillion (2004), $4.938 trillion, €3.98 trillion (2003), $3.938 trillion (2002) (Thomson Financial League Tables)\nGlobal equity issuance: $505 billion, €450 billion (2004), $388 billion. €320 billion (2003), $319 billion, €250 trillion (2002) (Thomson Financial League Tables)\n\n\n=== Employment ===\n\nUnemployment rate: 8.7% (2009 est.). 30% (2007 est.) combined unemployment and underemployment in many non-industrialized countries; developed countries typically 4%–12% unemployment.\n\n\n=== Industries ===\nIndustrial production growth rate: 3% (2002 est.)\n\n\n=== Energy ===\n\nYearly electricity – production: 21,080,878 GWh (2011 est.), 15,850,000 GWh (2003 est.), 14,850,000 GWh (2001 est.)\nYearly electricity – consumption: 14,280,000 GWh (2003 est.), 13,930,000 GWh (2001 est.)\nOil – production: 79,650,000 bbl/d (12,663,000 m3/d) (2003 est.), 75,460,000 barrels per day (11,997,000 m3/d) (2001)\nOil – consumption: 80,100,000 bbl/d (12,730,000 m3/d) (2003 est.), 76,210,000 barrels per day (12,116,000 m3/d) (2001)\nOil – proved reserves: 1.025 trillion barrel (163 km3 (39 cu mi) (2001 est.)\nNatural gas – production: 3,366 km3 (808 cu mi) (2012 est.), 2,569 km3 (616 cu mi) (2001 est.)\nNatural gas – consumption: 2,556 km3 (613 cu mi) (2001 est.)\nNatural gas – proved reserves: 161,200 km3 (38,700 cu mi) (1 January 2002)\n\n\n=== Cross-border ===\nYearly exports: $12.4 trillion, €11.05 trillion (2009 est.)\nExports – commodities: the whole range of industrial and agricultural goods and services\nExports – partners: US 12.7%, Germany 7.1%, China 6.2%, France 4.4%, Japan 4.2%, UK 4.1% (2008)\nYearly imports: $12.29 trillion, €10.95 trillion (2009 est.)\nImports – commodities: the whole range of industrial and agricultural goods and services\nImports – partners: China 10.3%, Germany 8.6%, US 8.1%, Japan 5% (2008)\nDebt – external: $56.9 trillion, €40 trillion (31 December 2009 est.)\n\n\n=== Gift economy ===\nAnnual international aid: Official Development Assistance (ODA) of $204 billion (2022)\n\n\n=== Communications ===\nTelephones – main lines in use: 843,923,500 (2007)4,263,367,600 (2008)\n\nTelephones – mobile cellular: 3,300,000,000 (Nov. 2007)\nInternet service providers (ISPs): 10,350 (2000 est.)\nInternet users: 3,079,339,857 (31 December 2014 [3]), 360,985,492 (31 December 2000)\n\n\n=== Transport ===\n\nTransportation infrastructure worldwide includes:\n\nAirports\nTotal: 41,821 (2013)\nRoadways\nTotal: 32,345,165 km (20,098,354 mi)\nPaved: 19,403,061 km (12,056,503 mi)\nUnpaved: 12,942,104 km (8,041,851 mi) (2002)\nRailways\nTotal: 1,122,650 km (697,580 mi) includes about 190,000 to 195,000 km (118,000 to 121,000 mi) of electrified routes of which 147,760 km (91,810 mi) are in Europe, 24,509 km (15,229 mi) in the Far East, 11,050 km (6,870 mi) in Africa, 4,223 km (2,624 mi) in South America, and 4,160 km (2,580 mi) in North America.\n\n\n=== Military ===\nWorld military expenditure in 2018: estimated to $1.822 trillion\nMilitary expenditures – percent of GDP: roughly 2% of gross world product (1999).\n\n\n=== Science, research and development ===\n\nThe Royal Society in a 2011 report stated that in terms of number of papers the share of English-language scientific research papers the United States was first followed by China, the UK, Germany, Japan, France, and Canada. In 2015, research and development constituted an average 2.2% of the global GDP according to the UNESCO Institute for Statistics. Metrics and rankings of innovation include the Bloomberg Innovation Index, the Global Innovation Index and the share of Nobel laureates per capita.\n\n\n=== Resources and environment ===\n\nForests (carbon sinks, wood, ecosystem services, ...)\nEstimated number of trees that are net lost annually as of 2021: 10 billion\nGlobal annual deforested land in 2015–2020: 10 million hectares\nGlobal annual net forest area loss in 2000–2010 : 4.7 million hectares\nOther land degradation and land- and organisms-related ecosystem disturbances\nSoils (carbon sink, ecosystem services, food production, ...)\nSoil erosion by water in 2012: almost 36 billion tons (based on a high resolution global potential soil erosion model developed in 2017)\nEstimated annual loss of agricultural productivity due to soil erosion: 8 billion US dollars (based on the soil erosion data)\nSoil erosion by water in 2015: approximately 43 billion tons (according to a 2020 study)\nEnvironmental impact of pesticides\nPesticide use in tonnes of active ingredient in Australia in 2016: ca. 62,500 tonnes\nOceans (ecosystem services, food production, ...): Blue economy\nWaste and pollution (effects of economic mechanisms, effects on ecosystem services)\nAs of 2018, about 380 million tonnes of plastic is produced worldwide each year. From the 1950s up to 2018, an estimated 6.3 billion tonnes of plastic has been produced worldwide, of which an estimated 9% has been recycled and another 12% has been incinerated with the rest reportedly being \"dumped in landfills or the natural environment\".\nAir pollution\nNumber of human deaths caused annually by air pollution worldwide: ca. 7 million\nEstimated global annual cost of air pollution: $5 trillion\nMicroplastic pollution\nEstimated accumulated number of microplastic particles in the North Atlantic Ocean in 2014: 15 to 51 trillion particles, weighing between 93,000 and 236,000 metric tons\nEstimated accumulated number of microplastic particles in the North Atlantic Ocean in 2020: 3700 microplastics per cubic meter\n\nFrom the scientific perspective, economic activities are embedded in a web of dynamic, interrelated, and interdependent activities that constitute the natural system of Earth. Novel application of cybernetics in decision-making (such as in decision-making related to process- and product-design and related laws) and direction of human activity (such as economic activity) may make it easier to control modern ecological problems.\n\n\n== Historical development ==\n\nPer the MSCI All Country World Index, the breakdown of market sector is as follows:\n\nOne example for a comparable metric other than GDP are the OECD Better Life Index rankings for different aggregative domains.\n\nThe index includes 11 comparable \"dimensions\" of well-being:\n\nHousing: housing conditions and spendings (e.g. real estate pricing)\nIncome: household income (after taxes and transfers) and net financial wealth\nJobs: earnings, job security and unemployment\nCommunity: quality of social support network\nEducation: education and what one gets out of it\nEnvironment: quality of environment (e.g. environmental health)\nGovernance: involvement in democracy\nHealth\nLife Satisfaction: level of happiness\nSafety: murder and assault rates\nWork-life balance\n\n\n== Economic studies ==\nTo promote exports, many government agencies publish on the web economic studies by sector and country. Among these agencies include the USCS (US DoC) and FAS (USDA) in the United States, the EDC and AAFC in Canada, Ubifrance in France, the UKTI in the United Kingdom, the HKTDC and JETRO in Asia, Austrade and the NZTE in Oceania. Through Partnership Agreements, the Federation of International Trade Associations publishes studies from several of these agencies (USCS, FAS, AAFC, UKTI, and HKTDC) as well as other non-governmental organizations on its website globaltrade.net.\n\n\n== See also ==\n\nRegional economies:\n\nEvents:\n\nLists:\n\n\n== References ==\n\n\n== External links ==\n\nOECD – Economic Outlook\nIMF – World Economic Outlook\nWorld Bank – Global Economic Prospects\nUN DESA – World Economic Situation and Prospects 2025\nCIA – The World Factbook – World\nGuardian Special Report – Global Economy\nWorld Bank Summary – Trade Statistics for World\nStatistics of the World – World Economy Overview — GDP, growth, inflation, and 440+ indicators for 218 countries from IMF and World Bank data",
+     "revisions": [
+      {
+       "revid": 1387108365,
+       "parentid": 1386967837,
+       "timestamp": "2026-11-22T16:00:47Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-22T23:49:44Z",
+     "lastrevid": 1387108365,
+     "length": 98706,
+     "fullurl": "https://en.wikipedia.org/wiki/World_economy",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=World_economy&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/World_economy"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=227630&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 227630,
+       "ns": 0,
+       "title": "World economy",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:-"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ALG"
+        },
+        {
+         "ns": 10,
+         "title": "Template:AND"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ARE"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ARG"
+        },
+        {
+         "ns": 10,
+         "title": "Template:AUS"
+        },
+        {
+         "ns": 10,
+         "title": "Template:AUT"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Abbr"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Abbreviation"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ambox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ambox globe"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ambox globe current red"
+        },
+        {
+         "ns": 10,
+         "title": "Template:As of"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:BAN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:BEL"
+        },
+        {
+         "ns": 10,
+         "title": "Template:BGD"
+        },
+        {
+         "ns": 10,
+         "title": "Template:BMU"
+        },
+        {
+         "ns": 10,
+         "title": "Template:BRA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:BRN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:BRU"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Bar chart"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Bar chart/bar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Bar chart/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:CAN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:CAY"
+        },
+        {
+         "ns": 10,
+         "title": "Template:CHE"
+        },
+        {
+         "ns": 10,
+         "title": "Template:CHL"
+        },
+        {
+         "ns": 10,
+         "title": "Template:CHN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:COL"
+        },
+        {
+         "ns": 10,
+         "title": "Template:CYM"
+        },
+        {
+         "ns": 10,
+         "title": "Template:CZE"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite journal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite news"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Clear"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Colbegin"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Colend"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Convert"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Convert abbreviated"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Afghanistan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data African Union"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Algeria"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Andorra"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Angola"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Argentina"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Armenia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Australia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Austria"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Azerbaijan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Bahrain"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Bangladesh"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Belarus"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Belgium"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Bermuda"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Bosnia and Herzegovina"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Brazil"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Brunei"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Bulgaria"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Burkina Faso"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Burundi"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Cameroon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Canada"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Cayman Islands"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Chad"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Channel Islands"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Chile"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data China"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Colombia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Costa Rica"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Croatia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Cuba"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Cyprus"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Czech Republic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Democratic Republic of the Congo"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Denmark"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data East Germany"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Ecuador"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Egypt"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data England"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Estonia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data European Union"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Faroe Islands"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Fiji"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Finland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data France"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Georgia (country)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Germany"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Ghana"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Great Britain"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Greece"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Greenland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Guyana"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Honduras"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Hong Kong"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Hungary"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Iceland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data India"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Indonesia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Iran"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Ireland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Isle of Man"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Israel"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Italy"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Ivory Coast"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Jamaica"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Japan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Jordan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Kazakhstan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Kuwait"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Kyrgyzstan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Latvia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Liechtenstein"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Lithuania"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Luxembourg"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Macau"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Malaysia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Mali"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Malta"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Mexico"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Moldova"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Monaco"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Morocco"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Myanmar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Nepal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Netherlands"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data New Zealand"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Nigeria"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data North Macedonia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Norway"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Oman"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Pakistan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Panama"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Paraguay"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Peru"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Philippines"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Poland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Portugal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Qatar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Republic of Ireland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Romania"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Russia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data San Marino"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Saudi Arabia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Scotland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Senegal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Serbia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Singapore"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Slovakia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Slovenia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data South Africa"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data South Korea"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Soviet Union"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Spain"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Sweden"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Switzerland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Taiwan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Tanzania"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Thailand"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Tunisia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Turkey"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Ukraine"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data United Arab Emirates"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data United Kingdom"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data United States"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Uruguay"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Venezuela"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Vietnam"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Wales"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data West Germany"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Zimbabwe"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cvt"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DEN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DEU"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DMCA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DNK"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DZA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category (articles)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category by type (articles)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Digits"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Disputed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col end"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dubious"
+        },
+        {
+         "ns": 10,
+         "title": "Template:EGY"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ESP"
+        },
+        {
+         "ns": 10,
+         "title": "Template:EST"
+        },
+        {
+         "ns": 10,
+         "title": "Template:EU"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Earth"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FIN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FRA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FRG"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FRO"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FULLROOTPAGENAME"
+        },
+        {
+         "ns": 10,
+         "title": "Template:First word"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag/core"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag icon/core"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flagicon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Further"
+        },
+        {
+         "ns": 10,
+         "title": "Template:GBR"
+        },
+        {
+         "ns": 10,
+         "title": "Template:GRC"
+        },
+        {
+         "ns": 10,
+         "title": "Template:GRL"
+        },
+        {
+         "ns": 10,
+         "title": "Template:GUY"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Globalization"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Greater color contrast ratio"
+        },
+        {
+         "ns": 10,
+         "title": "Template:HKG"
+        },
+        {
+         "ns": 10,
+         "title": "Template:HUN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:IDN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:IMN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:IND"
+        },
+        {
+         "ns": 10,
+         "title": "Template:IRL"
+        },
+        {
+         "ns": 10,
+         "title": "Template:IRN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISL"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISR"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ITA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Incomplete list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:JPN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:KAZ"
+        },
+        {
+         "ns": 10,
+         "title": "Template:KOR"
+        },
+        {
+         "ns": 10,
+         "title": "Template:KUW"
+        },
+        {
+         "ns": 10,
+         "title": "Template:KWT"
+        },
+        {
+         "ns": 10,
+         "title": "Template:LIE"
+        },
+        {
+         "ns": 10,
+         "title": "Template:LUX"
+        },
+        {
+         "ns": 10,
+         "title": "Template:LVA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Legend"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Legend/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:MAC"
+        },
+        {
+         "ns": 10,
+         "title": "Template:MCO"
+        },
+        {
+         "ns": 10,
+         "title": "Template:MEX"
+        },
+        {
+         "ns": 10,
+         "title": "Template:MLT"
+        },
+        {
+         "ns": 10,
+         "title": "Template:MON"
+        },
+        {
+         "ns": 10,
+         "title": "Template:MYS"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Military spending top 25 countries"
+        },
+        {
+         "ns": 10,
+         "title": "Template:NED"
+        },
+        {
+         "ns": 10,
+         "title": "Template:NGA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:NGR"
+        },
+        {
+         "ns": 10,
+         "title": "Template:NLD"
+        },
+        {
+         "ns": 10,
+         "title": "Template:NOR"
+        },
+        {
+         "ns": 10,
+         "title": "Template:NZL"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Nobold"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Nobold/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Nowrap"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ns has subpages"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Other uses"
+        },
+        {
+         "ns": 10,
+         "title": "Template:PAK"
+        },
+        {
+         "ns": 10,
+         "title": "Template:PHL"
+        },
+        {
+         "ns": 10,
+         "title": "Template:POL"
+        },
+        {
+         "ns": 10,
+         "title": "Template:PRT"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Percentage bar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Percentage bar/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Preview warning"
+        },
+        {
+         "ns": 10,
+         "title": "Template:QAT"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ROM"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ROU"
+        },
+        {
+         "ns": 10,
+         "title": "Template:RSA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:RUS"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Replace"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SAU"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SGP"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SMR"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SUBJECTSPACE formatted"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SVK"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SVN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SWE"
+        },
+        {
+         "ns": 10,
+         "title": "Template:See also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Static row numbers"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Static row numbers/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Str endswith"
+        },
+        {
+         "ns": 10,
+         "title": "Template:TDMCA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:THA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:TUR"
+        },
+        {
+         "ns": 10,
+         "title": "Template:TWN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:UAE"
+        },
+        {
+         "ns": 10,
+         "title": "Template:UK"
+        },
+        {
+         "ns": 10,
+         "title": "Template:UKR"
+        },
+        {
+         "ns": 10,
+         "title": "Template:URS"
+        },
+        {
+         "ns": 10,
+         "title": "Template:USA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:USSR"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Update"
+        },
+        {
+         "ns": 10,
+         "title": "Template:VNM"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Webarchive"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikiquote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:World economy"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ZAF"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

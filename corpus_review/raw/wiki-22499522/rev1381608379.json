@@ -1,0 +1,320 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Disgust",
+ "retrieved_at": "2026-11-24T10:07:33+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 22499522,
+     "ns": 0,
+     "title": "Disgust",
+     "extract": "Disgust (Middle French: desgouster, from Latin gustus, 'taste') is an emotional response of rejection or revulsion to something potentially contagious or something considered offensive, distasteful or unpleasant. In The Expression of the Emotions in Man and Animals, Charles Darwin wrote that disgust is a sensation that refers to something revolting. Disgust is experienced primarily in relation to the sense of taste (either perceived or imagined), and secondarily to anything which causes a similar feeling by sense of smell, touch, or vision. Musically sensitive people may even be disgusted by the cacophony of inharmonious sounds. Research has continually proven a relationship between disgust and anxiety disorders such as arachnophobia, katsaridaphobia, blood-injection-injury type phobias, and contamination fear related obsessive–compulsive disorder (OCD).\nDisgust is one of the basic emotions of Robert Plutchik's theory of emotions, and has been studied extensively by Paul Rozin. It invokes a characteristic facial expression, one of Paul Ekman's six universal facial expressions of emotion. Unlike the emotions of fear, anger, and sadness, disgust is associated with a decrease in heart rate (for body-envelope violations) and proto-nausea of the stomach (for bodily effluvia).\n\n\n== Evolutionary significance ==\nIt is believed that the emotion of disgust has evolved as a response to offensive foods that may cause harm to the organism. A common example of this is found in human beings who show disgust reactions to mouldy milk or contaminated meat.  Disgust appears to be triggered by objects or people who possess attributes that signify disease.\nSelf-report and behavioural studies found that disgust elicitors include:\n\nbody products (feces, urine, vomit, sexual fluids, saliva, and mucus);\nfoods (spoiled foods);\nanimals (fleas, ticks, lice, snakes, cockroaches, worms, flies, spiders and frogs);\nhygiene (visible dirt and \"inappropriate\" acts [e.g., using an unsterilized surgical instrument]);\nbody envelope violations (blood, gore, and mutilation);\ndeath (dead bodies and organic decay);\nvisible signs of infection\n\nThe above-mentioned main disgust stimuli are similar to one another in the sense that they can all potentially transmit infections, and are the most common referenced elicitors of disgust cross-culturally. Because of this, disgust is believed to have evolved as a component of a behavioral immune system in which the body attempts to avoid disease-carrying pathogens in preference to fighting them after they have entered the body. This behavioral immune system has been found to make sweeping generalizations because \"it is more costly to perceive a sick person as healthy than to perceive a healthy person as sick\". Researchers have found that sensitivity to disgust is negatively correlated to aggression because feelings of disgust typically bring about a need to withdraw while aggression results in a need to approach. This can be explained in terms of each of the types of disgust. For those especially sensitive to moral disgust, they would want to be less aggressive because they want to avoid hurting others. Those especially sensitive to pathogen disgust might be motivated by a desire to avoid the possibility of an open wound on the victim of the aggression. Those sensitive to sexual disgust must have some sexual object present to be especially avoidant of aggression. Based on these findings, disgust may be used as an emotional tool to decrease aggression in individuals. Disgust may produce specific autonomic responses, such as reduced blood pressure, lowered heart-rate and decreased skin conductance along with changes in respiratory behaviour.\nResearch has also found that people who are more sensitive to disgust tend to find their own in-group more attractive and tend to have more negative attitudes toward other groups. This may be explained by assuming that people begin to associate outsiders and foreigners with disease and danger while simultaneously associating health, freedom from disease, and safety with people similar to themselves.\nTaking a further look into hygiene, disgust was the strongest predictor of negative attitudes toward obese individuals. A disgust reaction to obese individuals was also connected with views of moral values.\n\n\n=== Domains of disgust ===\n\nTybur, et al., outlines three domains of disgust: pathogen disgust, which \"motivates the avoidance of infectious microorganisms\"; sexual disgust, \"which motivates the avoidance of [dangerous] sexual partners and behaviors\"; and moral disgust, which motivates people to avoid breaking social norms. Disgust may have an important role in certain forms of morality.\nPathogen disgust arises from a desire to survive and, ultimately, a fear of death. He compares it to a \"behavioral immune system\" that is the 'first line of defense' against potentially deadly agents such as dead bodies, rotting food, and vomit.\nSexual disgust arises from a desire to avoid \"biologically costly mates\" and a consideration of the consequences of certain reproductive choices. The two primary considerations are intrinsic quality (e.g., body symmetry, facial attractiveness, etc.) and genetic compatibility (e.g., avoidance of inbreeding such as the incest taboo).\nMoral disgust \"pertains to social transgressions\" and may include behaviors such as lying, theft, murder, and rape. Unlike the other two domains, moral disgust \"motivates avoidance of social relationships with norm-violating individuals\" because those relationships threaten group cohesion.\n\n\n=== Gender differences ===\nWomen generally report greater disgust than men, especially regarding sexual disgust or general repulsiveness which have been argued to be consistent with women being more selective regarding sex for evolutionary reasons.\nSensitivity to disgust rises during pregnancy, along with levels of the hormone progesterone. Scientists have conjectured that pregnancy requires the mother to \"dial down\" her immune system so that the developing embryo won't be attacked. To protect the mother, this lowered immune system is then compensated by a heightened sense of disgust.\nBecause disgust is an emotion with physical responses to undesirable or dirty situations, studies have proven there are cardiovascular and respiratory changes while experiencing the emotion of disgust.\nWomen experience disgust more prominently than men. This is reflected in a study about dental phobia. A dental phobia comes from experiencing disgust when thinking about the dentist and all that entails. 4.6 percent of women compared to 2.7 percent of men find the dentist disgusting.\n\n\n== Non-verbal communication ==\nIn a series of significant studies by Paul Ekman in the 1970s, it was discovered that facial expressions of emotion are not culturally determined, but universal across human cultures and thus likely to be biological in origin. The facial expression of disgust was found to be one of these facial expressions. This characteristic facial expression includes slightly narrowed brows, a curled upper lip, wrinkling of the nose and visible protrusions of the tongue,  although different elicitors may produce different forms of this expression. It was found that the facial expression of disgust is readily recognizable across cultures. This facial expression is also produced in blind individuals and is correctly interpreted by deaf individuals. This evidence indicates an innate biological basis for the expression and recognition of disgust. The recognition of disgust is also important among species as it has been found that when an individual sees a conspecific looking disgusted after tasting a particular food, he or she automatically infers that the food is bad and should not be eaten. This evidence suggests that disgust is experienced and recognized almost universally and strongly implicates its evolutionary significance.\nFacial feedback has also been implicated in the expression of disgust. That is, the making of the facial expression of disgust leads to an increased feeling of disgust. This can occur if the person just wrinkles one's nose without awareness that they are making a disgust expression.\nThe mirror-neuron matching system found in monkeys and humans is a proposed explanation for such recognition, and shows that our internal representation of actions is triggered during the observation of another's actions. It has been demonstrated that a similar mechanism may apply to emotions. Seeing someone else's facial emotional expressions triggers the neural activity that would relate to our own experience of the same emotion. This points to the universality, as well as survival value of the emotion of disgust.\n\n\n=== Children's reactions to a face showing disgust ===\nAt a very young age, children are able to identify different, basic facial emotions. If a parent makes a negative face and a positive emotional face toward two different toys, a child as young as five months would avoid the toy associated with a negative face. Young children tend to associate a face showing disgust with anger instead of being able to identify the difference. Adults can make the distinction. The age of understanding seems to be around ten years old.\n\n\n== Cultural differences ==\nBecause disgust is partially a result of social conditioning, there are differences among different cultures in the objects of disgust. For example, Americans \"are more likely to link feelings of disgust to actions that limit a person's rights or degrade a person's dignity\" while Japanese people \"are more likely to link feelings of disgust to actions that frustrate their integration into the social world.\" Furthermore, practices viewed as acceptable in some cultures may be viewed as disgusting in other cultures. In English, the concept of disgust can apply to both physical and abstract things, but in Hindi and Malayalam languages, the concept does not apply to both.\nDisgust is one of the basic emotions recognizable across multiple cultures and is a response to something revolting, typically involving taste or sight. Though different cultures find different things disgusting, the reaction to the grotesque things remains the same throughout each culture; people and their emotional reactions in the realm of disgust remain the same.\n\n\n== Neural basis ==\nThe scientific attempts to map specific emotions onto underlying neural substrates dates back to the first half of the 20th century. \nFunctional MRI experiments have revealed that the anterior insula in the brain is particularly active when experiencing disgust, when being exposed to offensive tastes, and when viewing facial expressions of disgust.  The research has supported that there are independent neural systems in the brain, each handling a specific basic emotion. Specifically, f-MRI studies have provided evidence for the activation of the insula in disgust recognition, as well as visceral changes in disgust reactions such as the feeling of nausea. The importance of disgust recognition and the visceral reaction of \"feeling disgusted\" is evident when considering the survival of organisms, and the evolutionary benefit of avoiding contamination.\n\n\n=== Insula ===\n\nThe insula (or insular cortex), is the main neural structure involved in the emotion of disgust. The insula has been shown by several studies to be the main neural correlate of the feeling of disgust both in humans and in macaque monkeys. The insula is activated by unpleasant tastes, smells, and the visual recognition of disgust in conspecific organisms.\nThe anterior insula is an olfactory and gustatory center that controls visceral sensations and the related autonomic responses. It also receives visual information from the anterior portion of the ventral superior temporal cortex, where cells have been found to respond to the sight of faces.\nThe posterior insula is characterized by connections with auditory, somatosensory, and premotor areas, and is not related to the olfactory or gustatory modalities.\nThe fact that the insula is necessary for our ability to feel and recognize the emotion of disgust is further supported by neuropsychological studies. Both Calder (2000) and Adolphs (2003) showed that lesions on the anterior insula lead to deficits in the experience of disgust and recognizing facial expressions of disgust in others. The patients also reported having reduced sensations of disgust themselves. Furthermore, electrical stimulation of the anterior insula conducted during neurosurgery triggered nausea, the feeling of wanting to throw up and uneasiness in the stomach. Finally, electrically stimulating the anterior insula through implanted electrodes produced sensations in the throat and mouth that were \"difficult to stand\". These findings demonstrate the role of the insula in transforming unpleasant sensory input into physiological reactions, and the associated feeling of disgust.\nStudies have demonstrated that the insula is activated by disgusting stimuli, and that observing someone else's facial expression of disgust seems to automatically retrieve a neural representation of disgust. Furthermore, these findings emphasize the role of the insula in feelings of disgust.\nOne particular neuropsychological study focused on patient NK who was diagnosed with a left hemisphere infarction involving the insula, internal\ncapsule, putamen and globus pallidus. NK's neural damage included the insula and putamen and it was found that NK's overall response to disgust-inducing stimuli was significantly lower than that of controls. The patient showed a reduction in disgust-response on eight categories including food, animals, body products, envelope violation and death. Moreover, NK incorrectly categorized disgust facial expressions as anger. The results of this study support the idea that NK had damage to a system involved in recognizing social signals of disgust, due to a damaged insula caused by neurodegeneration.\n\n\n== Disorders ==\n\n\n=== Huntington's disease ===\nMany patients with Huntington's disease, a genetically transmitted progressive neurodegenerative disease, are unable to recognize expressions of disgust in others and also don't show reactions of disgust to foul odors or tastes. The inability to recognize expressions of disgust appears in carriers of the Huntington gene before other symptoms appear. People with Huntington's disease are impaired at recognition of anger and fear, and experience a notably severe problem with disgust recognition.\n\n\n=== Major depressive disorder ===\nPatients with major depression have been found to display greater brain activation to facial expressions of disgust. Self-disgust, which is disgust directed towards one's own actions, may also contribute to the relationship between dysfunctional thoughts and depression.\n\n\n=== Obsessive-compulsive disorder ===\nThe emotion of disgust may have an important role in understanding the neurobiology of obsessive-compulsive disorder (OCD), particularly in those with contamination preoccupations. In a study by Shapira & colleagues (2003), eight OCD subjects with contamination preoccupations and eight healthy volunteers viewed pictures from the International Affective Picture System during f-MRI scans. OCD subjects showed significantly greater neural responses to disgust-invoking images, specifically in the right insula. Furthermore, Sprengelmeyer (1997) found that the brain activation associated with disgust included the insula and part of the gustatory cortex that processes unpleasant tastes and smells. OCD subjects and healthy volunteers showed activation patterns in response to disgust pictures that differed significantly at the right insula. In contrast, the two groups were similar in their response to threat-inducing pictures, with no significant group differences at any site.\n\n\n== Animal research ==\nWith respect to studies using rats, prior research of signs of a conditioned disgust response have been experimentally verified by Grill and Norgren (1978) who developed a systematic test to assess palatability. The Taste Reactivity (TR) test has thus become a standard tool in measuring disgust response. When given a stimulus intraorally which had been previously paired with a nausea-inducing substance, rats will show conditioned disgust reactions. \"Gaping\" in rats is the most dominant conditioned disgust reaction and the muscles used in this response mimic those used in species capable of vomiting. Studies have shown that treatments that reduced serotonin availability or that activate the endocannabinoid system can interfere with the expression of a conditioned disgust reaction in rats. These researchers showed that as nausea produced conditioned disgust reactions, by administering the rats with an antinausea treatment they could prevent toxin-induced conditioned disgust reactions. Furthermore, in looking at the different disgust and vomiting reactions between rats and shrews the authors showed that these reactions (particularly vomiting) play a crucial role in the associative processes that govern food selection across species.\nIn discussing specific neural locations of disgust, research has shown that forebrain mechanisms are necessary for rats to acquire conditioned disgust for a specific emetic (vomit-inducing) substance (such as lithium chloride). Other studies have shown that lesions to the area postrema and the parabrachial nucleus of the pons but not the nucleus of the solitary tract prevented conditioned disgust. Moreover, lesions of the dorsal and medial raphe nuclei (depleting forebrain serotonin) prevented the establishment of lithium chloride-induced conditioned disgust.\n\n\n== Non-human primates ==\nNon-human primates display signs of disgust and aversion to biological contaminants. Exposure to bodily excrements that usually elicit disgust reactions in humans, such as feces, semen, or blood, have an impact on primates' feeding preferences. Chimpanzees generally avoid the smells of biological contaminants, but only show a weak tendency to move away from these odors, possibly because olfactory stimuli are not enough to give them a high enough threat level to move away. Chimpanzees physically recoil when presented with food items on soft, moist substrates, possibly because in nature, moisture, softness, and warmth are characteristics needed to grow pathogens. These responses are functionally similar to what humans' responses would be to the same kinds of stimuli, indicating that the underlying mechanism for this behavior is similar to ours.\nChimpanzees generally avoid food contaminated with dirt or feces, but most individuals still consume these kinds of contaminated foods. While chimps do show a preference for food items with lower contamination risk, they do not avoid risk altogether, as most humans would. This may be due to a trade-off between the nutritional value of the food items and the risk of infection from the biological contaminants, with the chimps weighing the benefit of the food more heavily than the risk of contamination. In contrast to chimpanzees, Japanese macaques are more sensitive to visual cues of contaminants when there is no accompanying odor. Bonobos are most sensitive to fecal odors and rotten food odors. Overall, primates incorporate various senses in their feeding decisions, with disgust being an adaptive trait that helps them avoid potential parasites and other threats from contaminants.\nThe most frequently reported disgust-like behavior in non-human primates is expelling bad-tasting food items, but even this behavior is not very common. This might be because primates effectively avoid potentially bad-tasting food items, and food that is avoided cannot be expelled, hence the low observation rate of this behavior. Primates, notably gorillas and chimpanzees, occasionally make facial expressions such as grimacing and tongue protrusions after having bad-tasting food. Individual primate preferences vary widely, some tolerating extremely bitter food, while others are more particular. Taste preferences are more often noticed in high ranking individuals, likely because lower ranked individuals may have to tolerate less-desired foods.\nWhile in humans there is a strong difference in disgust reactions between the two sexes, this difference has not been documented in non-human primates. In humans, women generally report greater disgust than men. In bonobos and chimps, females are not any more avoidant than males of contamination risk. There is some evidence suggesting that juveniles are less contamination-risk avoidant than adults, which is in line with research on the development of the disgust response in humans.\nCoprophagy is commonly observed in chimpanzees, possibly suggesting that chimps do not really have a disgust mechanism the way humans do. Coprophagy is usually only done to re-ingest seeds from one's own feces, which is less risky than ingesting others' feces in terms of exposure to new parasites. Additionally, chimps often use leaves and twigs to wipe themselves when they stepped in others' feces instead of removing it with their bare hands. Great apes almost always remove feces from their bodies after accidentally stepping in it, even in instances where it would be beneficial to wait. For example, when grapes are being passed out to chimps and they accidentally step in feces, they almost always take the time to stop and wipe it off even if it means missing out on food.\nUnlike in humans, the avoidance of social contamination (ex: staying away from sick conspecifics) is rare in great apes. Instead, great apes often groom sick conspecifics or just treat them with indifference. Additionally, great apes treat products of a sick conspecific such as mucus or blood with interest or indifference. This is in contrast with human disease avoidance where avoiding those who appear sick is a key feature.\nTaken together, studies on the disgust reaction in primates show that disgust is adaptive in primates and that the avoidance of potential sources of pathogens is triggered by the same contaminants as for humans. The adaptive problems that primates faced did not align to the degree that they did for early humans, which is why disgust manifests differently in humans and non-human primates. Differences in disgust responses between humans and non-human primates likely reflects their unique ecological standpoints. Rather than disgust being a unique human emotion, disgust is a continuation of the parasite and infection avoidance behavior found in all animals. One theory explaining the difference is that since primates are largely foragers and never shifted to the hunter-scavenger lifestyle with a diet high in meat, they were never exposed to the new wave of pathogens that humans were exposed to, as well as the selection pressures that would come with this diet. Therefore, the disgust mechanisms in primates remained muted, only strong enough to address the distinct problems primates faced in their evolutionary history. Additionally, disgust-like behavior in great apes should be lower than in humans because they live in less hygienic conditions. Humans' clean habits over generations has reduced how frequently we are exposed to disgust elicitors and has likely expanded the stimuli that would elicit disgust reactions in us. Great apes on the other hand are constantly exposed to disgust elicitors, leading to habituation and a muted form of disgust compared to modern humans.\n\n\n== Morality ==\n\nAlthough disgust was first thought to be a motivation for humans to only physical contaminants, it has since been applied to moral and social moral contaminants as well. The similarities between these types of disgust can especially be seen in the way people react to the contaminants. For example, if someone stumbles upon a pool of vomit, they will do whatever possible to place as much distance between themselves and the vomit as possible, which can include pinching the nose, closing the eyes, or running away. Likewise, when a group experiences someone who cheats, rapes, or murders another member of the group, its reaction is to shun or expel that person from the group.\nArguably, there is a completely different construct of the emotion of disgust from the core disgust that can be seen in Ekman's basic emotions. Socio-moral disgust occurs when social or moral boundaries appear to be violated, the socio-moral aspect centers on human violations of the autonomy and dignity of others (e.g., racism, hypocrisy, disloyalty). Socio-moral disgust is different from core disgust. In the 2006 study done by Simpson and colleagues, there was a divergence found in disgust responses between the core elicitors of disgust and the socio-moral elicitors of disgust, suggesting that the makeup of core and socio-moral disgust may be different emotional constructs.\nStudies have found that disgust has been known to predict prejudice and discrimination. Through passive viewing tasks and functional magnetic resonance researchers were able to provide direct evidence that the insula is largely involved in racially biased perception of facial disgust through two distinct neural pathways: amygdala and insula, both areas of the brain that deal with emotion processing. It was found that racial prejudice elicited disgusted facial expressions. Disgust can also predict prejudice and discrimination towards individuals with obesity. Vertanian, Trewartha and Vanman (2016) showed participants photos of obese targets and non-obese targets performing everyday activities. They found that, compared to non-obese people, obese targets elicited more disgust, more negative attitudes and stereotypes, and a greater desire for a social distance from participants.\nJones & Fitness (2008) coined the term \"moral hypervigilance\" to describe the phenomenon that individuals who are prone to physical disgust are also prone to moral disgust. The link between physical disgust and moral disgust can be seen in the United States where criminals are often referred to as \"slime\" or \"scum\" and criminal activity as \"stinking\" or being \"fishy\". Furthermore, people often try to block out the stimuli of morally repulsive images in much the same way that they would block out the stimuli of a physically repulsive image. When people see an image of abuse, rape, or murder, they often avert their gazes to inhibit the incoming visual stimuli from the photograph just like they would if they saw a decomposing body.\nMoral judgments can be traditionally defined or thought of as directed by standards such as impartiality and respect towards others for their well-being. From more recent theoretical and empirical information, it can be suggested that morality may be guided by basic affective processes. Jonathan Haidt proposed that one's instant judgments about morality are experienced as a \"flash of intuition\" and that these affective perceptions operate rapidly, associatively, and outside of consciousness. From this, moral intuitions are believed to be stimulated prior to conscious moral cognitions which correlates with having a greater influence on moral judgments.\nResearch suggests that the experience of disgust can alter moral judgments. Many studies have focused on the average change in behavior across participants, with some studies indicating disgust stimuli intensifies the severity of moral judgments. Later studies found the reverse effect, and some studies have suggested that the average effect of disgust on moral judgments is small or absent. Potentially reconciling these effects, one study indicated that the direction and size of the effect of disgust stimuli on moral judgment depends upon an individual's sensitivity to disgust. One effort to reconcile the inconsistent findings suggests that studying the effects of induced disgust on moral judgments alone is insufficient. Instead, the magnitude of experienced disgust appears to be a critical factor. Research by Białek et al. found that self-reported levels of disgust were more predictive of changes in moral judgments than the mere presence of disgust elicitors. This approach may provide a more nuanced understanding of how disgust influences moral decision-making.\nThe effect also seems to be limited to a certain aspect of morality. Horberg et al. found that disgust plays a role in the development and intensification of moral judgments of purity in particular.  In other words, the feeling of disgust is often associated with a feeling that some image of what is pure has been violated. For example, a vegetarian might feel disgust after seeing another person eating meat because he/she has a view of vegetarianism as the pure state-of-being. When this state-of-being is violated, the vegetarian feels disgust. Furthermore, disgust appears to be uniquely associated with purity judgments, not with what is just/unjust or what is harmful/caregiving, while other emotions such as fear, anger, and sadness are \"unrelated to moral judgments of purity\".\nSome other research suggests that an individual's level of disgust sensitivity is due to their particular experience of disgust. One's disgust sensitivity can be either high or low. The higher one's disgust sensitivity is, the greater the tendency to make stricter moral judgments. Disgust sensitivity can also relate to various aspects of moral values, which can have a negative or positive impact. For example, Disgust sensitivity is associated with moral hypervigilance, which means people who have higher disgust sensitivity are more likely to think that other people who are suspects of a crime are more guilty. They also associate them as being morally evil and criminal, thus endorsing them to harsher punishment in the setting of a court.\nDisgust is also theorized as an evaluative emotion that can control moral behavior. When one experiences disgust, this emotion might signal that certain behaviors, objects, or people are to be avoided in order to preserve their purity. Research has established that when the idea or concept of cleanliness is made salient then people make less severe moral judgments of others. From this particular finding, it can be suggested that this reduces the experience of disgust and the ensuing threat of psychological impurity diminishes the apparent severity of moral transgressions.\n\n\n=== Political orientation ===\nIn one study, people of differing political persuasions were shown disgusting images in a brain scanner. In conservatives, the basal ganglia and amygdala and several other regions showed increased activity, while in liberals other regions of the brain increased in activity. Both groups reported similar conscious reactions to the images. The difference in activity patterns was large: the reaction to a single image could predict a person's political leanings with 95% accuracy. Later, however, such results have been proven to be mixed, with failed replications and questions about what is actually being measured also raising questions about the generalizability of the findings.\n\n\n=== Self-disgust ===\nAlthough limited research has been done on self-disgust, one study found that self-disgust and severity of moral judgments were negatively correlated. This is in contrast to findings related to disgust, which typically results in harsher judgments of transgressions. This implies that disgust directed towards the self functions very differently from disgust directed towards other people or objects. Self-disgust \"may reflect a pervasive condition of self-loathing that makes it difficult to assign deserving punishment to others\". In other words, those who feel self-disgust cannot easily condemn others to punishment because they feel that they may also be deserving of punishment. The concept of self-disgust has been implicated in several mental health conditions, including depression, obsessive-compulsive disorder and eating disorders.\n\n\n== Functions ==\n\nThe emotion of disgust can be described to serve as an effective mechanism following occurrences of negative social value, provoking repulsion, and desire for social distance. The origin of disgust can be defined by motivating the avoidance of offensive things, and in the context of a social environment, it can become an instrument of social avoidance. An example of disgust in action can be found from the Bible in the book of Leviticus (See especially Leviticus chapter 11). Leviticus includes direct commandments from God to avoid disgust causing individuals, which included people who were sexually immoral and those who had leprosy. Disgust is known to promote the avoidance of pathogens and disease.\nAs an effective instrument for reducing motivations for social interaction, disgust can be anticipated to interfere with dehumanization or the maltreatment of persons as less than human. Research was performed which conducted several functional magnetic resonance images (fMRI) in which participants viewed images of individuals from stigmatized groups that were associated with disgust, which were drug addicts and homeless people. What the study found was that people were not inclined in making inferences about the mental conditions of these particular disgust inducing groups. Therefore, examining images of homeless people and drug addicts caused disgust in the response of the people who participated with this study. This study coincides with disgust following the law of contagion, which explains that contact with disgusting material renders one disgusting. Disgust can be applied towards people and can function as maltreatment towards another human being. Disgust can exclude people from being a part of a clique by leading to the view that they are merely less than human. An example of this is if groups were to avoid people from outside of their own particular group. Some researchers have distinguished between two different forms of dehumanization. The first form is the denial of uniquely human traits, examples include: products of culture and modification. The second form is the denial of human nature, examples include: emotionality and personality.\nFailure to attribute distinctively human traits to a group leads to animalistic dehumanization, which defines the object group or individual as savage, crude, and similar to animals. These forms of dehumanization have clear connections to disgust. Researchers have proposed that many disgust elicitors are disgusting because they are reminders that humans are not diverse from other creatures. With the aid of disgust, animalistic dehumanization directly reduces one's moral concerns towards excluding members from the outer group. Disgust can be a cause and consequence of dehumanization. Animalistic dehumanization may generate feelings of disgust and revulsion. Feelings of disgust, through rousing social distance, may lead to dehumanization. Therefore, a person or group that is generally connected with disgusting effects and seen as physically unclean may induce moral avoidance. Being deemed disgusting produces a variety of cognitive effects that result in exclusion from the perceived inner group.\n\n\n== Political and legal aspects of disgust ==\n\nThe emotion disgust has been noted to feature strongly in the public sphere in relation to issues and debates, among other things, regarding anatomy, sex and bioethics. There is a range of views by different commentators on the role, purpose and effects of disgust on public discourse.\nLeon Kass, a bioethicist, has advocated that \"in crucial cases...repugnance is the emotional expression of deep wisdom, beyond reason's power fully to articulate it.\" in relation to bio-ethical issues (See: Wisdom of repugnance).\nMartha Nussbaum, a jurist and ethicist, explicitly rejects disgust as an appropriate guide for legislating, arguing the \"politics of disgust\" is an unreliable emotional reaction with no inherent wisdom. Furthermore, she argues this \"politics of disgust\" has in the past and present had the effects of supporting bigotry in the forms of sexism, racism and antisemitism and links the emotion of disgust to support for laws against miscegenation and the oppressive caste system in India.  In place of this \"politics of disgust\", Nussbaum argues for the harm principle from John Stuart Mill as the proper basis for legislating. Nussbaum argues the harm principle supports the legal ideas of consent, the age of majority and privacy and protects citizens. She contrasts this with the \"politics of disgust\" which she argues denies citizens humanity and equality before the law on no rational grounds and cause palpable social harm. (See Martha Nussbaum, From Disgust to Humanity: Sexual Orientation and Constitutional Law). Nussbaum published Hiding From Humanity: Disgust, Shame, and the Law in 2004; the book examines the relationship of disgust and shame to a society's laws.  Nussbaum identifies disgust as a marker that bigoted, and often merely majoritarian, discourse employs to \"place\", by diminishment and denigration, a despised minority.  Removing \"disgust\" from public discourse constitutes an important step in achieving humane and tolerant democracies.\nLeigh Turner (2004) has argued that \"reactions of disgust are often built upon prejudices that should be challenged and rebutted.\"  On the other hand, writers, such as Kass, find wisdom in adhering to one's initial feelings of disgust.  A number of writers on the theory of disgust find it to be the proto-legal foundation of human law.\nDisgust has also figured prominently in the work of several other philosophers.  Nietzsche became disgusted with the music and orientation of Richard Wagner, as well as other aspects of 19th century culture and morality. Jean-Paul Sartre wrote widely about experiences involving various negative emotions related to disgust.\n\n\n== The Hydra's Tale: Imagining Disgust ==\nAccording to the book The Hydra's Tale: Imagining Disgust by Robert Rawdon Wilson, disgust may be further subdivided into physical disgust, associated with physical or metaphorical uncleanliness, and moral disgust, a similar feeling related to courses of action. For example; \"I am disgusted by the hurtful things that you are saying.\"  Moral disgust should be understood as culturally determined; physical disgust as more universally grounded. The book also discusses moral disgust as an aspect of the representation of disgust.  Wilson does this in two ways. First, he discusses representations of disgust in literature, film and fine art.  Since there are characteristic facial expressions (the clenched nostrils, the pursed lips)—as Charles Darwin, Paul Ekman, and others have shown—they may be represented with more or less skill in any set of circumstances imaginable. There may even be \"disgust worlds\" in which disgust motifs so dominate that it may seem that entire represented world is, in itself, disgusting. Second, since people know what disgust is as a primary, or visceral, emotion (with characteristic gestures and expressions), they may imitate it. Thus, Wilson argues that, for example, contempt is acted out on the basis of the visceral emotion, disgust, but is not identical with disgust. It is a \"compound affect\" that entails intellectual preparation, or formatting, and theatrical techniques. Wilson argues that there are many such \"intellectual\" compound affects—such as nostalgia and outrage—but that disgust is a fundamental and unmistakable example. Moral disgust, then, is different from visceral disgust; it is more conscious and more layered in performance.\nWilson links shame and guilt to disgust (now transformed, wholly or partially, into self-disgust) primarily as a consequence rooted in self-consciousness. Referring to a passage in Doris Lessing's The Golden Notebook, Wilson writes that \"the dance between disgust and shame takes place. A slow choreography unfolds before the mind's-eye.\"\nWilson examines the claims of several jurists and legal scholars—such as William Ian Miller—that disgust must underlie positive law. \"In the absence of disgust\", he observes, stating their claim, \". . . there would be either total barbarism or a society ruled solely by force, violence and terror.\" The moral-legal argument, he remarks, \"leaves much out of account.\" His own argument turns largely upon the human capacity to learn how to control, even to suppress, strong and problematic affects and, over time, for entire populations to abandon specific disgust responses.\n\n\n== Plutchik's Wheel of Emotions ==\n\nDisgust is the opposite of trust on the emotion wheel. A mild form of disgust is boredom, while a more intense version is loathing.\n\n\n== See also ==\nAffective neuroscience\nAmygdala\nAversion therapy\nCognitive neuroscience\nContempt\nDisgusted of Tunbridge Wells\nFear\nFoodborne illness\nMenippean satire\nNausea\nPapez circuit\nPhobia\nSocial neuroscience\nTaboo\nVomiting\n\n\n== References ==\n\n\n== Bibliography ==\nCohen, William A. and Ryan Johnson, eds.  Filth: Dirt, Disgust, and Modern Life.  University of Minnesota Press, 2005.\nDouglas, Mary.  Purity and Danger: An Analysis of Concepts of Pollution and Taboo.  Praeger, 1966.\nKelly, Daniel. Yuck! The Nature and Moral Significance of Disgust. MIT Press, 2011.\nKorsmeyer, Carolyn (2011) Savoring Disgust: The Foul and the Fair in Aesthetics Oxford University Press. ISBN 9780199842346.\nMcCorkle Jr., William W. Ritualizing the Disposal of the Deceased: From Corpse to Concept. Peter Lang, 2010.\nMcGinn, Colin. The Meaning of Disgust.  Oxford University Press, 2011.\nMenninghaus, Winfried.  Disgust: Theory and History of a Strong Sensation.  Tr. Howard Eiland and Joel Golb.  SUNY Press, 2003\nMiller, William Ian.  The Anatomy of Disgust.  Harvard University Press, 1997.\nNussbaum, Martha C.  Upheavals of Thought: The Intelligence of Emotions. Cambridge University Press, 2001.\nNussbaum, Martha C. Hiding from Humanity: Disgust, Shame, and the Law.  Princeton University Press, 2004.\nNussbaum, Martha C. From Disgust to Humanity: Sexual Orientation and Constitutional Law.  Oxford University Press, 2010.\nRindisbacher, Hans J. (2005). \"A Cultural History of Disgust\". KulturPoetik. 5 (1): 119–127. JSTOR 40602909.\nWilson, Robert (2007). \"On Disgust: A Menippean Interview. Interview with Robert Wilson\". Canadian Review of Comparative Literature/ Revue Canadienne de Littérature Comparée. 34 (2).\nWilson, R. Rawdon (2002). The Hydra's Tale: Imagining Disgust. University of Alberta. ISBN 978-0-88864-368-1.\n\n\n== External links ==\n\nNancy Sherman, a researcher investigating disgust\nJon Haidt's page about the Disgust Scale\nMoral Judgment and the Social Intuitionist Model, publications by Jonathan Haidt on disgust and its relationship with moral ideas\nHiding from Humanity: Disgust, Shame, and the Law\nShame and Group Psychotherapy\nTurner, Leigh (March 2004). \"Is repugnance wise? Visceral responses to biotechnology\". Nature Biotechnology. 22 (3): 269–270. doi:10.1038/nbt0304-269. PMID 14990944.\nPurity and Pollution  by Jonathan Kirkpatrick (RTF)\nPaper on the economic effects of Repugnance\nAnatomy of Disgust, Channel 4 program\nWhyFiles.org[link removed] Article written about a February 2009 study in \"Science\" linking moral judgments with facial expressions that indicate sensory disgust.",
+     "revisions": [
+      {
+       "revid": 1381608379,
+       "parentid": 1378469672,
+       "timestamp": "2026-10-23T17:20:24Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-22T10:50:27Z",
+     "lastrevid": 1381608379,
+     "length": 84977,
+     "fullurl": "https://en.wikipedia.org/wiki/Disgust",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Disgust&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Disgust"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=22499522&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 22499522,
+       "ns": 0,
+       "title": "Disgust",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:(--"
+        },
+        {
+         "ns": 10,
+         "title": "Template:About"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Aesthetics"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ambox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Catalog lookup link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Category handler"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite journal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite news"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite thesis"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Clarify"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Clear"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Commons category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Deprecated archive"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Emotion"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Emotion-footer"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Emotion navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Emotion sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fact"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Find sources mainspace"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix-span"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Gloss"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISBN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Langx"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:More citations needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Multiple image"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Multiple image/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:One source"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Page needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Parenthesis+space"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ProQuest"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Redirect"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refimprove"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:See also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sfn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sidebar with collapsible lists"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Small"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Smaller"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Who"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikiquote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wiktionary"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

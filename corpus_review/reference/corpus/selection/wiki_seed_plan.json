@@ -1,0 +1,24 @@
+{
+  "status": "final",
+  "finalized_at": "2026-11-24",
+  "_설명": "씨앗 = 위키백과 편집자들이 분야별로 정리한 중요 문서 목록 Wikipedia:Vital articles Level 4 (판은 selection/seeds/에 저장). 평가 문항(dev·test)은 보지 않았다. 분야 안에서는 소제목을 돌아가며 한 개씩 고르고(순서 고정), 경영/회계만 분야 핵심 주제를 먼저 고른다. 문서마다 add-wiki 절차(원본·출처·평가 문항 겹침·인용 틀·라이선스)를 거쳐 approved가 quota에 이르면 멈춘다. 목표 합계 205.",
+  "domains": {
+    "Psychology": {"quota": 40, "max_attempts": 75, "seeds": [
+      {"page": "Wikipedia:Vital articles/Level/4/Society and social sciences", "heading_regex": "^Psychology"},
+      {"page": "Wikipedia:Vital articles/Level/4/Biology and health sciences", "heading_regex": "Mental disorder"}]},
+    "Law": {"quota": 40, "max_attempts": 75, "seeds": [
+      {"page": "Wikipedia:Vital articles/Level/4/Society and social sciences", "heading_regex": "^Law"}]},
+    "Business/Accounting": {"quota": 40, "max_attempts": 75,
+      "_우선순위": "경영·마케팅·회계·재무 핵심 주제를 먼저 (분야 범위 기준, 특정 평가 문항과 무관)",
+      "priority_regex": "^(Business|Company|Corporation|Partnership|Management|Marketing|Advertising|Brand|Sales|Retail|Logistics|Accounting|Finance|Investment|Stock|Insurance|Debt|Loan|Interest \\(economics\\)|Bankruptcy|Tax|Income tax|Profit \\(economics\\)|Price|Supply and demand|Competition \\(economics\\)|Monopoly|Market \\(economics\\)|Employment|Wage)$",
+      "seeds": [
+      {"page": "Wikipedia:Vital articles/Level/4/Society and social sciences", "heading_regex": "^Business and economics",
+       "exclude_heading_regex": "Companies|Specific currencies",
+       "exclude_title_regex": "industry|Manufactur|manufacturer|Mining|Agriculture|Construction|Forestry|Fishing|Hunting|Whaling|Fur trade|Shopping|Marketplace|Economy of|Stock Exchange|Coin|Paper money|Cheque|Debit card|Domestic worker"}]},
+    "Philosophy": {"quota": 40, "max_attempts": 75, "seeds": [
+      {"page": "Wikipedia:Vital articles/Level/4/Philosophy and religion", "heading_regex": "^Philosophy"}]},
+    "History/Anthropology": {"quota": 45, "max_attempts": 80, "seeds": [
+      {"page": "Wikipedia:Vital articles/Level/4/Society and social sciences", "heading_regex": "^Anthropology|^Ethnology > Ethnology: General"},
+      {"page": "Wikipedia:Vital articles/Level/4/History", "heading_regex": ".", "group_depth": 1}]}
+  }
+}

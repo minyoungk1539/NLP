@@ -1,0 +1,328 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Theory+of+forms",
+ "retrieved_at": "2026-11-24T10:23:35+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 25754129,
+     "ns": 0,
+     "title": "Theory of forms",
+     "extract": "The Theory of Forms or Theory of Ideas, also known as Platonic idealism or Platonic realism, is a philosophical theory credited to the Classical Greek philosopher Plato.\nA major concept in metaphysics, the theory suggests that the physical world is not as real or true as Forms (or Ideas, typically capitalized): the timeless, absolute, non-physical, and unchangeable essences of all things, which objects and matter in the physical world merely participate in, imitate, or resemble. In other words, Forms are various abstract ideals that exist even outside of human minds and that constitute the basis of reality. Thus, Plato's Theory of Forms is a type of philosophical realism, asserting that certain ideas are literally real, and a type of idealism, asserting that reality is fundamentally composed of ideas, or abstract objects.\nPlato describes these entities only through the characters (primarily Socrates) in his dialogues, who sometimes suggest that these Forms are the only objects of study that can provide knowledge (as opposed to mere belief or opinion), and at other times contest the very existence of the Forms. The theory remains a general point of controversy in philosophy; nonetheless, it is considered to be a classical solution to the problem of universals.\n\n\n== Etymology ==\nReferring to Forms, Plato used a number of Ancient Greek terms that mainly relate to vision, sight, and appearance, including ἰδέα (idéā; from a root meaning to see), a word that precedes attested philosophical usage. Plato uses these aspects of sight and appearance in his dialogues to explain his Forms, including the supreme one: the Form of the Good. Other terms include εἶδος (eîdos) meaning \"visible form\", and the related terms μορφή (morphḗ) meaning \"shape\", and φαινόμενα (phainómena) meaning \"appearances\", from φαίνω (phaínō) meaning \"shine\", ultimately from Indo-European *bʰeh₂- or *bhā-. The original meanings of these terms remained stable over the centuries before the beginning of Western philosophy, at which time they became equivocal, acquiring additional specialized philosophic meanings. Plato used the terms eidos and idea interchangeably.\n\n\n== Pre-Socratic philosophy ==\nThe pre-Socratic philosophers, ancient Greek thinkers who predated Plato and his mentor (Socrates), noted that appearances change, and they began to ask what the thing that changes \"really\" is. If something changes, what is it that remains to ground the thing's identity? The answer was substance, which stands under the changes and is the actually existing thing being seen. The status of appearances now came into question, including how the appearance is related to the substance. For instance, the earliest known pre-Socratic philosopher, Thales, argued that the fundamental substance of which all things are made is water.\nScriptures written by Pythagoras, another pre-Socratic philosopher, suggest that he developed an earlier theory similar to Plato's Forms. For Pythagoras, like Plato, the substance or essence of all things was not something physical (like water) but rather something abstract. However, Pythagoras' theory was much narrower than Plato's, proposing that the non-physical and timeless essences that compose the physical world are specifically numbers, whereas Plato conceived of his Forms as a vast array of intangible ideals.\n\n\n== Theory ==\nThe Forms are expounded in Plato's dialogues, wherein it is proposed that every kind or quality—goodness, justice, equality, beds, horses, etc.—has a corresponding Form; these Forms are held to be that which is \"really real\", whereas sensible phenomena (i.e., those perceived through the senses) are merely their \"shadows\" or imitations: momentary portrayals of the Form, as realized under various circumstances. Thus, for Plato, Forms are more real than the objects of our everyday experience: though Forms are timeless and unchanging, physical things are in constant flux; where Forms are unqualified perfection, physical things are qualified and conditioned.\nForm answers the question, \"What is that, essentially?\" That is, a Form is something like the essence of a thing or quality: that without which the thing would not be the kind of thing that it is. For example, there are countless and disparate tables in the world, but the \"Form of Table\" is that essence of \"tableness\" in virtue of which each particular table is a table. Alternatively, or in addition, a Form may be understood as a sort of objective \"blueprint\": the perfect and unchanging paradigm for some kind, quality, or mathematical object.\nGiven that such Forms are exactly the same whenever anyone chooses to consider them (as it is difficult to imagine what it would even mean for there to be a change in the very geometrical ideal of, say, the isosceles triangle)—i.e., time only affects the observer, not the ideal—and are similarly unaffected by location, Plato obtained what was perhaps his most original result, qua Forms: that they are aspatial (transcendent to space) and atemporal (transcendent to time). Neither sempiternal (enduring for all time) nor mortal, they transcend time altogether; similarly, they have no spatial dimensions—and thus neither any orientation in space—nor (like the point) do they possess locations.\nThough Forms are non-physical, neither are they merely within the mind (i.e., they are real in the strictest sense of the word). Indeed, according to the Platonic understanding, the world of Form is—as well as transcendent to the sensible world—the essential basis both thereof, and of true (stable, enduring) knowledge. Conversely, sensible particulars—being changeable, subject-relative, and tied to unreliable perception—provide an apt basis for only opinion.\nFor example, consider a triangle drawn upon a blackboard: such a triangle, as drawn by a human hand, is necessarily imperfect—as will be all earthly triangles—so whence the recognition thereof as approximations of mathematically ideal triangles (which we have never seen)? For Plato, it is the intelligibility of the \"Form of Triangle\" that allows us to know the drawing on the chalkboard as a triangle. Similarly, the Form of the circle enables us to draw, define, speak, and write about particular circles—and to recognize and understand the ways in which they fall short of the ideal—though a perfect circle cannot be encountered or perceived by the senses.\nFor the Platonist, then, the idea of the perfect circle is discovered, not invented—the Form itself exists eternally, regardless of whether it is instantiated or cognized. It follows that the same would go for the Form of Beauty, and indeed for all Forms.\n\n\n=== Intelligible realm and separation of the Forms ===\nPlato often invokes poetic language—particularly in the Phaedo, Republic, and Phaedrus—to illustrate the mode in which the Forms are said to exist. Near the end of the Phaedo, for example, Plato describes the world of Forms as a pristine region of the physical universe located above the surface of the Earth. In the Phaedrus, the Forms are in a \"place beyond heaven\" (hyperouranios topos); and in the Republic, the sensible world is contrasted with the intelligible realm (noēton topon) in the famous Allegory of the Cave.\nIt would be a mistake to take Plato's imagery as positing the intelligible world as a literal physical space apart from this one. Plato emphasizes that the Forms are not beings that extend in space (or time), but rather subsist apart from any physical space whatsoever. Thus we read in the Symposium of the Form of Beauty: \"It is not anywhere in another thing, as in an animal, or in earth, or in heaven, or in anything else, but itself by itself with itself\" (211b). And in the Timaeus, Plato writes: \"Since these things are so, we must agree that which keeps its own form unchangingly, which has not been brought into being and is not destroyed, which neither receives into itself anything else from anywhere else, nor itself enters into anything anywhere, is one thing.\" (52a; emphasis added.)\n\n\n=== Ambiguities of the theory ===\n\n\n==== What are Forms? ====\nPlato's conception of Forms actually differs from dialogue to dialogue, and in certain respects it is never fully explained, so many aspects of the theory are open to interpretation. Forms are first introduced in the Phaedo, but in that dialogue the concept is taken as something with which the participants are already familiar, and the theory itself is not developed. Similarly, in the Republic, Plato relies on the concept of Forms as the basis of many of his arguments, but feels no need to argue at length for the validity of the theory itself. Commentators have been left with the task of explaining what Forms are and how physical objects participate in them, and there has been no shortage of disagreement.\nSome scholars advance the view that Forms are paradigms, perfect examples on which the imperfect world is modeled; others place emphasis upon the Forms as universals, so that the Form of Beauty, for example, is that quality that all beautiful things share. Yet others interpret Forms as \"stuffs\", the conglomeration of all instances of a quality in the visible world; under this interpretation, we could say that there is a little beauty in one person, a little beauty in another, and so on—thence, all the beauty in the world put together is the Form of Beauty.\n\n\n==== What things get Forms? ====\nPlato himself was clearly aware of those ways in which his own theory was ambiguous or underspecified; in the Parmenides, for example, the titular character engages in incisive criticism thereof (see \"Self-criticism\", below), and Socrates expresses doubt as to whether there are Forms for all things, or for only some things. As Cornford points out, though the young Socrates is given as admitting that he has \"often been puzzled about these things\", in reference to whether or not there are Forms of Man, Fire, and Water, these nevertheless do appear as Forms in later works; however, others—such as hair, mud, and dirt—do not. Of these latter, Socrates is made to assert that \"it would be too absurd to suppose\" that they have Forms, though his interlocutor Parmenides seems to disagree: \"Yes, for you are still young, and philosophy has not yet taken hold upon you, Socrates, as I think it will later.\"\nMany interpret Parmenides (who is depicted, throughout the dialogue, as taking the philosophical lead) to here be voicing Plato's own judgment on the matter; and—more generally—it is likewise commonly supposed that Plato held there to be a Form for every (positively-defined) kind and property; but both positions have their dissenters.\n\n\n== Evidence of Forms ==\n\n\n=== Human perception ===\nIn Cratylus, Plato writes:But if the very nature of knowledge changes, at the time when the change occurs there will be no knowledge, and, according to this view, there will be no one to know and nothing to be known: but if that which knows and that which is known exist ever, and the beautiful and the good and every other thing also exist, then I do not think that they can resemble a process of flux, as we were just now supposing.\nPlato believed—or, at least, has his Socrates hypothesize—that long before our bodies ever existed, our souls existed and inhabited heaven, whereat they became directly acquainted with the Forms themselves. Real knowledge, in the Platonic sense, is knowledge of the Forms; such knowledge cannot be gained through sensory experience alone, however, because Forms are not to be found within the sensible world.  Our true knowledge of the Forms must thus arise from the faint memory of an initial heavenly acquaintance therewith; and so what we seem to have learned, we have in fact recollected instead.\n\n\n=== Perfection ===\nNo one has ever seen a perfect circle, nor a perfectly straight line, yet everyone knows what a circle and a straight line are. Plato explains the rôle of Forms, in cases such as this, by way of analogy with the tool-maker's blueprint:... when a man has discovered the instrument which is naturally adapted to each work, he must express this natural form, and not others which he fancies, in the material.\nPerceived circles or lines are not exactly circular or straight, and true circles and lines could never be detected since by definition they are sets of infinitely small points. But if the perfect ones were not real, how could they direct the manufacturer?\n\n\n=== Universals ===\nA given quality (e.g., sphericity) often appears to be possessed alike by multiple distinct entities at once (e.g., ball-bearings as well as tennis balls); the question as to what exactly (if anything) is shared therebetween, and how it is that one thing in general could yet be many things in particular, is known as the problem of universals. Plato is usually taken to be the originator of the conundrum, and he advanced the theory of Forms as providing a solution: when the same general quality can be predicated of many particular objects, it is because the particulars partake of the same Form; e.g., a beautiful flower, a beautiful face, and a beautiful building—though beautiful in entirely different ways—all participate in the Form of the Beautiful; it is this that enables us to speak of their common beauty, and \"beauty\" in general (rather than being able only to speak, separately, of particular beautiful things).\nThus, the Form—though itself a distinct singular entity—causes, or explains, the plurality of its sensible instances in particular objects, and there is no need to suppose that one and the same thing be both one and many simultaneously. As Socrates states, in the dialogue Parmenides:\n\n\"If [someone] shows, however, that the things that partake in both [the Like and the Unlike] are subjected to both, for me there is nothing strange about that, Zeno—not even if he shows that all things are one by participating in the One, and that the same [all things] are also many by participating in Many. But if he demonstrates that the One, itself, is many, and in turn that the Many is one, then I will be astonished.\"\n\n\n== Criticisms of Platonic Forms ==\n\n\n=== Self-criticism ===\n\n\n==== Participation ====\nAn immediate difficulty, and perhaps one of the most fundamental, arises when one attempts to conceptualize just how exactly it is that an object \"participates\" in a form (or Form). The young Socrates explains his solution to the problem via a metaphor:\n\nNay, but the idea may be like the day which is one and the same in many places at once, and yet continuous with itself; in this way each idea may be one and the same in all at the same time.\nThis solution calls for a distinct Form, in which the particular instances participate while retaining their separate identities; i.e., the Form is somehow \"shared out\", like the day, to many places. Plato hypothesized that distinctness meant existence as an independent being—thus leaving his theory open to attack via the famous Third Man argument of Parmenides, which many have held to prove that Forms cannot both exist independently and yet be participated in by particulars.\n\n\n==== The Third Man argument ====\nThe argument, in outline, proceeds as follows.  Suppose that the members of a set E are all possessed of a certain quality—canonically, \"largeness\"—in virtue of their participating in the Form of Largeness (sometimes also termed \"Largeness Itself\"), F1; suppose, further, that F1 is itself large (else, in what way might participation therein confer or explain largeness?). A new collection of large entities may then be considered—the original members of E, plus F1—all of which must, as before, be large in virtue of participating in some Form of Largeness F2. Given a few fairly natural premisses (e.g., that a Form is not identical to any of its participants / nothing participates in itself), an infinite regress now becomes inevitable: since F1 and F2 must be distinct, there is another set of large things—comprising F1, F2, and the members of E—all of which must participate in a third distinct \"Form of Largeness\"; and so on, ad infinitum. That is: an endless series of \"third men\".\nPlato's Socrates and his titular interlocutor take for granted that the regress is fatal to Socrates' initial theory of Forms: the infinity of distinct Forms-of-Largeness might—as well as being intuitively unappealing, and conflicting with the desideratum that there be only one unique Form per predicate—be considered to fail as an explanation for largeness (the largeness of the entities in E is never grounded in a final principle), which some take to be Plato's intended interpretation; others understand the argument to rest upon the fact that, given a model wherein a \"piece\" of a Form is in whatever partakes thereof, the Forms of the regress are not unitary but rather must be composed of infinite parts.\n\n\n==== The \"Likeness Regress\" and other arguments of Parmenides ====\nThe young Socrates did not give up the Theory of Forms over the Third Man but took another tack: that Forms are paradigms, of a sort, which their participants resemble; since resemblance is a symmetrical relation, this necessarily means that the Forms also resemble their participants. Parmenides immediately destroys this suggestion, as well, with the \"Likeness Regress\"—an argument variously interpreted as being either a retread of the Third Man, or different thereto in a crucial respect. Whichever interpretation may be correct, the argument is successful, and Parmenides thence goes on to raise a further pair of difficulties with Socrates' version of the Forms.\nDespite Parmenides' characterization of this latter pair as, together, the greatest difficulty the theory had yet faced, scholars are divided upon the interpretation and validity thereof; similarly, whether the Third Man and Likeness regresses are truly fatal to the theory depends upon the axioms from which one begins, and various opinions exist as to what these should be.\n\n\n=== Aristotelian criticism ===\n\nThe topic of Aristotle's criticism of Plato's theory of Forms is vast, and continues to expand. Rather than quote Plato, Aristotle often summarized. Classical commentaries thus recommended Aristotle as an introduction to Plato, even when in disagreement; the Platonist Syrianus used Aristotelian critiques to further refine the Platonic position on Forms in use in his school, a position handed down to his student Proclus. As a historian of prior thought, Aristotle is invaluable; however, this was secondary to his own dialectic, and in some cases he treats purported implications as if Plato had actually mentioned them, or even defended them. For examining Aristotle's critiques, it is helpful to understand his own hylomorphic forms, by which he intended to salvage much of Plato's theory.\nAristotle argues that on the standard Platonic assumptions, as he sees them, it seems that Forms ought exist only for substances: Forms—being entities that exist separately and independently—are clearly (Aristotelian) substances, and whatever participates in such a Form must share in this substantiality. But many Platonic arguments, such as the \"arguments from the sciences\", appear to militate in favor of Forms for many non-substantial entities as well—e.g., health is an object of study in the science of medicine, yet it is certainly not a substance.\nGiven that Aristotle has accurately interpreted his predecessor's claims, Plato seems to have been caught in a contradiction: only substances have corresponding Forms, yet there are Forms that correspond to the (often non-substantial) objects of science. Aristotle's critiques proved, and remain, highly influential, though scholars have differed as to whether—and to what degree—this criticism and its fellows are truly problematic for (Platonic) Forms; Scottish philosopher W. D. Ross, for example, objects that this is a mischaracterization of Plato, whereas Gail Fine finds Aristotle to be broadly correct.\nAristotle outlines another, related criticism: that, if Forms correspond to universals, this leads to the existence of (purportedly) non-Platonic forms—not only the Form of Difference (or of \"Otherness\"), but also the Not-Tall, the Not-Beautiful, etc. As Ross indicates, however, Plato himself did not make the leap from \"A is not B\" to \"A is Not-B\"; as far as the dialogues go, Plato's own view could easily be that Otherness only applies to various particulars, which need not each correspond to actual \"Not-Forms\". For example, there would then be no \"Form of Not-Greek\", since \"not Greek\" groups together sundry peoples by only the lack of a feature—i.e., \"not being (or speaking) Greek\"—in common; it is not a natural division, in other words. Under this interpretation, there is—rather than a \"Form of Not-Greek\"—just the Form of Difference from, or in relation to, Greekness; and likewise for tallness, beauty, and so on.\nAristotle also developed arguments against Plato's epistemology, in regard to the latter's hypothesis that we know Forms through a remembrance of existing—along with the Forms—in \"a place beyond heaven\".\n\n\n=== Scholastic criticism ===\nNominalism (from Latin nomen, \"name\") says that ideal universals are mere names, human creations; the blueness shared by sky and blue jeans is a shared concept, communicated by our word \"blueness\". Blueness is held not to have any existence beyond that which it has in instances of blue things. This concept arose in the Middle Ages, as part of Scholasticism.\nScholasticism was a highly multinational, polyglottal school of philosophy, and the nominalist argument may be more obvious if an example is given in more than one language. For instance, colour terms are strongly variable by language; some languages consider blue and green the same colour, others have monolexemic terms for several shades of blue, which are considered different; other languages, like the Mandarin qing denote both blue and black. The German word \"Stift\" means a pen or a pencil, and also anything of the same shape. The English \"pencil\" originally meant \"small paintbrush\"; the term later included the silver rod used for silverpoint. The German \"Bleistift\" and \"Silberstift\" can both be called \"Stift\", but this term also includes felt-tip pens, which are clearly not pencils.\nThe shifting and overlapping nature of these concepts makes it easy to imagine them as mere names, with meanings not rigidly defined, but specific enough to be useful for communication. Given a group of objects, how is one to decide if it contains only instances of a single Form, or several mutually exclusive Forms?\n\n\n== See also ==\n\n\n== Notes and references ==\n\n\n=== Notes ===\n\n\n=== References ===\n\n\n== Primary sources ==\nDialogues that discuss Forms\n\n\n== Bibliography ==\nAlican, Necip Fikri; Thesleff, Holger (2013). \"Rethinking Plato's Forms\". Arctos: Acta Philologica Fennica. 47: 11–47. doi:10.71390/arctos.85075. ISSN 0570-734X.\nAlican, Necip Fikri (2014). \"Rethought Forms: How Do They Work?\". Arctos: Acta Philologica Fennica. 48: 25–55. doi:10.71390/arctos.85056. ISSN 0570-734X.\nCornford, Francis MacDonald (1957). Plato and Parmenides. New York: The Liberal Arts Press.\nDancy, Russell (2004). Plato's Introduction of Forms. Cambridge: Cambridge University Press. ISBN 978-0-521037-18-1.{{cite book}}:  CS1 maint: publisher location (link)\nFine, Gail (1993). On Ideas: Aristotle's Criticism of Plato's Theory of Forms. Oxford: Oxford University Press. ISBN 978-0-198235-49-1. OCLC 191827006.{{cite book}}:  CS1 maint: publisher location (link) Reviewed by Gerson, Lloyd P (1993). \"Gail Fine, On Ideas. Aristotle's Criticism of Plato's Theory of Forms\". Bryn Mawr Classical Review.\nFine, Gail (2003). Plato on Knowledge and Forms: Selected Essays. Oxford: Clarendon Press. ISBN 978-0-199245-59-8.{{cite book}}:  CS1 maint: publisher location (link)\nGrabowski, Francis A. III (2008). Plato, Metaphysics and the Forms. Continuum Studies in Ancient Philosophy. Continuum.\nMatía Cubillo, Gerardo Óscar (2021). \"Suggestions on How to Combine the Platonic Forms to Overcome the Interpretative Difficulties of the Parmenides Dialogue\", Revista de Filosofía de la Universidad de Costa Rica, vol. 60, 156: 157–171.\nPatterson, Richard (1985). Image and Reality in Plato's Metaphysics. Indianapolis: Hackett Publishing Company. ISBN 978-0-915145-72-0.{{cite book}}:  CS1 maint: publisher location (link)\nRodziewicz, Artur (2012). IDEA AND FORM. ΙΔΕΑ ΚΑΙ ΕΙΔΟΣ. On the Foundations of the Philosophy of Plato and the Presocratics (IDEA I FORMA. ΙΔΕΑ ΚΑΙ ΕΙΔΟΣ. O fundamentach filozofii Platona i presokratyków). Wroclaw: WUWR.\nRoss, William David (1951). Plato's Theory of Ideas. Oxford: Clarendon Press. ISBN 978-0-837186-35-1. {{cite book}}: ISBN / Date incompatibility (help)CS1 maint: publisher location (link)\nThesleff, Holger (2009). Platonic Patterns: A Collection of Studies by Holger Thesleff. Las Vegas: Parmenides Publishing. ISBN 978-1-930972-29-2.{{cite book}}:  CS1 maint: publisher location (link)\nWelton, William A., ed. (2002). Plato's Forms: Varieties of Interpretation. Lanham: Rowman & Littlefield. ISBN 978-0-7391-0514-6.\n\n\n== External links ==\n\n\"Form\" . Encyclopædia Britannica (11th ed.). 1911.\nCohen, Marc (2006). \"Theory of Forms\". Philosophy 320: History of Ancient Philosophy. University of Washington Philosophy Department.\n\"Lesson Three: Plato's Theory of Forms\". International Catholic University. Archived from the original on 30 September 2015.\nRuggiero, Tim (July 2002). \"Plato And The Theory of Forms\". philosophical society.com. Archived from the original on 27 September 2023.\nSilverman, Allan. \"Plato's Middle Period Metaphysics and Epistemology\". In Zalta, Edward N. (ed.). Stanford Encyclopedia of Philosophy. ISSN 1095-5054. OCLC 429049174.\nBalaguer, Mark. \"Platonism in Metaphysics\". In Zalta, Edward N. (ed.). Stanford Encyclopedia of Philosophy. ISSN 1095-5054. OCLC 429049174.",
+     "revisions": [
+      {
+       "revid": 1384715069,
+       "parentid": 1381074812,
+       "timestamp": "2026-11-09T19:24:49Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-22T14:51:59Z",
+     "lastrevid": 1384715069,
+     "length": 54576,
+     "fullurl": "https://en.wikipedia.org/wiki/Theory_of_forms",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Theory_of_forms&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Theory_of_forms"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=25754129&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 25754129,
+       "ns": 0,
+       "title": "Theory of forms",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:Ambox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Blockquote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Blockquote/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite EB1911"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite SEP"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite SEP/edition"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite encyclopedia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite journal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite wikisource/make link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DMCA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category (articles)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col end"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Efn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Expand language"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FULLROOTPAGENAME"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hidden"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hidden begin"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hidden begin/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hidden end"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISBN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Idealism"
+        },
+        {
+         "ns": 10,
+         "title": "Template:In string"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Metaphysics"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Mw lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Notelist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ns has subpages"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Para"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Parameter"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Platonism"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:R/superscript"
+        },
+        {
+         "ns": 10,
+         "title": "Template:R/where"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Redirect-distinguish"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refbegin"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refbegin/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refend"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reference page"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Replace"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Rp"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Small"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Smaller"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Use dmy dates"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikidata sitelink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wiktionary"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

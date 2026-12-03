@@ -1,0 +1,1144 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=International+Covenant+on+Civil+and+Political+Rights",
+ "retrieved_at": "2026-11-24T10:11:10+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 98677,
+     "ns": 0,
+     "title": "International Covenant on Civil and Political Rights",
+     "extract": "The International Covenant on Civil and Political Rights (ICCPR) is a multilateral treaty that commits nations to respect individuals' civil and political rights, including the right to life, freedom of religion, freedom of speech, freedom of assembly, electoral rights and rights to due process and a fair trial. The United Nations General Assembly adopted it by Resolution 2200A (XXI) on 16 December 1966, and it entered into force on 23 March 1976 after its thirty-fifth ratification or accession. As of December 2025, the Covenant has 175 parties and six more signatories without ratification, most notably China and Cuba; North Korea is the only state that has tried to withdraw.\nThe ICCPR is considered a pivotal document in the history of international law and human rights, forming part of the International Bill of Human Rights, along with the International Covenant on Economic, Social and Cultural Rights (ICESCR) and the Universal Declaration of Human Rights (UDHR).\nThe United Nations Human Rights Committee monitors compliance with the treaty; it reviews regular reports from State Parties on how they implement the rights. States must report one year after acceding to the Covenant, and then whenever the Committee requests (usually every four years). The Committee normally meets at the UN Office at Geneva, Switzerland, and typically holds three sessions per year.\n\n\n== History ==\n\nThe ICCPR (International Covenant On Civil and Political Rights) has its roots in the same process that led to the Universal Declaration of Human Rights. A \"Declaration on the Essential Rights of Man\" had been proposed at the 1945 San Francisco Conference which led to the founding of the United Nations, and the Economic and Social Council was given the task of drafting it. Early on in the process, the document was split into a declaration setting forth general principles of human rights, and a convention or covenant containing binding commitments. The former evolved into the UDHR and was adopted on 10 December 1948.\nDrafting continued on the convention, but there remained significant differences between UN members on the relative importance of negative Civil and Political versus positive Economic, Social and Cultural Rights. These eventually caused the convention to be split into two separate covenants, \"one to contain civil and political rights and the other to contain economic, social and cultural rights\". The two covenants were to contain as many similar provisions as possible, and be opened for signature simultaneously. Each would also contain an article on the right of all peoples to self-determination.\nThe first document became the International Covenant on Civil and Political Rights and the second the International Covenant on Economic, Social and Cultural Rights. The drafts were presented to the UN General Assembly for discussion in 1954 and adopted in 1966. As a result of diplomatic negotiations the International Covenant on Economic, Social and Cultural Rights was adopted shortly before the International Covenant on Civil and Political Rights.\nTogether, the UDHR and the two Covenants are considered to be the foundational human rights texts in the contemporary international system of human rights.\n\n\n== Articles of the Covenant ==\nThe Covenant follows the structure of the UDHR and ICESCR, with a preamble and fifty-three articles, divided into six parts.\nPart 1 (Article 1) recognizes the right of all peoples to self-determination, including the right to \"freely determine their political status\", pursue their economic, social and cultural goals, and manage and dispose of their own resources. It recognises a negative right of a people not to be deprived of its means of subsistence, and imposes an obligation on those parties still responsible for non-self governing and trust territories (colonies) to encourage and respect their self-determination.\nPart 2 (Articles 2–5) obliges parties to legislate where necessary to give effect to the rights recognised in the Covenant, and to provide an effective legal remedy for any violation of those rights. It also requires the rights be recognised \"without distinction of any kind, such as race, colour, sex, language, religion, political or other opinion, national or social origin, property, birth or other status\", and to ensure that they are enjoyed equally by women. The rights can only be limited \"in time of public emergency which threatens the life of the nation\", and even then no derogation is permitted from the rights to life, freedom from torture and slavery, the freedom from retrospective law, the right to personhood, and freedom of thought, conscience, religion and freedom from medical or scientific experimentation without consent.\nPart 3 (Articles 6 – 27) lists the rights themselves. These include rights to:\n\nphysical integrity, in the form of the right to life and freedom from torture and slavery (Articles 6, 7, and 8);\nliberty and security of the person, in the form of freedom from arbitrary arrest and detention and the right to habeas corpus (Articles 9 – 11);\nprocedural fairness in law, in the form of rights to due process, a fair and impartial trial, the presumption of innocence, and recognition as a person before the law (Articles 14, 15, and 16);\nindividual liberty, in the form of the freedoms of movement, thought, conscience and religion, speech, association and assembly, family rights, the right to a nationality, and the right to privacy (Articles 12, 13, 17–24);\nprohibition by law of any propaganda for war as well as any advocacy of national or religious hatred that constitutes incitement to discrimination, hostility or violence (Article 20);\npolitical participation, including the right to the right to vote (Article 25);\nNon-discrimination, minority rights and equality before the law (Articles 26 and 27).\nMany of these rights include specific actions which must be undertaken to realize them.\nPart 4 (Articles 28–45) governs the establishment and operation of the Human Rights Committee and the reporting and monitoring of the Covenant. It also allows parties to recognize the competence of the committee to resolve disputes between parties on the implementation of the Covenant (Articles 41 and 42).\nPart 5 (Articles 46–47) clarifies that the Covenant shall not be interpreted as interfering with the operation of the United Nations or \"the inherent right of all peoples to enjoy and utilize fully and freely their natural wealth and resources\".\nPart 6 (Articles 48–53) governs ratification, entry into force, and amendment of the Covenant.\n\n\n=== Rights to physical integrity ===\n\nArticle 6 of the Covenant recognises the individual's \"inherent right to life\" and requires it to be protected by law. It is a \"supreme right\" from which no derogation can be permitted, and must be interpreted widely. It therefore requires parties to take positive measures to reduce infant mortality and increase life expectancy, as well as forbidding arbitrary killings by security forces.\nWhile Article 6 does not prohibit the death penalty, it restricts its application to the \"most serious crimes\" and forbids it to be used on children and pregnant women or in a manner contrary to the Convention on the Prevention and Punishment of the Crime of Genocide. The UN Human Rights Committee interprets the Article as \"strongly suggest[ing] that abolition is desirable\", and regards any progress towards abolition of the death penalty as advancing this right. The Second Optional Protocol commits its signatories to the abolition of the death penalty within their borders.\nArticle 7 prohibits torture, cruel, inhuman or degrading punishment and non-consensual medical or scientific experimentation. As with Article 6, it cannot be derogated from under any circumstances. The article is now interpreted to impose similar obligations to those required by the United Nations Convention Against Torture, including not just prohibition of torture, but active measures to prevent its use and a prohibition on refoulement. In response to Nazi human experimentation during WW2 this article explicitly includes a prohibition on medical and scientific experimentation without consent.\nArticle 8 prohibits slavery and enforced servitude in all situations. The article also prohibits forced labour, with exceptions for criminal punishment, military service and civil obligations.\n\n\n=== Liberty and security of person ===\n\nArticle 9 recognises the rights to liberty and security of the person. It prohibits arbitrary arrest and detention, requires any deprivation of liberty to be according to law, and obliges parties to allow those deprived of their liberty to challenge their imprisonment through the courts. These provisions apply not just to those imprisoned as part of the criminal process, but also to those detained due to mental illness, drug addiction, or for educational or immigration purposes.\nArticles 9.3 and 9.4 impose procedural safeguards around arrest, requiring anyone arrested to be promptly informed of the charges against them, and to be brought promptly before a judge. It also restricts the use of pre-trial detention, requiring that it not be 'the general rule'.\nArticle 10 requires anyone deprived of liberty to be treated with dignity and humanity. This applies not just to prisoners, but also to those detained for immigration purposes or psychiatric care. The right complements the Article 7 prohibition on torture and cruel, inhuman or degrading treatment. The article also imposes specific obligations around criminal justice, requiring prisoners in pretrial detention to be separated from convicted prisoners, and children to be separated from adults. It requires prisons to be focused on reform and rehabilitation rather than punishment.\nArticle 11 prohibits the use of imprisonment as a punishment for breach of contract.\n\n\n=== Procedural fairness and rights of the accused ===\n\nArticle 14 recognizes and protects a right to justice and a fair trial.  Article 14.1 establishes the ground rules: everyone must be equal before the courts, and any hearing must take place in open court before a competent, independent and impartial tribunal, with any judgment or ruling made public. Closed hearings are only permitted for reasons of privacy, justice, or national security, and judgments may only be suppressed in divorce cases or to protect the interests of children. These obligations apply to both criminal and civil hearings, and to all courts and tribunals. Article 14.3 mandates that litigants must be informed promptly and in detail in a language which they understand.\nThe rest of the article imposes specific and detailed obligations around the process of criminal trials in order to protect the rights of the accused and the right to a fair trial. It establishes the presumption of innocence and forbids double jeopardy. It requires that those convicted of a crime be allowed to appeal to a higher tribunal, and requires victims of a miscarriage of justice to be compensated. It establishes rights to a speedy trial, to counsel, against self-incrimination, and for the accused to be present and call and examine witnesses (cf. the Confrontation Clause of the US constitution).\nArticle 15 prohibits prosecutions under ex post facto law and the imposition of retrospective criminal penalties, and requires the imposition of the lesser penalty where criminal sentences have changed between the offence and conviction. One exception is criminal proceedings held for violations of peremptory norms (jus cogens) under customary international law, such as genocide, slavery, torture, and wars of aggression.\nArticle 16 requires states to recognize everyone as a person before the law.\n\n\n=== Individual liberties ===\n\nArticle 12 guarantees freedom of movement, including the right of persons to choose their residence, to leave and return to a country. These rights apply to legal aliens as well as citizens of a state, and can be restricted only where necessary to protect national security, public order or health, and the rights and freedoms of others. The article also recognises a right of people to enter their own country: the right of return. The Human Rights Committee interprets this right broadly as applying not just to citizens, but also to those stripped of or denied their nationality. They also regard it as near-absolute; \"there are few, if any, circumstances in which deprivation of the right to enter one's own country could be reasonable\".\nArticle 13 forbids the arbitrary expulsion of resident aliens and requires such decisions to be able to be appealed and reviewed.\nArticle 17 mandates the right of privacy. This provision, specifically article 17(1), protects private adult consensual sexual activity, thereby nullifying prohibitions on homosexual behaviour; however, the wording of this covenant's marriage right (Article 23) excludes the extrapolation of a same-sex marriage right from this provision. Article 17 also protects people against unlawful attacks to their honor and reputation. Article 17 (2) grants the protection of the law against such attacks.\nArticle 18 mandates freedom of religion or belief.\nArticle 19 mandates freedom of expression.\nArticle 20 mandates sanctions against inciting war and hatred.\nArticle 21 mandates freedom of assembly and 22 mandates freedom of association. These provisions guarantee the right to freedom of association, the right to trade unions, and also defines the International Labour Organization.\nArticle 23 mandates the right of marriage. The wording of this provision neither requires nor prohibits same-sex marriage.\nArticle 24 mandates special protection, the right to a name, and the right to a nationality for every child.\nArticle 27 mandates the rights of ethnic, religious and linguistic minorities to enjoy their own culture, to profess their own religion, and to use their own language.\n\n\n=== Political rights ===\nArticles 2 and 3 provide an accessory non-discrimination principle: accessory in the way that it cannot be used independently and can only be relied upon in relation to another right protected by the ICCPR.\nIn contrast, Article 26 contains a revolutionary norm by providing an autonomous equality principle which is not dependent upon another right under the convention being infringed. This has the effect of widening the scope of the non-discrimination principle beyond the scope of ICCPR.\n\n\n== Optional protocols ==\nThere are two Optional Protocols to the Covenant. The First Optional Protocol establishes an individual complaints mechanism, allowing individuals to complain to the Human Rights Committee about violations of the Covenant. This has led to the creation of a complex jurisprudence on the interpretation and implementation of the Covenant.  As of December 2025, the First Optional Protocol has 116 parties.\nThe Second Optional Protocol abolishes the death penalty; however, countries were permitted to make a reservation allowing for use of death penalty for the most serious crimes of a military nature, committed during wartime. As of December 2025, the Second Optional Protocol had 92 parties.\n\n\n== Reservations ==\n\nA number of parties have made reservations and interpretative declarations to their application of the Covenant.\nArgentina will apply the fair trial rights guaranteed in its constitution to the prosecution of those accused of violating the general law of nations.\nAustralia reserves the right to progressively implement the prison standards of Article 10, to compensate for miscarriages of justice by administrative means rather than through the courts, and interprets the prohibition on racial incitement as being subject to the freedoms of expression, association and assembly. It also declares that its implementation will be effected at each level of its federal system.\nAustria reserves the right to continue to exile members of the House of Habsburg, and limits the rights of the accused and the right to a fair trial to those already existing in its legal system.\nThe Bahamas, due to problems with implementation, reserves the right not to compensate for miscarriages of justice.\nBahrain interprets Articles 3 (no sexual discrimination), 18 (freedom of religion) and 23 (family rights) within the context of Islamic Sharia law.\nBangladesh reserves the right to try people in absentia where they are fugitives from justice and declares that resource constraints mean that it cannot necessarily segregate prisons or provide counsel for accused persons.\nBarbados reserves the right not to provide free counsel for accused persons due to resource constraints.\nBelgium interprets the freedoms of speech, assembly and association in a manner consistent with the European Convention on Human Rights. It does not consider itself obliged to ban war propaganda as required by Article 20, and interprets that article in light of the freedom of expression in the UDHR.\nBelize reserves the right not to compensate for miscarriages of justice, due to problems with implementation, and does not plan to provide free legal counsel for the same reasons as above. It also refuses to ensure the right to free travel at any time, due to a law requiring those travelling abroad to provide tax clearance certificates.\nThe People's Republic of the Congo (a predecessor state of the current Republic of the Congo) declared that as per the Congolese Code of Civil, Commercial, Administrative and Financial Procedure, in matters of private law, decisions or orders emanating from conciliation proceedings may be enforced through imprisonment for debt.\nDenmark reserves the right to exclude the press and the public from trials as per its own laws. Reservation is further made to Article 20, paragraph 1. This reservation is in accordance with the vote cast by Denmark in the XVI General Assembly of the United Nations in 1961 when the Danish Delegation, referring to the preceding article concerning freedom of expression, voted against the prohibition against propaganda for war.\nThe Gambia, as per its constitution, will provide free legal assistance for accused persons charged with capital offences only.\nPakistan has made several reservations to the articles in the convention;  \"the provisions of Articles 3, 6, 7, 18 and 19 shall be so applied to the extent that they are not repugnant to the Provisions of the Constitution of Pakistan and the Sharia laws\", \"the provisions of Article 12 shall be so applied as to be in conformity with the Provisions of the Constitution of Pakistan\", \"With respect to Article 13, the Government of the Islamic Republic of Pakistan reserves its right to apply its law relating to foreigners\", \"the provisions of Article 25 shall be so applied to the extent that they are not repugnant to the Provisions of the Constitution of Pakistan\", and the Government of the Islamic Republic of Pakistan \"does not recognize the competence of the Committee provided for in Article 40 of the Covenant\".\nThe United States has made reservations that none of the articles should restrict the right of free speech and association; that the US government may impose capital punishment on any person other than a pregnant woman, including persons below the age of 18 (though it does not mention that such executions have been found unconstitutional); that \"cruel, inhuman and degrading treatment or punishment\" refers to those treatments or punishments prohibited by one or more of the fifth, eighth, and fourteenth amendments to the US Constitution; that the third clause of Paragraph 1, Article 15 will not apply; and that, notwithstanding paragraphs 2(b) and 3 of Article 10 and paragraph 4 of Article 14, the US government may treat juveniles as adults, and accept volunteers to the military prior to the age of 18. The United States also submitted five \"understandings\", and four \"declarations\".\n\n\n== Implementation and effects ==\nThe International Covenant on Civil and Political Rights has 175 states parties, 74 by signature and ratification, and the remainder by accession or succession. Another six states have signed but have yet to ratify the treaty.\nAccording to a 2013 study, the ICCPR has significantly improved human rights practices on matters where evidence-production costs and standards of proof are low, but has had a limited impact for issue areas where legally admissible evidence is costly to produce and standards of proof are high. This means that the ICCPR has \"significantly improved governments' respect for the freedoms of speech, association, assembly, and religion\" but has had insignificant effects on respect to personal integrity rights.\n\n\n=== Australia ===\nThe Covenant is not directly enforceable in Australia, but its provisions support a number of domestic laws, which confer enforceable rights on individuals. For example, Article 17 of the convention has been implemented by the Australian Privacy Act 1988. Likewise, the Covenant's equality and anti-discrimination provisions support the federal  Disability Discrimination Act 1992. Finally, the Covenant is one of the major sources of 'human rights' listed in the Human Rights (Parliamentary Scrutiny) Act 2011. This law requires most new legislation and administrative instruments (such as delegated/subordinate legislation) to be tabled in parliament with a statement outlining the proposed law's compatibility with the listed human rights A Joint Committee on Human Rights scrutinises all new legislation and statements of compatibility. The findings of the Joint Committee are not legally binding.\nLegislation also establishes the Australian Human Rights Commission which allows the Australian Human Rights Commission (AHRC) to examine enacted legislation (to suggest remedial enactments), its administration (to suggest avoidance of practices) and general compliance with the covenant which is scheduled to the AHRC legislation.\nIn Victoria and the Australian Capital Territory, the convention can be used by a plaintiff or defendant who invokes those jurisdiction's human rights charters. While the Convention cannot be used to overturn a Victorian or ACT law, a Court can issue a 'declaration of incompatibility' that requires the relevant Attorney-General to respond in Parliament within a set time period. Courts in Victoria and the ACT are also directed by the legislation to interpret the law in a way to give effect to a human right, and new legislation and subordinate legislation must be accompanied by a statement of compatibility. Efforts to implement a similar Charter at the national level have been frustrated and Australia's Constitution may prevent conferring the 'declaration' power on federal judges.\n\n\n=== Ireland ===\nIreland's use of Special Criminal Courts where juries are replaced by judges and other special procedures apply has been found to not violate the treaty: \"In the Committee's view, trial before courts other than the ordinary courts is not necessarily, per se, a violation of the entitlement to a fair hearing and the facts of the present case do not show that there has been such a violation.\"\n\n\n=== New Zealand ===\nNew Zealand took measures to give effect to many of the rights contained within it by passing the New Zealand Bill of Rights Act in 1990, and formally incorporated the status of protected person into law through the passing of the Immigration Act 2009.\n\n\n=== Sri Lanka ===\nSri Lankan author Shakthika Sathkumara was arrested on 1 April 2019 for inciting religious violence, following a publication of a short story about homosexuality and child abuse at a Buddhist temple in Sri Lanka. The author had been adjudged the best Sinhala language short story writer in Sri Lanka's National Youth Literary Festivals of 2010 and 2014, and was twice the recipient of the north western provincial state literary award. A group of Buddhist monks had stormed the author's workplace demanding punitive action against him after the story first appeared on Facebook; the ICCPR prohibits \"advocacy of national, racial or religious hatred that constitutes incitement to discrimination, hostility or violence\". Human rights organizations Civicus and the Asian Human Rights Commission (AHRC) have asserted that the charges are spurious and a clear violation of the author's right to freedom of expression. He was released without charge after 127 days.\n\n\n=== United States ===\n\n\n==== Reservations, understandings, and declarations ====\nThe United States Senate ratified the ICCPR in 1992, with five reservations, five understandings, and four declarations. Some have noted that with so many reservations, its implementation has little domestic effect, although it has been argued that the reason behind the Senate reservations is that Article 20(2) (regarding hate speech) of the ICCPR may be unconstitutional according to Supreme Court precedent. Included in the Senate's ratification was the declaration that \"the provisions of Article 1 through 27 of the Covenant are not self-executing\", and a Senate Executive Report stated that the declaration was meant to \"clarify that the Covenant will not create a private cause of action in U.S. Courts\".\nWhere a treaty or covenant is not self-executing, and where Congress has not acted to implement the agreement with legislation, no private right of action within the US judicial system is created by ratification. However, a reservation that is \"incompatible with the object and purpose\" of a treaty is void as a matter of the Vienna Convention on the Law of Treaties and international law, and there is question as to whether the non-self-execution declaration is even constitutional under the Supremacy Clause (Prof. Louis Henkin argues that it is not). Prof. Jordan Paust criticizes the United States' ratification subject to the non-self-execution declaration as being an abuse of the treaty.\n\n\n== Parties to the Covenant ==\nThere are a total of 175 parties to the International Covenant on Civil and Political Rights.\n\n\n== States not party to the Covenant ==\nMost states in the world are parties to the ICCPR. As of 2025, the following 23 states have not become party to it, of which six states have signed the Covenant but not ratified it.\n\n\n=== Signatories that have signed and not ratified ===\n\n\n=== States which are neither signatories nor parties ===\n Bhutan\n Brunei\n Kiribati\n Malaysia\n Micronesia\n Myanmar\n Saint Kitts and Nevis\n Saudi Arabia\n Singapore\n Solomon Islands\n Tonga\n Tuvalu\n United Arab Emirates\n\n\n=== Nonmembers of the UN ===\n Cook Islands\n Niue\n Taiwan\n Vatican City (through the Holy See)\n\n\n== See also ==\n\nUnited Nations Human Rights Committee\nUnited Nations Human Rights Council\nUnited Nations list of non-self-governing territories\nUnited Nations General Assembly Resolution 66 (I)\nUnited Nations General Assembly Resolution 1514 (XV)\nUnited Nations General Assembly Resolution 1541 (XV)\nUnited Nations General Assembly Resolution 1654 (XVI)\n\n\n== Notes ==\n\n\n== References ==\n\n\n== External links ==\nText of the Covenant\nList of signatories and parties\narticle 2 Bimonthly publication highlighting article 2 of the ICCPR\nIntroductory note by Christian Tomuschat, procedural history note and audiovisual material on the International Covenant on Civil and Political Rights in the Historic Archives of the United Nations Audiovisual Library of International Law\nLecture by Ruth Wedgwood entitled The Work of the United Nations Human Rights Committee: Enforcing the International Covenant on Civil and Political Rights in the Lecture Series of the United Nations Audiovisual Library of International Law\nChristopher N.J. Roberts: William H. Fitzpatrick's Editorials on Human Rights (1949), published by Arbeitskreis Menschenrechte im 20. Jahrhundert, published at \"Quellen zur Geschichte der Menschenrechte\"",
+     "revisions": [
+      {
+       "revid": 1384951308,
+       "parentid": 1384883125,
+       "timestamp": "2026-11-11T00:29:00Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-22T23:49:29Z",
+     "lastrevid": 1384951308,
+     "length": 75267,
+     "fullurl": "https://en.wikipedia.org/wiki/International_Covenant_on_Civil_and_Political_Rights",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=International_Covenant_on_Civil_and_Political_Rights&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/International_Covenant_on_Civil_and_Political_Rights"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=98677&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 98677,
+       "ns": 0,
+       "title": "International Covenant on Civil and Political Rights",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:Ambox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:As of"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite Legislation AU"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite journal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Afghanistan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Albania"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Algeria"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Andorra"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Angola"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Antigua and Barbuda"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Argentina"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Armenia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Australia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Austria"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Azerbaijan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Bahamas"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Bahrain"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Bangladesh"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Barbados"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Belarus"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Belgium"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Belize"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Benin"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Bhutan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Bolivia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Bosnia and Herzegovina"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Botswana"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Brazil"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Brunei"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Bulgaria"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Burkina Faso"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Burundi"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Cambodia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Cameroon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Canada"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Cape Verde"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Central African Republic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Chad"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Chile"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data China"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Colombia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Comoros"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Cook Islands"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Costa Rica"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Croatia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Cuba"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Cyprus"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Czech Republic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Czechoslovakia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Democratic Republic of the Congo"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Denmark"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Djibouti"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Dominica"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Dominican Republic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data East Germany"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Ecuador"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Egypt"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data El Salvador"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Equatorial Guinea"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Eritrea"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Estonia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Eswatini"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Ethiopia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Federated States of Micronesia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Fiji"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Finland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data France"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Gabon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Gambia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Gambia, The"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Georgia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Georgia (country)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Germany"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Ghana"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Greece"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Grenada"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Guatemala"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Guinea"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Guinea-Bissau"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Guyana"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Haiti"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Honduras"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Hungary"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Iceland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data India"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Indonesia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Iran"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Iraq"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Ireland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Israel"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Italy"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Ivory Coast"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Jamaica"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Japan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Jordan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Kazakhstan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Kenya"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Kingdom of the Netherlands"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Kiribati"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Kuwait"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Kyrgyzstan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Laos"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Latvia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Lebanon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Lesotho"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Liberia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Libya"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Liechtenstein"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Lithuania"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Luxembourg"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Madagascar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Malawi"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Malaysia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Maldives"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Mali"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Malta"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Marshall Islands"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Mauritania"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Mauritius"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Mexico"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Moldova"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Monaco"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Mongolia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Montenegro"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Morocco"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Mozambique"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Myanmar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Namibia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Nauru"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Nepal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data New Zealand"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Nicaragua"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Niger"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Nigeria"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Niue"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data North Korea"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data North Macedonia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Norway"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Oman"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Pakistan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Palau"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Palestine"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Panama"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Papua New Guinea"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Paraguay"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Peru"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Philippines"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Poland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Portugal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Qatar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Republic of the Congo"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Romania"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Russia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Rwanda"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Saint Kitts and Nevis"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Saint Lucia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Saint Vincent and the Grenadines"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Samoa"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data San Marino"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Saudi Arabia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Senegal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Serbia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Serbia and Montenegro"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Seychelles"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Sierra Leone"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Singapore"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Slovakia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Slovenia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Solomon Islands"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Somalia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data South Africa"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data South Korea"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data South Sudan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Spain"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Sri Lanka"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Sudan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Suriname"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Sweden"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Switzerland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Syria"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data São Tomé and Príncipe"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Taiwan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Tajikistan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Tanzania"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Thailand"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Timor-Leste"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Togo"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Tonga"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Trinidad and Tobago"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Tunisia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Turkey"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Turkmenistan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Tuvalu"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Uganda"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Ukraine"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data United Arab Emirates"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data United Kingdom"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data United States"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Uruguay"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Uzbekistan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Vanuatu"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Vatican City"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Venezuela"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Vietnam"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Yemen"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Yugoslavia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Zambia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Zimbabwe"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DMCA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Date table sorting"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category (articles)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dts"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Efn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Efn-ua"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Expand section"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FULLROOTPAGENAME"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag/core"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Greater color contrast ratio"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Infobox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Infobox Treaty"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Infobox treaty"
+        },
+        {
+         "ns": 10,
+         "title": "Template:International human rights instruments"
+        },
+        {
+         "ns": 10,
+         "title": "Template:International human rights legal instruments"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Legend"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Legend/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Longitem"
+        },
+        {
+         "ns": 10,
+         "title": "Template:MONTHNAME"
+        },
+        {
+         "ns": 10,
+         "title": "Template:MONTHNUMBER"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox with collapsible groups"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Normalwraplink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Notelist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Nowrap"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ns has subpages"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Protected page maintenance message"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sidebar with collapsible lists"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sort"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Template other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:United Nations"
+        },
+        {
+         "ns": 10,
+         "title": "Template:United Nations series"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Use dmy dates"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Webarchive"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikicite"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wraplink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

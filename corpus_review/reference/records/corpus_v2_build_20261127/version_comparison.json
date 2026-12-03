@@ -1,0 +1,92 @@
+{
+ "v1": {
+  "chunks": 27930,
+  "docs": 299,
+  "by_domain": {
+   "Business/Accounting": [
+    61,
+    4184
+   ],
+   "History/Anthropology": [
+    77,
+    8604
+   ],
+   "Law": [
+    57,
+    5147
+   ],
+   "Philosophy": [
+    48,
+    4163
+   ],
+   "Psychology": [
+    56,
+    5832
+   ]
+  },
+  "wiki_vs_file_chunks": {
+   "file": 11628,
+   "wiki": 16302
+  }
+ },
+ "v2-a": {
+  "chunks": 34223,
+  "docs": 337,
+  "by_domain": {
+   "Business/Accounting": [
+    62,
+    4769
+   ],
+   "History/Anthropology": [
+    108,
+    11742
+   ],
+   "Law": [
+    60,
+    5205
+   ],
+   "Philosophy": [
+    49,
+    4634
+   ],
+   "Psychology": [
+    58,
+    7873
+   ]
+  },
+  "wiki_vs_file_chunks": {
+   "file": 17921,
+   "wiki": 16302
+  }
+ },
+ "v2-b": {
+  "chunks": 49927,
+  "docs": 339,
+  "by_domain": {
+   "Business/Accounting": [
+    62,
+    4769
+   ],
+   "History/Anthropology": [
+    108,
+    11742
+   ],
+   "Law": [
+    62,
+    20909
+   ],
+   "Philosophy": [
+    49,
+    4634
+   ],
+   "Psychology": [
+    58,
+    7873
+   ]
+  },
+  "wiki_vs_file_chunks": {
+   "file": 33625,
+   "wiki": 16302
+  }
+ }
+}

@@ -1,0 +1,404 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Monism",
+ "retrieved_at": "2026-11-24T10:22:56+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 19325,
+     "ns": 0,
+     "title": "Monism",
+     "extract": "Monism attributes oneness or singleness (Greek: μόνος) to a concept, such as existence. Primarily used in philosophy, the term sometimes overlaps with nondualism. Various kinds of monism can be distinguished:\n\nPriority monism states that all existing things go back to a source that is distinct from them; e.g., in Neoplatonism everything is derived from the One. In this view, only the One is ontologically fundamental or prior to everything else.\nExistence monism posits that, strictly speaking, there exists only a single thing, the universe, which can only be artificially and arbitrarily divided into many things.\nSubstance monism asserts that a variety of existing things can be explained in terms of a single reality or substance. Substance monism posits that only one kind of substance exists, although many things may be made up of this substance, e.g., matter or mind.\nDual-aspect monism is the view that the mental and the physical are two aspects of, or perspectives on, the same substance.\nNeutral monism believes the fundamental nature of reality to be neither mental nor physical; in other words it is \"neutral\".\nPolitical monism is sometimes used to describe political concepts, such as unitarianism, based on certain principles like ethnicity or identity.\n\n\n== Definitions ==\nThere are two sorts of definitions for monism:\n\nThe wide definition: a philosophy is monistic if it postulates unity of the origin of all things; all existing things return to a source that is distinct from them.\nThe restricted definition: this requires not only unity of origin but also unity of substance and essence.\nAlthough the term monism is derived from Western philosophy to typify positions in the mind–body problem, it has also been used to typify religious traditions. In modern Hinduism, the term \"absolute monism\" has been applied to Advaita Vedanta, though Philip Renard points out that this may be a Western interpretation, bypassing the intuitive understanding of a nondual reality. It is more generally categorized by scholars as a form of absolute nondualism.\n\n\n== History ==\nMaterial monism can be traced back to the pre-Socratic philosophers who sought to understand the arche or basic principle of the universe in terms of different material causes. These included Thales, who argued that the basis of everything was water, Anaximenes, who claimed it was air, and Heraclitus, who believed it to be fire. Later, Parmenides described the world as \"One\", which could not change in any way. Zeno of Elea defended this view of everything being a single entity through his paradoxes, which aim to show the existence of time, motion and space to be illusionary.\nBaruch Spinoza argued that 'God or Nature' (Deus sive Natura) is the only substance of the universe, which can be referred to as either 'God' or 'Nature' (the two being interchangeable). This is because God/Nature has all the possible attributes and no two substances can share an attribute, which means there can be no other substances than God/Nature.\nMonism has been discussed thoroughly in Indian philosophy and Vedanta throughout their history starting as early as the Rig Veda. The term monism was introduced in the 18th century by Christian von Wolff in his work Logic (1728), to designate types of philosophical thought in which the attempt was made to eliminate the dichotomy of body and mind and explain all phenomena by one unifying principle, or as manifestations of a single substance.\nThe mind–body problem in philosophy examines the relationship between mind and matter, and in particular the relationship between consciousness and the brain. The problem was addressed by René Descartes in the 17th century, resulting in Cartesian dualism, and by pre-Aristotelian philosophers, in Avicennian philosophy, and in earlier Asian and more specifically Indian traditions.\nMonism was later also applied to the theory of absolute identity set forth by Hegel and Schelling. Thereafter the term was more broadly used for any theory postulating a unifying principle. The opponent thesis of dualism also was broadened, to include pluralism. According to Urmson, as a result of this extended use, the term is \"systematically ambiguous\".\nAccording to Jonathan Schaffer, monism lost popularity due to the emergence of analytic philosophy in the early twentieth century, which revolted against the neo-Hegelians. Rudolf Carnap and A. J. Ayer, who were strong proponents of positivism, \"ridiculed the whole question as incoherent mysticism\".\nThe mind–body problem has reemerged in social psychology and related fields, with the interest in mind–body interaction and the rejection of Cartesian mind–body dualism in the identity thesis, a modern form of monism. Monism is also still relevant to the philosophy of mind, where various positions are defended.\n\n\n== Types ==\n\nDifferent types of monism include:\n\nSubstance monism, \"the view that the apparent plurality of substances is due to different states or appearances of a single substance\"\nAttributive monism, \"the view that whatever the number of substances, they are of a single ultimate kind\"\nEpistemological monism, where \"ultimately, everything that can be thought, observed and engaged, shares one conceptual system of interaction, however complex.\"\nPartial monism, \"within a given realm of being (however many there may be) there is only one substance\"\nExistence monism, \"the view that there is only one concrete object token (The One, \"Τὸ Ἕν\" or the Monad)\"\nPriority monism, \"the whole is prior to its parts\" or \"the world has parts, but the parts are dependent fragments of an integrated whole\"\nProperty monism, \"the view that all properties are of a single type (e.g., only physical properties exist)\"\nGenus monism, \"the doctrine that there is a highest category; e.g., being\"\nViews contrasting with monism are:\n\nMetaphysical dualism, which asserts that there are two ultimately irreconcilable substances or realities such as Good and Evil, for example, Gnosticism and Manichaeism.\nMetaphysical pluralism, which asserts three or more fundamental substances or realities.\nMetaphysical nihilism, negates any of the above categories (substances, properties, concrete objects, etc.).\nMonism in modern philosophy of mind can be divided into three broad categories:\n\nIdealist, mentalistic monism, which holds that only mind or spirit exists.\nNeutral monism, which holds that one sort of thing fundamentally exists, to which both the mental and the physical can be reduced\nMaterial monism (also called Physicalism and materialism), which holds that the material world is primary, and consciousness arises through the interaction with the material world\nEliminative materialism, according to which everything is physical and mental things do not exist\nReductive physicalism, according to which mental things do exist and are a kind of physical thing\nCertain positions do not fit easily into the above categories, such as functionalism, anomalous monism, and reflexive monism. Moreover, they do not define the meaning of \"real\".\n\n\n== Monistic philosophers ==\n\n\n=== Pre-Socratic ===\nWhile the lack of information makes it difficult in some cases to be sure of the details, the following pre-Socratic philosophers thought in monistic terms:\n\nThales: Water\nAnaximander: Apeiron (meaning 'the undefined infinite'). Reality is some, one thing, but we cannot know what.\nAnaximenes of Miletus: Air\nHeraclitus: Change, symbolized by fire (in that everything is in constant flux).\nParmenides: Being or Reality is an unmoving perfect sphere, unchanging, undivided.\n\n\n=== Post-Socrates ===\nNeopythagorians such as Apollonius of Tyana centered their cosmologies on the Monad or One.\nStoics taught that there is only one substance, identified as God.\nMiddle Platonism under such works as those by Numenius taught that the Universe emanates from the Monad or One.\nNeoplatonism is monistic. Plotinus taught that there was an ineffable transcendent god, 'The One', of which subsequent realities were emanations. From The One emanates the Divine Mind (Nous), the Cosmic Soul (Psyche), and the World (Cosmos).\n\n\n=== Modern ===\n\n\n== Monistic neuroscientists ==\nGyörgy Buzsáki\nFrancis Crick\nKarl Friston\nEric Kandel\nMark Solms\nRodolfo Llinas\nIvan Pavlov\nRoger Sperry\n\n\n== Religion ==\n\n\n=== Pantheism ===\n\nPantheism is the belief that everything composes an all-encompassing, immanent God, or that the universe (or nature) is identical with divinity. Pantheists thus do or do not believe in a personal or anthropomorphic god, but believe that interpretations of the term differ.\nPantheism was popularized in the modern era as both a theology and philosophy based on the work of the 17th-century philosopher Baruch Spinoza, whose Ethics was an answer to Descartes' famous dualist theory that the body and spirit are separate. Spinoza held that the two are the same, and this monism is a fundamental quality of his philosophy. He was described as a \"God-intoxicated man,\" and used the word God to describe the unity of all substance. Although the term pantheism was not coined until after his death, Spinoza is regarded as its most celebrated advocate.\nH. P. Owen claimed that\n\nPantheists are \"monists\" ... they believe that there is only one Being, and that all other forms of reality are either modes (or appearances) of it or identical with it.\nPantheism is closely related to monism, as pantheists also believe that all of reality is one substance, called the Universe, God, or Nature. Panentheism, a slightly different concept, is explained below in the next section. Some of the most famous pantheists are the Stoics, Giordano Bruno and Spinoza.\n\n\n=== Panentheism ===\n\nPanentheism (from Greek πᾶν (pân) \"all\"; ἐν (en) \"in\"; and θεός (theós) \"God\"; \"all-in-God\") is a belief system that posits that the divine (be it a monotheistic God, polytheistic gods, or an eternal cosmic animating force) interpenetrates every part of nature, but is not one with nature. Panentheism differentiates itself from pantheism, which holds that the divine is synonymous with the universe.\nIn panentheism, there are two types of substance: \"pan,\" the universe, and God. The universe and the divine are not ontologically equivalent. God is viewed as the eternal animating force within the universe. In some forms of panentheism, the cosmos exists within God, who in turn \"transcends\", \"pervades\" or is \"in\" the cosmos.\nWhile pantheism asserts that 'All is God', panentheism claims that God animates all of the universe, and also transcends the universe. In addition, some forms indicate that the universe is contained within God, as in the Judaic concept of Tzimtzum. Much Hindu thought is highly characterized by panentheism and pantheism.\nPaul Tillich has argued for such a concept within Christian theology, as has liberal biblical scholar Marcus Borg and mystical theologian Matthew Fox, an Episcopal priest.\n\n\n=== Pandeism ===\n\nPandeism or pan-deism (from Ancient Greek: πᾶν, romanized: pan, lit. 'all' and Latin: deus meaning \"god\" in the sense of deism) is a term describing beliefs coherently incorporating or mixing logically reconcilable elements of pantheism (that \"God\", or a metaphysically equivalent creator deity, is identical to Nature) and classical deism (that the creator-god who designed the universe no longer exists in a status where it can be reached, and can instead be confirmed only by reason). It is therefore, most particularly, the belief that the creator of the universe actually became the universe and thus ceased to exist as a separate entity.\nThrough this synergy, pandeism claims to answer primary objections to deism (why would God create and then not interact with the universe?) and to pantheism (how did the universe originate and what is its purpose?).\n\n\n=== Indian and East Asian religions ===\n\n\n==== Characteristics ====\nThe central problem in Asian (religious) philosophy is not the body-mind problem, but the search for an unchanging Real or Absolute beyond the world of appearances and changing phenomena, and the search for liberation from dukkha and the liberation from the cycle of rebirth. In Hinduism, substance-ontology prevails, seeing Brahman as the unchanging reality beyond the world of appearances. In Buddhism, process ontology is prevalent, seeing reality as empty of an unchanging essence.\nCharacteristic for various Asian philosophy, technology and religions is the discernment of levels of truth, an emphasis on intuitive-experiential understanding of the Absolute such as jnana, bodhi and jianxing: (Chinese; 見性), and the technology of yin and yang used within East Asian medicine with an emphasis on the integration of these levels of truth and its understanding.\n\n\n==== Hinduism ====\n\n\n===== Vedanta =====\n\nVedanta is the inquiry into and systematisation of the Vedas and Upanishads, to harmonise the various and contrasting ideas that can be found in those texts. Within Vedanta, different schools exist:\n\nVishishtadvaita, qualified monism, is from the school of Ramanuja;\nShuddhadvaita, in-essence monism, is the school of Vallabha;\nDvaitadvaita, differential monism, is a school founded by Nimbarka;\nAchintya Bheda Abheda, a school of Vedanta founded by Chaitanya Mahaprabhu representing the philosophy of inconceivable one-ness and difference. It can be understood as an integration of the strict dualist (dvaita) theology of Madhvacharya and the qualified monism (vishishtadvaita) of Ramanuja.\n\n\n===== Modern Hinduism =====\n\nThe colonisation of India by the British had a major impact on Hindu society. In response, leading Hindu intellectuals began studying Western culture and philosophy, integrating several Western notions into Hinduism. This modernised Hinduism, in turn, has gained popularity in the West.\nA major role was played in the 19th century by Swami Vivekananda in the revival of Hinduism, and the spread of Advaita Vedanta to the west via the Ramakrishna Mission. His interpretation of Advaita Vedanta has been called Neo-Vedanta. In Advaita, Shankara suggests meditation and Nirvikalpa Samadhi are means to gain knowledge of the already existing unity of Brahman and Atman, not the highest goal itself:\n\n[Y]oga is a meditative exercise of withdrawal from the particular and identification with the universal, leading to contemplation of oneself as the most universal, namely, Consciousness. This approach is different from the classical Yoga of complete thought suppression.\nVivekananda, according to Gavin Flood, was \"a figure of great importance in the development of a modern Hindu self-understanding and in formulating the West's view of Hinduism.\" Central to his philosophy is the idea that the divine exists in all beings, that all human beings can achieve union with this \"innate divinity\", and that seeing this divine as the essence of others will further love and social harmony. According to Vivekananda, there is an essential unity to Hinduism, which underlies the diversity of its many forms. According to Flood, Vivekananda's view of Hinduism is the most common among Hindus today. This monism, according to Flood, is at the foundation of earlier Upanishads, to theosophy in the later Vedanta tradition and in modern Neo-Hinduism.\n\n\n==== Buddhism ====\n\nAccording to the Pāli Canon, both pluralism (nānatta) and monism (ekatta) are speculative views. A Theravada commentary notes that the former is similar to or associated with nihilism (ucchēdavāda), and the latter is similar to or associated with eternalism (sassatavada).\n\n\n===== Levels of truth =====\nWithin Buddhism, a wide variety of philosophical and pedagogical models can be found. Various schools of Buddhism discern levels of truth:\n\nThe Two truths doctrine of the Madhyamaka\nThe Three Natures of the Yogacara\nEssence-Function, or Absolute-relative in Chinese and Korean Buddhism\nThe Trikaya-formule, consisting of\nThe Dharmakāya or Truth body which embodies the very principle of enlightenment and knows no limits or boundaries;\nThe Sambhogakāya or body of mutual enjoyment which is a body of bliss or clear light manifestation;\nThe Nirmāṇakāya or created body which manifests in time and space.\nThe Prajnaparamita-sutras and Madhyamaka emphasize the non-duality of form and emptiness: \"form is emptiness, emptiness is form\", as the Heart Sutra says. In Chinese Buddhism, this was understood to mean that ultimate reality is not a transcendental realm but is equal to the daily world of relative reality. This idea was well-situated for the existing Chinese culture, which emphasized the mundane world and society. But this does not tell how the absolute is present in the relative world:\n\nTo deny the duality of samsara and nirvana, as the Perfection of Wisdom does, or to demonstrate logically the error of dichotomizing conceptualization, as Nagarjuna does, is not to address the question of the relationship between samsara and nirvana -or, in more philosophical terms, between phenomenal and ultimate reality [...] What, then, is the relationship between these two realms?\nThis question is answered in such schemata as the Five Ranks of Tozan, the Oxherding Pictures, and Hakuin's Four ways of knowing.\nThe Lotus Sutra emphasizes the \"One Vehicle\" teaching that one who attains Supreme Awakening to the Wonderful Dharma sees that the phenomenal, emptiness, and the ultimate are non-dual, yet such Awakening cannot be expressed in words. For this reason, the Buddha employs innumerable skillful and expedient means depending on different people's capacity to embrace the teachings. \nThe Tiantai school articulated the concept of \"three thousand worlds in one thought moment\", which categorizes existence into ten worlds: hell dwellers, hungry ghosts, beasts, asuras, humans, gods (devas), sravakas (voice hearers or disciples), pratyekabuddhas (solitary contemplatives or \"private buddhas\"), bodhisattvas and Buddhas. According to Zhiyi, each of these ten worlds mutually includes all of the others, resulting in 100 worlds. Each of these 100 worlds share the characteristics of the \"ten suchnesses\", taken from Chapter 2 of Kumarajiva's translation of the Lotus Sutra: suchness of the dharmas, the suchness of their marks, the suchness of their nature, the suchness of their substance, the suchness of their powers, the suchness of their functions, the suchness of their causes, the suchness of their conditions, the suchness of their effects, the suchness of their retributions, and the absolute identity of their beginning and end.  This multiplies the states of existence to 1000, which manifest in three spheres of existence: sentient beings, the environment in which they live, and the five skandhas: form, sensation, perception, mental activity, and consciousness. These 3000 worlds are all manifested in a single thought moment. Nichiren Buddhists take three thousand worlds in one thought moment to be the essence of the Buddha's teaching, based on the Buddha's revelation in Chapter 16 of the Lotus Sutra that the Buddha, the Sangha, and the Pure Land are eternally present in this world of endurance, and are not otherworldly or apart from it, hence nondual.   \n\n\n==== Sikhism ====\n\nSikhism aligns with the concept of Absolute Monism. Sikh philosophy advocates that only God is the ultimate reality. Forms, being subject to time, shall pass away. God's Reality alone is eternal and abiding. The thought is that Atma (soul) is born from, and a reflection of, ParamAtma (Supreme Soul), and \"will again merge into it\", in the words of the fifth guru of Sikhs, Guru Arjan, \"just as water merges back into the water.\"\nGod and Soul are fundamentally the same; identical in the same way as Fire and its sparks. \"Atam meh Ram, Ram meh Atam\" which means \"The Ultimate Eternal reality resides in the Soul and the Soul is contained in Him\". As from one stream, millions of waves arise and yet the waves, made of water, again become water; in the same way all souls have sprung from the Universal Being and would blend again into it.\n\n\n=== Abrahamic faiths ===\n\n\n==== Judaism ====\n\nJewish thought considers God as separate from all physical, created things and as existing outside of time.\nAccording to Maimonides, God is an incorporeal being that caused all other existence; to admit corporeality to God is tantamount to admitting complexity to God, which is a contradiction to God as the first cause and constitutes heresy. While Hasidic mystics considered the existence of the physical world a contradiction to God's simpleness, Maimonides saw no contradiction.\nAccording to Hasidic thought (particularly as propounded by the 18th century, early 19th-century founder of Chabad, Shneur Zalman of Liadi), God is held to be immanent within creation for two interrelated reasons:\n\nA very strong Jewish belief is that \"[t]he Divine life-force which brings [the universe] into existence must constantly be present ... were this life-force to forsake [the universe] for even one brief moment, it would revert to a state of utter nothingness, as before the creation ...\"\nSimultaneously, Judaism holds as axiomatic that God is an absolute unity, and that he is perfectly simple; thus, if his sustaining power is within nature, then his essence is also within nature.{{}}\n\n\n==== Christianity ====\n\n\n===== Creator–creature distinction =====\nChristians maintain that God created the universe ex nihilo and not from his own substance, so that the creator is not to be confused with creation, but rather transcends it. There is a movement of \"Christian Panentheism\".\n\n\n===== Rejection of radical dualism =====\nIn On Free Choice of the Will, Augustine argued, in the context of the problem of evil, that evil is not the opposite of good, but rather merely the absence of good, something that does not have existence in itself. Likewise, C. S. Lewis described evil as a \"parasite\" in Mere Christianity, as he viewed evil as something that cannot exist without good to provide it with existence. Lewis went on to argue against dualism from the basis of moral absolutism, and rejected the dualistic notion that God and Satan are opposites, arguing instead that God has no equal, hence no opposite. Lewis rather viewed Satan as the opposite of Michael the Archangel. As a result, Lewis instead argued for a more limited form of dualism. Other theologians, such as Greg Boyd, have argued in more depth that the Biblical authors held a \"limited dualism\", meaning that God and Satan do engage in real battle, but only due to free will given by God, for the duration that God allows.\n\n\n===== Mormonism =====\n\nLatter Day Saint theology also expresses a form of dual-aspect monism via materialism and eternalism, claiming that creation was ex materia (as opposed to ex nihilo in conventional Christianity), as expressed by Parley Pratt and echoed in view by the movement's founder Joseph Smith, making no distinction between the spiritual and the material, these being not just similarly eternal, but ultimately two manifestations of the same reality or substance.\nParley Pratt implies a vitalism paired with evolutionary adaptation, noting, \"these eternal, self-existing elements possess in themselves certain inherent properties or attributes, in a greater or less degree; or, in other words, they possess intelligence, adapted to their several spheres.\"\nParley Pratt's view is also similar to Gottfried Leibniz's monadology, which holds that \"reality consists of mind atoms that are living centers of force.\"\nBrigham Young anticipates a proto-mentality of elementary particles with his vitalist view, \"there is life in all matter, throughout the vast extent of all the eternities; it is in the rock, the sand, the dust, in water, air, the gases, and in short, in every description and organization of matter; whether it be solid, liquid, or gaseous, particle operating with particle.\"\nThe LDS conception of matter is \"essentially dynamic rather than static, if indeed it is not a kind of living energy, and that it is subject at least to the rule of intelligence.\"\nJohn A. Widstoe held a similar, more vitalist view, that \"Life is nothing more than matter in motion; that, therefore, all matter possess a kind of life... Matter... [is] intelligence... hence everything in the universe is alive.\" However, Widstoe resisted outright affirming a belief in panpsychism.\n\n\n==== Islam ====\n\n\n===== Quran =====\nVincent Cornell argues that the Quran presents a monist image of God by describing reality as a unified whole, with God as a single concept that encompasses all existing things.\nBut most argue that Abrahamic religious scriptures, especially the Quran, see creation and God as two separate existences. It explains that God has created everything and is under his control, but at the same time distinguishes creation as being dependent on the existence of God.\n\n\n===== Sufism =====\n\nSome Sufi mystics advocate monism. One of the most notable was the 13th-century Persian poet Rumi (1207–1273), who, in his didactic poem Masnavi, espoused monism. Rumi says in the Masnavi,\n\nIn the shop for Unity (wahdat); anything that you see there except the One is an idol.\nOther Sufi mystics however, such as Ahmad Sirhindi, upheld dualistic Monotheism (the separation of God and the Universe).\nThe most influential of the Islamic monists was the Sufi philosopher Ibn Arabi (1165–1240). He developed the concept of 'unity of being' (Arabic: waḥdat al-wujūd), which some argue is a monistic philosophy. Born in al-Andalus, he made an enormous impact on the Muslim world, where he was crowned \"the great Master\". In the centuries following his death, his ideas became increasingly controversial. Ahmad Sirhindi criticised the monistic understanding of 'unity of being', advocating the dualistic-compatible 'unity of witness' (Arabic: wahdat ash-shuhud), maintaining separation of creator and creation. Later, Shah Waliullah Dehlawi reconciled the two ideas maintaining that their differences are semantic, arguing that the universal existence (which is different in creation to creator) and the divine essence are different and that the universal existence emanates (in a non-platonic sense) from the divine essence and that the relationship between them is similar to the relationship between the number four and a number being even.\n\n\n===== Shi'ism =====\n\nThe doctrine of waḥdat al-wujūd also enjoys considerable following in the rationalist philosophy of Twelver Shi'ism, with the most famous modern-day adherent being Ruhollah Khomeini.\n\n\n==== Baháʼí Faith ====\n\nAlthough the teachings of the Baháʼí Faith have a strong emphasis on social and ethical issues, there exist a number of foundational texts that have been described as mystical. Some of these include statements of a monist nature (e.g., The Seven Valleys and the Hidden Words). The differences between dualist and monist views are reconciled by the teaching that these opposing viewpoints are caused by differences in the observers themselves, not in that which is observed. This is not a 'higher truth/lower truth' position. God is unknowable. For man it is impossible to acquire any direct knowledge of God or the Absolute, because any knowledge that one has, is relative.\n\n\n== See also ==\nCosmic pluralism\nDialectical monism\nHenosis\nHolism\nIndefinite monism\nNeoplatonism\nMaterial monism\nMonadology\nMonistic idealism\nOntological pluralism\nPriority monism\nRealistic monism\nSikhism\nTaoism\nUnivocity of being\nWuji\n\n\n== Notes ==\n\n\n== References ==\n\n\n== Sources ==\n\n\n== Further reading ==\n\n\n== External links ==\n\nJonathan Schaeffer. \"Monism\". In Zalta, Edward N. (ed.). Stanford Encyclopedia of Philosophy. ISSN 1095-5054. OCLC 429049174.\nMonism at PhilPapers\nMonism at the Indiana Philosophy Ontology Project\nCatholic Encyclopedia – Monism\nHinduism's Online Lexicon – (search for Monism)\nThe Monist",
+     "revisions": [
+      {
+       "revid": 1386670924,
+       "parentid": 1384347316,
+       "timestamp": "2026-11-19T21:39:58Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-23T20:38:05Z",
+     "lastrevid": 1386670924,
+     "length": 55491,
+     "fullurl": "https://en.wikipedia.org/wiki/Monism",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Monism&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Monism"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=19325&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 19325,
+       "ns": 0,
+       "title": "Monism",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:About"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ambox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Blockquote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Blockquote/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Category-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Category handler"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite SEP"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite SEP/edition"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite encyclopedia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite news"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Clarify"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Columns-list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Columns list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Commons category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dead link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Distinguish"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Engvar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix-span"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:God sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISBN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:InPho"
+        },
+        {
+         "ns": 10,
+         "title": "Template:In string"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Isbn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Lacking ISBN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Langx"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Linktext"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Longitem"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Metaphysics"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navboxes"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:PhilPapers"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Philosophy of mind"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Philosophy of religion"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refbegin"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refbegin/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refend"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refnec"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Religious text primary"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:See also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sep entry"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sfn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sidebar with collapsible lists"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Small"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Smaller"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Subinfobox bodystyle"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Subsidebar bodystyle"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sz"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Webarchive"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikiquote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wrap"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        },
+        {
+         "ns": 10,
+         "title": "Template:\\"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

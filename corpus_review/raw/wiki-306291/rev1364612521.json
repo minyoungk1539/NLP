@@ -1,0 +1,244 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Doubt",
+ "retrieved_at": "2026-11-24T10:07:48+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 306291,
+     "ns": 0,
+     "title": "Doubt",
+     "extract": "Doubt is a mental state in which the mind remains suspended between two or more contradictory propositions, and is uncertain about them. Doubt on an emotional level is indecision between belief and disbelief. It may involve uncertainty, distrust or lack of conviction on certain facts, actions, motives, or decisions. Doubt can result in delaying or rejecting relevant action out of concern for mistakes or missed opportunities.\n\n\n== Psychology ==\nPartial or intermittent negative reinforcement can create an effective climate of fear and doubt.\n\n\n== Philosophy ==\nDescartes employed Cartesian doubt as a pre-eminent methodological tool in his fundamental philosophical investigations. Branches of philosophy like logic devote much effort to distinguish the dubious, the probable and the certain. Much of illogic rests on dubious assumptions, dubious data or dubious conclusions, with rhetoric, whitewashing, and deception playing their accustomed roles.\nIn his posthumous work On Certainty (OC), Ludwig Wittgenstein describes how our everyday use of the words ‘doubt’ and ‘certainty’ function. The two concepts are interwoven into our daily lives such that if we cannot be certain of any fact, then we cannot be certain of the meaning of our words either. (OC §114). \n\n\n== Theology ==\n\nDoubt as a path towards (deeper) belief lies at the heart of the story of Saint Thomas the Apostle. Note in this respect the theological views of Georg Hermes:\n\n... the starting-point and chief principle of every science, and hence of theology also, is not only methodical doubt, but positive doubt. One can believe only what one has perceived to be true from reasonable grounds, and consequently one must have the courage to continue doubting until one has found reliable grounds to satisfy the reason.\n\nDoubt that god(s) exist may form the basis of agnosticism — the belief that one cannot determine the existence or non-existence of god(s). It may also form other brands of skepticism, such as Pyrrhonism, which do not take a positive stance in regard to the existence of god(s), but remain negative. Alternatively, doubt over the existence of god(s) may lead to acceptance of a particular religion: compare Pascal's Wager. Doubt of a specific theology, scriptural or deistic, may bring into question the truth of that theology's set of beliefs. On the other hand, doubt as to some doctrines but acceptance of others may lead to the growth of heresy and/or the splitting off of sects or groups of thought. Thus proto-Protestants  doubted papal authority, and substituted alternative methods of governance in their new (but still recognizably similar) churches.\nChristian existentialists such as Søren Kierkegaard suggest that for one to truly have belief in God, one would also have to doubt one's beliefs about God; the doubt is the rational part of a person's thought involved in weighing evidence, without which the belief would have no real substance. Belief is not a decision based on evidence that, say, certain beliefs about God are true or a certain person is worthy of love. No such evidence could ever be enough to pragmatically justify the kind of total commitment involved in true theological belief or romantic love. Belief involves making that commitment anyway. Kierkegaard thought that to have belief is at the same time to have doubt.\n\n\n== Law ==\nMost criminal cases within an adversarial system require that the prosecution proves its contentions beyond a reasonable doubt — a doctrine  also called the \"burden of proof\". This means that the State must present propositions which preclude \"reasonable doubt\" in the mind of a reasonable person as to the guilt of defendant. Some doubt may persist, but only to the extent that it would not affect a \"reasonable person's\" belief in the defendant's guilt.  If the doubt raised does affect a \"reasonable person's\" belief, the jury is not satisfied beyond a \"reasonable doubt\".  The jurisprudence of the applicable jurisdiction usually defines the precise meaning of words such as \"reasonable\" and \"doubt\" for such purposes.\n\n\n== Science ==\n\nTo doubt everything or to believe everything are two equally convenient solutions; both dispense with the necessity of reflection.\n\n—Henri Poincaré, Science and Hypothesis (1905) (from Dover abridged edition of 1952)\nThe scientific method regularly quantifies doubt, and uses it to determine whether further research is needed. Isaac Asimov, in his 1962 essay collection Fact and Fancy, described science as a system for causing and resolving intelligent doubt.\n Charles Peirce saw doubt as the starting point of any scientific investigation.\nKarl Popper deployed scientific doubt as an essential tool: scientists working in the Popperian paradigm doubt any theory so thoroughly that they strive to  falsify that theory.\n\n\n== See also ==\nAmbiguity\nDoubting Thomas\nFear, uncertainty and doubt\nFurther research is needed\nList of ethics topics\nMethodic doubt\nPhilosophical skepticism\nQuestion\nReasonable doubt\nSkepticism\n\n\n== Notes and references ==\n\n\n== Further reading ==\nBerger, Peter L. and Zijderveld, Anton (2009). In Praise of Doubt: How to Have Convictions Without Becoming a Fanatic. New York: HarperOne. ISBN 978-0-06-177816-2. A book by two eminent sociologists, one American and the other Dutch.\nHecht, Jennifer Michael (2003). Doubt: a history: the great doubters and their legacy of innovation from Socrates and Jesus to Thomas Jefferson and Emily Dickinson. San Francisco: HarperSanFrancisco. ISBN 0-06-009795-7. This book traces the role of doubt through human history, all over the world, particularly regarding religion.\nHein, David (Winter 2006). \"Faith and Doubt in Rose Macaulay's The Towers of Trebizond\". Anglican Theological Review 88 (1): 47–68. ISSN 0003-3286.",
+     "revisions": [
+      {
+       "revid": 1364612521,
+       "parentid": 1359545399,
+       "timestamp": "2026-07-17T14:55:48Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-21T00:16:37Z",
+     "lastrevid": 1364612521,
+     "length": 10153,
+     "fullurl": "https://en.wikipedia.org/wiki/Doubt",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Doubt&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Doubt"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=306291&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 306291,
+       "ns": 0,
+       "title": "Doubt",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:About"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Better source needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite encyclopedia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite news"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Clear"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Commons category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Emotion"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Emotion-footer"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Emotion navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Emotion sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISBN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISSN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:See also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sidebar with collapsible lists"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikiquote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wiktionary"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

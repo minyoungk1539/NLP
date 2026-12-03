@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<!--[if IE 7]>
+<html class="ie ie7" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html class="ie ie8" lang="en-US">
+<![endif]-->
+<!--[if !(IE 7) | !(IE 8)  ]><!-->
+<html lang="en-US">
+<!--<![endif]-->
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>18. Life in Industrial America | The American Yawp</title>
+<link rel="profile" href="https://gmpg.org/xfn/11" />
+<link rel="pingback" href="https://www.americanyawp.com/text/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="https://www.americanyawp.com/text/wp-content/themes/twentytwelve/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<meta name='robots' content='max-image-preview:large' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="The American Yawp &raquo; Feed" href="https://www.americanyawp.com/text/feed/" />
+<link rel="alternate" type="application/rss+xml" title="The American Yawp &raquo; Comments Feed" href="https://www.americanyawp.com/text/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.americanyawp.com/text/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.americanyawp.com%2Ftext%2F18-industrial-america-2%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.americanyawp.com/text/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.americanyawp.com%2Ftext%2F18-industrial-america-2%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='twentytwelve-fonts-css' href='https://fonts.googleapis.com/css?family=EB+Garamond:200,400,700&#038;subset=latin,latin-ext' media='all' />
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://www.americanyawp.com/text/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id="wp-block-image-inline-css">
+.wp-block-image>a,.wp-block-image>figure>a{display:inline-block}.wp-block-image img{box-sizing:border-box;height:auto;max-width:100%;vertical-align:bottom}@media not (prefers-reduced-motion){.wp-block-image img.hide{visibility:hidden}.wp-block-image img.show{animation:show-content-image .4s}}.wp-block-image[style*=border-radius] img,.wp-block-image[style*=border-radius]>a{border-radius:inherit}.wp-block-image.has-custom-border img{box-sizing:border-box}.wp-block-image.aligncenter{text-align:center}.wp-block-image.alignfull>a,.wp-block-image.alignwide>a{width:100%}.wp-block-image.alignfull img,.wp-block-image.alignwide img{height:auto;width:100%}.wp-block-image .aligncenter,.wp-block-image .alignleft,.wp-block-image .alignright,.wp-block-image.aligncenter,.wp-block-image.alignleft,.wp-block-image.alignright{display:table}.wp-block-image .aligncenter>figcaption,.wp-block-image .alignleft>figcaption,.wp-block-image .alignright>figcaption,.wp-block-image.aligncenter>figcaption,.wp-block-image.alignleft>figcaption,.wp-block-image.alignright>figcaption{caption-side:bottom;display:table-caption}.wp-block-image .alignleft{float:left;margin:.5em 1em .5em 0}.wp-block-image .alignright{float:right;margin:.5em 0 .5em 1em}.wp-block-image .aligncenter{margin-left:auto;margin-right:auto}.wp-block-image :where(figcaption){margin-bottom:1em;margin-top:.5em}.wp-block-image.is-style-circle-mask img{border-radius:9999px}@supports ((-webkit-mask-image:none) or (mask-image:none)) or (-webkit-mask-image:none){.wp-block-image.is-style-circle-mask img{border-radius:0;-webkit-mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-mode:alpha;-webkit-mask-position:center;mask-position:center;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain}}:root :where(.wp-block-image.is-style-rounded img,.wp-block-image .is-style-rounded img){border-radius:9999px}.wp-block-image figure{margin:0}.wp-lightbox-container{display:flex;flex-direction:column;position:relative}.wp-lightbox-container img{cursor:zoom-in}.wp-lightbox-container img:hover+button{opacity:1}.wp-lightbox-container button{align-items:center;backdrop-filter:blur(16px) saturate(180%);background-color:rgba(90,90,90,.25);border:none;border-radius:4px;cursor:zoom-in;display:flex;height:20px;justify-content:center;opacity:0;padding:0;position:absolute;right:16px;text-align:center;top:16px;width:20px;z-index:100}@media not (prefers-reduced-motion){.wp-lightbox-container button{transition:opacity .2s ease}}.wp-lightbox-container button:focus-visible{outline:3px auto rgba(90,90,90,.25);outline:3px auto -webkit-focus-ring-color;outline-offset:3px}.wp-lightbox-container button:hover{cursor:pointer;opacity:1}.wp-lightbox-container button:focus{opacity:1}.wp-lightbox-container button:focus,.wp-lightbox-container button:hover,.wp-lightbox-container button:not(:hover):not(:active):not(.has-background){background-color:rgba(90,90,90,.25);border:none}.wp-lightbox-overlay{box-sizing:border-box;cursor:zoom-out;height:100vh;left:0;overflow:hidden;position:fixed;top:0;visibility:hidden;width:100%;z-index:100000}.wp-lightbox-overlay .wp-lightbox-close-button{align-items:center;cursor:pointer;display:flex;font-family:inherit;gap:8px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 4px;position:absolute;right:calc(env(safe-area-inset-right) + 16px);top:calc(env(safe-area-inset-top) + 16px);z-index:5000000}.wp-lightbox-overlay .wp-lightbox-close-button:focus,.wp-lightbox-overlay .wp-lightbox-close-button:hover,.wp-lightbox-overlay .wp-lightbox-close-button:not(:hover):not(:active):not(.has-background){background:none;border:none}.wp-lightbox-overlay .wp-lightbox-close-button:has(.wp-lightbox-close-text:not([hidden])) .wp-lightbox-close-icon svg{height:1em;width:1em}.wp-lightbox-overlay .wp-lightbox-close-icon svg{display:block}.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{align-items:center;bottom:16px;cursor:pointer;display:flex;font-family:inherit;gap:4px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 8px;position:absolute;z-index:2000002}.wp-lightbox-overlay .wp-lightbox-navigation-button-next[hidden],.wp-lightbox-overlay .wp-lightbox-navigation-button-prev[hidden]{display:none}@media (min-width:960px){.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{bottom:50%;transform:translateY(-50%)}}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:not(:hover):not(:active):not(.has-background),.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:not(:hover):not(:active):not(.has-background){background:none;border:none;padding:0 8px}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg{display:block;height:1.5em;width:1.5em}.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{left:calc(env(safe-area-inset-left) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-button-next{right:calc(env(safe-area-inset-right) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-icon svg{vertical-align:middle}.wp-lightbox-overlay .lightbox-image-container{height:var(--wp--lightbox-container-height);left:50%;overflow:hidden;position:absolute;top:50%;transform:translate(-50%,-50%);transform-origin:top left;width:var(--wp--lightbox-container-width);z-index:2000001}.wp-lightbox-overlay .wp-block-image{align-items:center;box-sizing:border-box;display:flex;height:100%;justify-content:center;margin:0;position:relative;transform-origin:0 0;width:100%;z-index:3000000}.wp-lightbox-overlay .wp-block-image img{height:var(--wp--lightbox-image-height);min-height:var(--wp--lightbox-image-height);min-width:var(--wp--lightbox-image-width);width:var(--wp--lightbox-image-width)}.wp-lightbox-overlay .wp-block-image figcaption{display:none}.wp-lightbox-overlay button{background:none;border:none}.wp-lightbox-overlay .scrim{background-color:#fff;height:100%;opacity:.9;position:absolute;width:100%;z-index:2000000}.wp-lightbox-overlay.active{visibility:visible}@media not (prefers-reduced-motion){.wp-lightbox-overlay.active{animation:turn-on-visibility .25s both}.wp-lightbox-overlay.active img{animation:turn-on-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active){animation:turn-off-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active) img{animation:turn-off-visibility .25s both}.wp-lightbox-overlay.zoom.active{animation:none;opacity:1;visibility:visible}.wp-lightbox-overlay.zoom.active .lightbox-image-container{animation:lightbox-zoom-in .4s}.wp-lightbox-overlay.zoom.active .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.active .scrim{animation:turn-on-visibility .4s forwards}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active){animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container{animation:lightbox-zoom-out .4s}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .scrim{animation:turn-off-visibility .4s forwards}}@keyframes show-content-image{0%{visibility:hidden}99%{visibility:hidden}to{visibility:visible}}@keyframes turn-on-visibility{0%{opacity:0}to{opacity:1}}@keyframes turn-off-visibility{0%{opacity:1;visibility:visible}99%{opacity:0;visibility:visible}to{opacity:0;visibility:hidden}}@keyframes lightbox-zoom-in{0%{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale))}to{transform:translate(-50%,-50%) scale(1)}}@keyframes lightbox-zoom-out{0%{transform:translate(-50%,-50%) scale(1);visibility:visible}99%{visibility:visible}to{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale));visibility:hidden}}
+/*# sourceURL=https://www.americanyawp.com/text/wp-includes/blocks/image/style.min.css */
+</style>
+<style id="wp-block-list-inline-css">
+ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:1.25em 2.375em}
+/*# sourceURL=https://www.americanyawp.com/text/wp-includes/blocks/list/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://www.americanyawp.com/text/wp-includes/blocks/paragraph/style.min.css */
+</style>
+
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<style id="fme-footnotes-inline-inline-css">
+ol.footnotes { color:#666666; }
+ol.footnotes li { font-size:80%; }
+ol.footnotes>li {list-style-type:decimal;}
+/*# sourceURL=fme-footnotes-inline-inline-css */
+</style>
+<link rel='stylesheet' id='toc-screen-css' href='https://www.americanyawp.com/text/wp-content/plugins/table-of-contents-plus/assets/screen.min.css?ver=202608.2' media='all' />
+<style id="toc-screen-inline-css">
+div#toc_container {background: #ffffff;border: 1px solid #ffffff;width: 50%;}div#toc_container ul li {font-size: 100%;}div#toc_container .toc_title a,div#toc_container ul.toc_list a {color: #000000;}div#toc_container .toc_title a:hover,div#toc_container ul.toc_list a:hover {color: #214be9;}div#toc_container .toc_title a:hover,div#toc_container ul.toc_list a:hover {color: #214be9;}
+/*# sourceURL=toc-screen-inline-css */
+</style>
+<link rel='stylesheet' id='twentytwelve-style-css' href='https://www.americanyawp.com/text/wp-content/themes/twentytwelve-child/style.css?ver=7.1' media='all' />
+<link rel='stylesheet' id='lgc-unsemantic-grid-responsive-tablet-css' href='https://www.americanyawp.com/text/wp-content/plugins/lightweight-grid-columns/css/unsemantic-grid-responsive-tablet.css?ver=1.0' media='all' />
+<script id="jquery-core-js" src="https://www.americanyawp.com/text/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://www.americanyawp.com/text/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<link rel="https://api.w.org/" href="https://www.americanyawp.com/text/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.americanyawp.com/text/wp-json/wp/v2/pages/4405" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.americanyawp.com/text/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1" />
+<link rel="canonical" href="https://www.americanyawp.com/text/18-industrial-america-2/" />
+<link rel='shortlink' href='https://www.americanyawp.com/text/?p=4405' />
+		<!--[if lt IE 9]>
+			<link rel="stylesheet" href="https://www.americanyawp.com/text/wp-content/plugins/lightweight-grid-columns/css/ie.min.css" />
+		<![endif]-->
+	<style id="custom-background-css">
+body.custom-background { background-color: #ffffff; }
+</style>
+</head>
+
+<body class="wp-singular page-template-default page page-id-4405 custom-background wp-theme-twentytwelve wp-child-theme-twentytwelve-child full-width custom-background-white custom-font-enabled">
+<div id="page" class="hfeed site">
+	<header id="masthead" class="site-header" role="banner">
+		<hgroup>
+			<!-- Old site title link stuff <h1 class="site-title"><a href="https://www.americanyawp.com/text/" title="The American Yawp" rel="home">The American Yawp</a></h1> -->
+			<h1 class="site-title"><a href="https://www.americanyawp.com/index-first-edition.html" title="The American Yawp" rel="home">The American Yawp</a></h1>
+			<!-- <center>FIRST EDITION ARCHIVE</center> <h2 class="site-description"></h2> -->
+		</hgroup>
+
+		<nav id="site-navigation" class="main-navigation" role="navigation">
+			<h3 class="menu-toggle">Menu</h3>
+			<a class="assistive-text" href="#content" title="Skip to content">Skip to content</a>
+			<div class="nav-menu"><ul>
+<li ><a href="https://www.americanyawp.com/text/">Home</a></li><li class="page_item page-item-4404"><a href="https://www.americanyawp.com/text/01-the-new-world-2/">1. Indigenous America</a></li>
+<li class="page_item page-item-4405 current_page_item"><a href="https://www.americanyawp.com/text/18-industrial-america-2/" aria-current="page">18. Life in Industrial America</a></li>
+<li class="page_item page-item-3430"><a href="https://www.americanyawp.com/text/about/">About</a></li>
+<li class="page_item page-item-2578"><a href="https://www.americanyawp.com/text/jordan-constitution-speech-1974/">Barbara Jordan &#8211; On the Impeachment of Richard Nixon (1974)</a></li>
+<li class="page_item page-item-2190"><a href="https://www.americanyawp.com/text/brookes-print/">Brookes print</a></li>
+<li class="page_item page-item-2197"><a href="https://www.americanyawp.com/text/casta-painting/">Casta painting</a></li>
+<li class="page_item page-item-3431"><a href="https://www.americanyawp.com/text/contributors/">Contributors</a></li>
+<li class="page_item page-item-1103"><a href="https://www.americanyawp.com/text/how-the-other-half-lived-photographs-of-jacob-riis/">How the Other Half Lived: Photographs of Jacob Riis</a></li>
+<li class="page_item page-item-1726"><a href="https://www.americanyawp.com/text/introduction/">Introduction</a></li>
+<li class="page_item page-item-2563"><a href="https://www.americanyawp.com/text/note-on-recommended-readings/">Note on Recommended Readings</a></li>
+<li class="page_item page-item-3457"><a href="https://www.americanyawp.com/text/press/">Press</a></li>
+<li class="page_item page-item-2544"><a href="https://www.americanyawp.com/text/tweets/">Sample Feedback (@AmericanYawp)</a></li>
+<li class="page_item page-item-3547"><a href="https://www.americanyawp.com/text/teaching-materials/">Teaching Materials</a></li>
+<li class="page_item page-item-4258"><a href="https://www.americanyawp.com/text/test-11-18-2025/">TEST: 11/18/2025</a></li>
+<li class="page_item page-item-1471"><a href="https://www.americanyawp.com/text/updates/">Updates</a></li>
+<li class="page_item page-item-4219"><a href="https://www.americanyawp.com/text/finances/">Who Pays for This?</a></li>
+</ul></div>
+		</nav><!-- #site-navigation -->
+
+			</header><!-- #masthead -->
+
+	<div id="main" class="wrapper">
+	<div id="primary" class="site-content">
+		<div id="content" role="main">
+
+							
+	<article id="post-4405" class="post-4405 page type-page status-publish hentry">
+		<header class="entry-header">
+			<h1 class="entry-title">18. Life in Industrial America</h1>
+		</header>
+
+		<div class="entry-content">
+			<div class="wp-block-image">
+<figure class="aligncenter"><a href="https://www.americanyawp.com/text/wp-content/uploads/Mulberry-Street-New-York-City1.jpg"><img fetchpriority="high" decoding="async" width="1000" height="500" src="https://www.americanyawp.com/text/wp-content/uploads/Mulberry-Street-New-York-City1-1000x500.jpg" alt="Colorized photo of a crowded, bustling &quot;Mulberry Street, New York City,&quot; in 1900. " class="wp-image-1260" srcset="https://www.americanyawp.com/text/wp-content/uploads/Mulberry-Street-New-York-City1-1000x500.jpg 1000w, https://www.americanyawp.com/text/wp-content/uploads/Mulberry-Street-New-York-City1-250x125.jpg 250w, https://www.americanyawp.com/text/wp-content/uploads/Mulberry-Street-New-York-City1-500x250.jpg 500w, https://www.americanyawp.com/text/wp-content/uploads/Mulberry-Street-New-York-City1-624x312.jpg 624w, https://www.americanyawp.com/text/wp-content/uploads/Mulberry-Street-New-York-City1.jpg 1600w" sizes="(max-width: 1000px) 100vw, 1000px" /></a><figcaption class="wp-element-caption">Mulberry Street, New York City, c. 1900, <a href="http://www.loc.gov/pictures/item/det1994000092/PP/">Library of Congress</a></figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph"><strong><em>*</em><em>NOTE: You are viewing a chapter from the archived, &#8220;First Edition&#8221; version of the American Yawp, which stopped receiving updates in spring 2026.&nbsp;</em><a href="https://www.americanyawp.com/"><em>Click here to access the current, updated edition</em></a><em>*</em></strong></p>
+
+
+
+<div id="toc_container" role="navigation" aria-label="Table of Contents" data-nosnippet class="no_bullets toc_title_center"><ul class="toc_list"><li><a href="#I_Introduction">I. Introduction</a></li><li><a href="#II_Industrialization_Technological_Innovation">II. Industrialization &amp; Technological Innovation</a></li><li><a href="#III_Immigration_and_Urbanization">III. Immigration and Urbanization</a></li><li><a href="#IV_The_New_South_and_the_Problem_of_Race">IV. The New South and the Problem of Race</a></li><li><a href="#V_Gender_Religion_and_Culture">V. Gender, Religion, and Culture</a></li><li><a href="#VI_Conclusion">VI. Conclusion</a></li><li><a href="#VIInbspPrimary_Sources">VII.&nbsp;Primary Sources</a></li><li><a href="#VIII_ReferencenbspMaterial">VIII. Reference&nbsp;Material</a></li></ul></div>
+<h1 class="wp-block-heading"><span id="I_Introduction">I. Introduction</span></h1>
+
+
+
+<p class="wp-block-paragraph">When British author Rudyard Kipling visited Chicago in 1889, he described a city captivated by technology and blinded by greed. He described a rushed and crowded city, a “huge wilderness” with “scores of miles of these terrible streets” and their “hundred thousand of these terrible people.” “The show impressed me with a great horror,” he wrote. “There was no color in the street and no beauty—only a maze of wire ropes overhead and dirty stone flagging under foot.” He took a cab “and the cabman said that these things were the proof of progress.” Kipling visited a “gilded and mirrored” hotel “crammed with people talking about money, and spitting about everywhere.” He visited extravagant churches and spoke with their congregants. “I listened to people who said that the mere fact of spiking down strips of iron to wood, and getting a steam and iron thing to run along them was progress, that the telephone was progress, and the network of wires overhead was progress. They repeated their statements again and again.” Kipling said American newspapers report “that the snarling together of telegraph-wires, the heaving up of houses, and the making of money is progress.” <sup><a href="#footnote_1_4405" id="identifier_1_4405" class="footnote-link footnote-identifier-link" title="Rudyard Kipling, The Works of Rudyard Kipling, Volume II (New York: Doubleday, 1899), 141.">1</a></sup></p>
+
+
+
+<figure class="wp-block-image alignnone"><a href="https://www.americanyawp.com/text/wp-content/uploads/16_Chicago_c1907-LC-DIG-det-4a22371.jpg"><img decoding="async" width="1000" height="562" src="https://www.americanyawp.com/text/wp-content/uploads/16_Chicago_c1907-LC-DIG-det-4a22371-1000x562.jpg" alt="A scene of well-dressed men and women walking on the wide sidewalk of Wabash Avenue, Chicago in 1907." class="wp-image-1436" srcset="https://www.americanyawp.com/text/wp-content/uploads/16_Chicago_c1907-LC-DIG-det-4a22371-1000x562.jpg 1000w, https://www.americanyawp.com/text/wp-content/uploads/16_Chicago_c1907-LC-DIG-det-4a22371-250x140.jpg 250w, https://www.americanyawp.com/text/wp-content/uploads/16_Chicago_c1907-LC-DIG-det-4a22371-500x281.jpg 500w, https://www.americanyawp.com/text/wp-content/uploads/16_Chicago_c1907-LC-DIG-det-4a22371-624x351.jpg 624w, https://www.americanyawp.com/text/wp-content/uploads/16_Chicago_c1907-LC-DIG-det-4a22371.jpg 1920w" sizes="(max-width: 1000px) 100vw, 1000px" /></a><figcaption class="wp-element-caption">Wabash Avenue, Chicago, c. 1907. Library of Congress, LC-D4-70163.</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">Chicago embodied the triumph of American industrialization. Its meatpacking industry typified the sweeping changes occurring in American life. The last decades of the nineteenth century, a new era for big business, saw the formation of large corporations, run by trained bureaucrats and salaried managers, doing national and international business. Chicago, for instance, became America’s butcher. The Chicago meat processing industry, a cartel of five firms, produced four fifths of the meat bought by American consumers. Kipling described in intimate detail the Union Stock Yards, the nation’s largest meat processing zone, a square mile just southwest of the city whose pens and slaughterhouses linked the city’s vast agricultural hinterland to the nation’s dinner tables. “Once having seen them,” he concluded, “you will never forget the sight.” Like other notable Chicago industries, such as agricultural machinery and steel production, the meatpacking industry was closely tied to urbanization and immigration. In 1850, Chicago had a population of about thirty thousand. Twenty years later, it had three hundred thousand. Nothing could stop the city’s growth. The Great Chicago Fire leveled 3.5 square miles and left a third of its residents homeless in 1871, but the city quickly recovered and resumed its spectacular growth. By the turn of the twentieth century, the city was home to 1.7 million people.</p>
+
+
+
+<p class="wp-block-paragraph">Chicago’s explosive growth reflected national trends. In 1870, a quarter of the nation’s population lived in towns or cities with populations greater than 2,500. By 1920, a majority did. But if many who flocked to Chicago and other American cities came from rural America, many others emigrated from overseas. Mirroring national immigration patterns, Chicago’s newcomers had at first come mostly from Germany, the British Isles, and Scandinavia, but, by 1890, Poles, Italians, Czechs, Hungarians, Lithuanians, and others from southern and eastern Europe made up a majority of new immigrants. Chicago, like many other American industrial cities, was also an immigrant city. In 1900, nearly 80 percent of Chicago’s population was either foreign-born or the children of foreign-born immigrants. <sup><a href="#footnote_2_4405" id="identifier_2_4405" class="footnote-link footnote-identifier-link" title="For the transformation of Chicago, see William Cronon&rsquo;s defining work, Nature&rsquo;s Metropolis: Chicago and the West (New York: Norton, 1991).">2</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">Kipling visited Chicago just as new industrial modes of production revolutionized the United States. The rise of cities, the evolution of American immigration, the transformation of American labor, the further making of a mass culture, the creation of great concentrated wealth, the growth of vast city slums, the conquest of the West, the emergence of a middle class, the problem of poverty, the triumph of big business, widening inequalities, battles between capital and labor, the final destruction of independent farming, breakthrough technologies, environmental destruction: industrialization created a new America.</p>
+
+
+
+<h1 class="wp-block-heading"><span id="II_Industrialization_Technological_Innovation">II. Industrialization &amp; Technological Innovation</span></h1>
+
+
+
+<p class="wp-block-paragraph">The railroads created the first great concentrations of capital, spawned the first massive corporations, made the first of the vast fortunes that would define the Gilded Age, unleashed labor demands that united thousands of farmers and immigrants, and linked many towns and cities. National railroad mileage tripled in the twenty years after the outbreak of the Civil War, and tripled again over the four decades that followed. Railroads impelled the creation of uniform time zones across the country, gave industrialists access to remote markets, and opened the American West. Railroad companies were the nation’s largest businesses. Their vast national operations demanded the creation of innovative new corporate organization, advanced management techniques, and vast sums of capital. Their huge expenditures spurred countless industries and attracted droves of laborers. And as they crisscrossed the nation, they created a national market, a truly national economy, and, seemingly, a new national culture. <sup><a href="#footnote_3_4405" id="identifier_3_4405" class="footnote-link footnote-identifier-link" title="See Richard White, Railroaded: The Transcontinentals and the Making of Modern America (New York: Norton, 2011).">3</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">The railroads were not natural creations. Their vast capital requirements required the use of incorporation, a legal innovation that protected shareholders from losses. Enormous amounts of government support followed. Federal, state, and local governments offered unrivaled handouts to create the national rail networks. Lincoln’s Republican Party—which dominated government policy during the Civil War and Reconstruction—passed legislation granting vast subsidies. Hundreds of millions of acres of land and millions of dollars’ worth of government bonds were freely given to build the great transcontinental railroads and the innumerable trunk lines that quickly annihilated the vast geographic barriers that had so long sheltered American cities from one another.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter"><a href="https://www.americanyawp.com/text/wp-content/uploads/Pork_packing_in_Cincinnati_1873.jpg"><img decoding="async" width="1600" height="1083" src="https://www.americanyawp.com/text/wp-content/uploads/Pork_packing_in_Cincinnati_1873.jpg" alt="This print shows the four stages of pork packing in nineteenth-century Cincinnati: Killing, cutting, rendering, and salting. " class="wp-image-816" srcset="https://www.americanyawp.com/text/wp-content/uploads/Pork_packing_in_Cincinnati_1873.jpg 1600w, https://www.americanyawp.com/text/wp-content/uploads/Pork_packing_in_Cincinnati_1873-1000x676.jpg 1000w, https://www.americanyawp.com/text/wp-content/uploads/Pork_packing_in_Cincinnati_1873-250x169.jpg 250w, https://www.americanyawp.com/text/wp-content/uploads/Pork_packing_in_Cincinnati_1873-500x338.jpg 500w, https://www.americanyawp.com/text/wp-content/uploads/Pork_packing_in_Cincinnati_1873-624x422.jpg 624w" sizes="(max-width: 1600px) 100vw, 1600px" /></a><figcaption class="wp-element-caption">This print shows the four stages of pork packing in nineteenth-century Cincinnati. This centralization of production made meat-packing an innovative industry, one of great interest to industrialists of all ilks. In fact, this chromo-lithograph was exhibited by the Cincinnati Pork Packers&#8217; Association at the International Exposition in Vienna, Austria. 1873. <a href="https://commons.wikimedia.org/wiki/File:Pork_packing_in_Cincinnati_1873.jpg">Wikimedia</a>.</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">As railroad construction drove economic development, new means of production spawned new systems of labor. Many wage earners had traditionally seen factory work as a temporary stepping-stone to attaining their own small businesses or farms. After the war, however, new technology and greater mechanization meant fewer and fewer workers could legitimately aspire to economic independence. Stronger and more organized labor unions formed to fight for a growing, more-permanent working class. At the same time, the growing scale of economic enterprises increasingly disconnected owners from their employees and day-to-day business operations. To handle their vast new operations, owners turned to managers. Educated bureaucrats swelled the ranks of an emerging middle class.</p>
+
+
+
+<p class="wp-block-paragraph">Industrialization also remade much of American life outside the workplace. Rapidly growing industrialized cities knit together urban consumers and rural producers into a single, integrated national market. Food production and consumption, for instance, were utterly nationalized. Chicago’s stockyards seemingly tied it all together. Between 1866 and 1886, ranchers drove a million head of cattle annually overland from Texas ranches to railroad depots in Kansas for shipment by rail to Chicago. After travelling through modern “disassembly lines,” the animals left the adjoining slaughterhouses as slabs of meat to be packed into refrigerated rail cars and sent to butcher shops across the continent. By 1885, a handful of large-scale industrial meatpackers in Chicago were producing nearly five hundred million pounds of “dressed” beef annually. <sup><a href="#footnote_4_4405" id="identifier_4_4405" class="footnote-link footnote-identifier-link" title="Cronon, Nature&rsquo;s Metropolis, 239.">4</a></sup> The new scale of industrialized meat production transformed the landscape. Buffalo herds, grasslands, and old-growth forests gave way to cattle, corn, and wheat. Chicago became the Gateway City, a crossroads connecting American agricultural goods, capital markets in New York and London, and consumers from all corners of the United States.</p>
+
+
+
+<p class="wp-block-paragraph">Technological innovation accompanied economic development. For April Fool’s Day in 1878, the New York <em>Daily Graphic</em> published a fictitious interview with the celebrated inventor Thomas A. Edison. The piece described the “biggest invention of the age”—a new Edison machine that could create forty different kinds of food and drink out of only air, water, and dirt. “Meat will no longer be killed and vegetables no longer grown, except by savages,” Edison promised. The machine would end “famine and pauperism.” And all for $5 or $6 per machine! The story was a joke, of course, but Edison nevertheless received inquiries from readers wondering when the food machine would be ready for the market. Americans had apparently witnessed such startling technological advances—advances that would have seemed far-fetched mere years earlier—that the Edison food machine seemed entirely plausible. <sup><a href="#footnote_5_4405" id="identifier_5_4405" class="footnote-link footnote-identifier-link" title="David Hochfelder, &ldquo;Edison and the Age of Invention,&rdquo; in A Companion to the Reconstruction Presidents 1865&ndash;1881, ed. Edward O. Frantz (Chichester, UK: Blackwell, 2014), 499.">5</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">In September 1878, Edison announced a new and ambitious line of research and development—electric power and lighting. The scientific principles behind dynamos and electric motors—the conversion of mechanical energy to electrical power, and vice versa—were long known, but Edison applied the age’s bureaucratic and commercial ethos to the problem. Far from a lone inventor gripped by inspiration toiling in isolation, Edison advanced the model of commercially minded management of research and development. Edison folded his two identities, business manager and inventor, together. He called his Menlo Park research laboratory an “invention factory” and promised to turn out “a minor invention every ten days and a big thing every six months or so.” He brought his fully equipped Menlo Park research laboratory and the skilled machinists and scientists he employed to bear on the problem of building an electric power system—and commercializing it.</p>
+
+
+
+<p class="wp-block-paragraph">By late fall 1879, Edison exhibited his system of power generation and electrical light for reporters and investors. Then he scaled up production. He sold generators to businesses. By the middle of 1883, Edison had overseen construction of 330 plants powering over sixty thousand lamps in factories, offices, printing houses, hotels, and theaters around the world. He convinced municipal officials to build central power stations and run power lines. New York’s Pearl Street central station opened in September 1882 and powered a square mile of downtown Manhattan. Electricity revolutionized the world. It not only illuminated the night, it powered the Second Industrial Revolution. Factories could operate anywhere at any hour. Electric rail cars allowed for cities to build out and electric elevators allowed for them to build up.</p>
+
+
+
+<p class="wp-block-paragraph">Economic advances, technological innovation, social and cultural evolution, demographic changes: the United States was a nation transformed. Industry boosted productivity, railroads connected the nation, more and more Americans labored for wages, new bureaucratic occupations created a vast “white collar” middle class, and unprecedented fortunes rewarded the owners of capital. These revolutionary changes, of course, would not occur without conflict or consequence (see Chapter 16), but they demonstrated the profound transformations remaking the nation. Change was not confined to economics alone. Change gripped the lives of everyday Americans and fundamentally reshaped American culture. <sup><a href="#footnote_6_4405" id="identifier_6_4405" class="footnote-link footnote-identifier-link" title="Ibid., 499&ndash;517.">6</a></sup></p>
+
+
+
+<h1 class="wp-block-heading"><span id="III_Immigration_and_Urbanization">III. Immigration and Urbanization</span></h1>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter"><a href="https://www.americanyawp.com/text/wp-content/uploads/state_street_chicago.jpg"><img loading="lazy" decoding="async" width="942" height="530" src="https://www.americanyawp.com/text/wp-content/uploads/state_street_chicago.jpg" alt="A photograph of State Street, south from Lake Street, Chicago, Ill. A streetcar mixes with horse-drawn carriages, and automobiles. " class="wp-image-3201" srcset="https://www.americanyawp.com/text/wp-content/uploads/state_street_chicago.jpg 942w, https://www.americanyawp.com/text/wp-content/uploads/state_street_chicago-250x140.jpg 250w, https://www.americanyawp.com/text/wp-content/uploads/state_street_chicago-500x281.jpg 500w, https://www.americanyawp.com/text/wp-content/uploads/state_street_chicago-624x351.jpg 624w" sizes="auto, (max-width: 942px) 100vw, 942px" /></a><figcaption class="wp-element-caption">State Street, south from Lake Street, Chicago, Ill, ca.1900-1910. Library of Congress, LC-D4-70158.</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Industry pulled ever more Americans into cities. Manufacturing needed the labor pool and the infrastructure. America’s urban population increased sevenfold in the half century after the Civil War. Soon the United States had more large cities than any country in the world. The 1920 U.S. census revealed that, for the first time, a majority of Americans lived in urban areas. Much of that urban growth came from the millions of immigrants pouring into the nation. Between 1870 and 1920, over twenty-five million immigrants arrived in the United States.</p>
+
+
+
+<p class="wp-block-paragraph">By the turn of the twentieth century, new immigrant groups such as Italians, Poles, and Eastern European Jews made up a larger percentage of arrivals than the Irish and Germans. The specific reasons that immigrants left their particular countries and the reasons they came to the United States (what historians call <em>push</em> and <em>pull factors</em>) varied. For example, a young husband and wife living in Sweden in the 1880s and unable to purchase farmland might read an advertisement for inexpensive land in the American Midwest and immigrate to the United States to begin a new life. A young Italian man might simply hope to labor in a steel factory long enough to save up enough money to return home and purchase land for a family. A Russian Jewish family persecuted in European pogroms might look to the United States as a sanctuary. Or perhaps a Japanese migrant might hear of fertile farming land on the West Coast and choose to sail for California. But if many factors pushed people away from their home countries, by far the most important factor drawing immigrants was economics. Immigrants came to the United States looking for work.</p>
+
+
+
+<p class="wp-block-paragraph">Industrial capitalism was the most important factor that drew immigrants to the United States between 1880 and 1920. Immigrant workers labored in large industrial complexes producing goods such as steel, textiles, and food products, replacing smaller and more local workshops. The influx of immigrants, alongside a large movement of Americans from the countryside to the city, helped propel the rapid growth of cities like New York, Pittsburgh, Cleveland, Milwaukee, and St. Louis. By 1890, immigrants and their children accounted for roughly 60 percent of the population in most large northern cities (and sometimes as high as 80 or 90 percent). Many immigrants, especially from Italy and the Balkans, always intended to return home with enough money to purchase land. But what about those who stayed? Did the new arrivals assimilate together in the American melting pot—becoming just like those already in the United States—or did they retain, and sometimes even strengthen, their traditional ethnic identities? The answer lies somewhere in between. Immigrants from specific countries—and often even specific communities—often clustered together in ethnic neighborhoods. They formed vibrant organizations and societies, such as Italian workmen’s clubs, Eastern European Jewish mutual aid societies, and Polish Catholic churches, to ease the transition to their new American home. Immigrant communities published newspapers in dozens of languages and purchased spaces to keep their arts, languages, and traditions alive. And from these foundations they facilitated even more immigration: after staking out a claim to some corner of American life, they wrote home and encouraged others to follow them (historians call this <em>chain migration</em>).</p>
+
+
+
+<p class="wp-block-paragraph">Many cities’ politics adapted to immigrant populations. The infamous urban political machines often operated as a kind of mutual aid society. New York City’s Democratic Party machine, popularly known as Tammany Hall, drew the greatest ire from critics and seemed to embody all of the worst of city machines, but it also responded to immigrant needs. In 1903, journalist William Riordon published a book, <em>Plunkitt of Tammany Hall</em>, which chronicled the activities of ward heeler George Washington Plunkitt. Plunkitt elaborately explained to Riordon the difference between “honest graft” and “dishonest graft”: “I made my pile in politics, but, at the same time, I served the organization and got more big improvements for New York City than any other livin’ man.” While exposing corruption, Riordon also revealed the hard work Plunkitt undertook on behalf of his largely immigrant constituency. On a typical day, Riordon wrote, Plunkitt was awakened at two a.m. to bail out a saloonkeeper who stayed open too late, was awakened again at six a.m. because of a fire in the neighborhood and spent time finding lodgings for the families displaced by the fire, and, after spending the rest of the morning in court to secure the release of several of his constituents, found jobs for four unemployed men, attended an Italian funeral, visited a church social, and dropped in on a Jewish wedding. He returned home at midnight. <sup><a href="#footnote_7_4405" id="identifier_7_4405" class="footnote-link footnote-identifier-link" title="William L. Riordon, Plunkitt of Tammany Hall: A Series of Very Plain Talks on Very Practical Politics (New York: McClure, Phillips, 1905).">7</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">Tammany Hall’s corruption, especially under the reign of William “Boss” Tweed, was legendary, but the public works projects that funded Tammany Hall’s graft also provided essential infrastructure and public services for the city’s rapidly expanding population. Water, sewer, and gas lines; schools, hospitals, civic buildings, and museums; police and fire departments; roads, parks (notably Central Park), and bridges (notably the Brooklyn Bridge): all could, in whole or in part, be credited to Tammany’s reign. Still, machine politics could never be enough. As the urban population exploded, many immigrants found themselves trapped in crowded, crime-ridden slums. Americans eventually took notice of this urban crisis and proposed municipal reforms but also grew concerned about the declining quality of life in rural areas.</p>
+
+
+
+<p class="wp-block-paragraph">While cities boomed, rural worlds languished. Some Americans scoffed at rural backwardness and reveled in the countryside’s decay, but many romanticized the countryside, celebrated rural life, and wondered what had been lost in the cities. Sociologist Kenyon Butterfield, concerned by the sprawling nature of industrial cities and suburbs, regretted the eroding social position of rural citizens and farmers: “Agriculture does not hold the same relative rank among our industries that it did in former years.” Butterfield saw “the farm problem” as part of “the whole question of democratic civilization.” <sup><a href="#footnote_8_4405" id="identifier_8_4405" class="footnote-link footnote-identifier-link" title="Kenyon L. Butterfield, Chapters in Rural Progress (Chicago: University of Chicago Press, 1908), 15.">8</a></sup> He and many others thought the rise of the cities and the fall of the countryside threatened traditional American values. Many proposed conservation. Liberty Hyde Bailey, a botanist and rural scholar selected by Theodore Roosevelt to chair a federal Commission on Country Life in 1907, believed that rural places and industrial cities were linked: “Every agricultural question is a city question.” <sup><a href="#footnote_9_4405" id="identifier_9_4405" class="footnote-link footnote-identifier-link" title="L. H. Bailey, The Harvest of the Year to the Tiller of the Soil (New York: Macmillan, 1927), 60.">9</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">Many longed for a middle path between the cities and the country. New suburban communities on the outskirts of American cities defined themselves in opposition to urban crowding. Americans contemplated the complicated relationships between rural places, suburban living, and urban spaces. Los Angeles became a model for the suburban development of rural places. Dana Barlett, a social reformer in Los Angeles, noted that the city, stretching across dozens of small towns, was “a better city” because of its residential identity as a “city of homes.” <sup><a href="#footnote_10_4405" id="identifier_10_4405" class="footnote-link footnote-identifier-link" title="Oscar Osburn Winther, &ldquo;The Rise of Metropolitan Los Angeles, 1870&ndash;1900,&rdquo; Huntington Library Quarterly 10 (August 1947), 391-405.">10</a></sup> This language was seized upon by many suburbs that hoped to avoid both urban sprawl and rural decay. In Glendora, one of these small towns on the outskirts of Los Angeles, local leaders were “loath as anyone to see it become cosmopolitan.” Instead, in order to have Glendora “grow along the lines necessary to have it remain an enjoyable city of homes,” they needed to “bestir ourselves to direct its growth” by encouraging not industry or agriculture but residential development. <sup><a href="#footnote_11_4405" id="identifier_11_4405" class="footnote-link footnote-identifier-link" title="&ldquo;Chamber Meeting,&rdquo; Glendora Gleaner, September 28, 1923.">11</a></sup></p>
+
+
+
+<h1 class="wp-block-heading"><span id="IV_The_New_South_and_the_Problem_of_Race">IV. The New South and the Problem of Race</span></h1>
+
+
+
+<p class="wp-block-paragraph">“There was a South of slavery and secession,” <em>Atlanta Constitution</em> editor Henry Grady proclaimed in an 1886 speech in New York. “That South is dead.” <sup><a href="#footnote_12_4405" id="identifier_12_4405" class="footnote-link footnote-identifier-link" title="Henry Grady, The Complete Orations and Speeches of Henry Grady, ed. Edwin DuBois Shurter (New York: Hinds, Noble and Eldredge, 1910), 7.">12</a></sup> Grady captured the sentiment of many white southern business and political leaders who imagined a New South that could turn its back to the past by embracing industrialization and diversified agriculture. He promoted the region’s economic possibilities and mutual future prosperity through an alliance of northern capital and southern labor. Grady and other New South boosters hoped to shape the region’s economy in the North’s image. They wanted industry and they wanted infrastructure. But the past could not be escaped. Economically and socially, the “New South” would still be much like the old.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter"><a href="https://www.americanyawp.com/text/wp-content/uploads/Kimball-house-1890.jpg"><img loading="lazy" decoding="async" width="1000" height="715" src="https://www.americanyawp.com/text/wp-content/uploads/Kimball-house-1890-1000x715.jpg" alt="A photograph of the impressive Kimball House Hotel. " class="wp-image-810" srcset="https://www.americanyawp.com/text/wp-content/uploads/Kimball-house-1890-1000x715.jpg 1000w, https://www.americanyawp.com/text/wp-content/uploads/Kimball-house-1890-250x178.jpg 250w, https://www.americanyawp.com/text/wp-content/uploads/Kimball-house-1890-500x357.jpg 500w, https://www.americanyawp.com/text/wp-content/uploads/Kimball-house-1890-624x446.jpg 624w, https://www.americanyawp.com/text/wp-content/uploads/Kimball-house-1890.jpg 1600w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /></a><figcaption class="wp-element-caption">The ambitions of Atlanta, seen in the construction of such grand buildings as the Kimball House Hotel, reflected the larger regional aspirations of the so-called New South. 1890. <a href="https://commons.wikimedia.org/wiki/File:Kimball-house-1890.jpg">Wikimedia</a>.</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">A “New South” seemed an obvious need. The Confederacy’s failed insurrection wreaked havoc on the southern economy and crippled southern prestige. Property was destroyed. Lives were lost. Political power vanished. And four million enslaved Americans—representing the wealth and power of the antebellum white South—threw off their chains and walked proudly forward into freedom.</p>
+
+
+
+<p class="wp-block-paragraph">Emancipation unsettled the southern social order. When Reconstruction regimes attempted to grant freedpeople full citizenship rights, anxious whites struck back. From their fear, anger, and resentment they lashed out, not only in organized terrorist organizations such as the Ku Klux Klan but in political corruption, economic exploitation, and violent intimidation. White southerners took back control of state and local governments and used their reclaimed power to disenfranchise African Americans and pass “Jim Crow” laws segregating schools, transportation, employment, and various public and private facilities. The reestablishment of white supremacy after the “redemption” of the South from Reconstruction contradicted proclamations of a “New” South. Perhaps nothing harked so forcefully back to the barbaric southern past than the wave of lynchings—the extralegal murder of individuals by vigilantes—that washed across the South after Reconstruction. Whether for actual crimes or fabricated crimes or for no crimes at all, white mobs murdered roughly five thousand African Americans between the 1880s and the 1950s.</p>
+
+
+
+<p class="wp-block-paragraph">Lynching was not just murder, it was a ritual rich with symbolism. Victims were not simply hanged, they were mutilated, burned alive, and shot. Lynchings could become carnivals, public spectacles attended by thousands of eager spectators. Rail lines ran special cars to accommodate the rush of participants. Vendors sold goods and keepsakes. Perpetrators posed for photos and collected mementos. And it was increasingly common. One notorious example occurred in Georgia in 1899. Accused of killing his white employer and raping the man’s wife, Sam Hose was captured by a mob and taken to the town of Newnan. Word of the impending lynching quickly spread, and specially chartered passenger trains brought some four thousand visitors from Atlanta to witness the gruesome affair. Members of the mob tortured Hose for about an hour. They sliced off pieces of his body as he screamed in agony. Then they poured a can of kerosene over his body and burned him alive. <sup><a href="#footnote_13_4405" id="identifier_13_4405" class="footnote-link footnote-identifier-link" title="William Fitzhugh Brundage, Lynching in the New South: Georgia and Virginia, 1880&ndash;1930 (Champaign: University of Illinois Press, 1993), 82&ndash;84.">13</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">At the barbaric height of southern lynching, in the last years of the nineteenth century, southerners lynched two to three African Americans every week. In general, lynchings were most frequent in the Cotton Belt of the Lower South, where southern Black people were most numerous and where the majority worked as tenant farmers and field hands on the cotton farms of white landowners. The states of Mississippi and Georgia had the greatest number of recorded lynchings: from 1880 to 1930, Mississippi lynch mobs killed over five hundred African Americans; Georgia mobs murdered more than four hundred.</p>
+
+
+
+<p class="wp-block-paragraph">Throughout the late nineteenth and early twentieth centuries, a number of prominent southerners openly supported lynching, arguing that it was a necessary evil to punish Black rapists and deter others. In the late 1890s, Georgia newspaper columnist and noted women’s rights activist Rebecca Latimer Felton—who would later become the first woman to serve in the U.S. Senate—endorsed such extrajudicial killings. She said, “If it takes lynching to protect women’s dearest possession from drunken, ravening beasts, then I say lynch a thousand a week.” <sup><a href="#footnote_14_4405" id="identifier_14_4405" class="footnote-link footnote-identifier-link" title="Grace Elizabeth Hale, Making Whiteness: The Culture of Segregation in the South, 1890&ndash;1940 (New York: Pantheon Books, 1998), 201.">14</a></sup> When opponents argued that lynching violated victims’ constitutional rights, South Carolina governor Coleman Blease angrily responded, “Whenever the Constitution comes between me and the virtue of the white women of South Carolina, I say to hell with the Constitution.” <sup><a href="#footnote_15_4405" id="identifier_15_4405" class="footnote-link footnote-identifier-link" title="Jacquelyn Dowd Hall, Revolt Against Chivalry: Jessie Daniel Ames and the Women&rsquo;s Campaign Against Lynching (New York: Columbia University Press, 1993), 195.">15</a></sup></p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter"><a href="https://www.americanyawp.com/text/wp-content/uploads/Lynching_of_Laura_Nelson_and_her_son_2.jpg"><img loading="lazy" decoding="async" width="1600" height="1067" src="https://www.americanyawp.com/text/wp-content/uploads/Lynching_of_Laura_Nelson_and_her_son_2.jpg" alt="This photograph shows the lynching of Laura and Lawrence Nelson on May 25, 1911 in Okemah, Oklahoma. One of thousands of lynchings throughout the South in the late nineteenth and century twentieth centuries, this particular case of the lynching of a mother and son garnered national attention. In response, the local white newspaper in Okemah simply wrote, “while the general sentiment is adverse to the method, it is generally thought that the negroes got what would have been due them under due process of law.&quot; (The Okemah Ledger, May 4, 1911) George H. Farnum (photographer), Photograph, May 25, 1911. Wikimedia, http://commons.wikimedia.org/wiki/File:Lynching_of_Laura_Nelson_and_her_son_2.jpg. " class="wp-image-811" srcset="https://www.americanyawp.com/text/wp-content/uploads/Lynching_of_Laura_Nelson_and_her_son_2.jpg 1600w, https://www.americanyawp.com/text/wp-content/uploads/Lynching_of_Laura_Nelson_and_her_son_2-1000x666.jpg 1000w, https://www.americanyawp.com/text/wp-content/uploads/Lynching_of_Laura_Nelson_and_her_son_2-250x166.jpg 250w, https://www.americanyawp.com/text/wp-content/uploads/Lynching_of_Laura_Nelson_and_her_son_2-500x333.jpg 500w, https://www.americanyawp.com/text/wp-content/uploads/Lynching_of_Laura_Nelson_and_her_son_2-624x416.jpg 624w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /></a><figcaption class="wp-element-caption">This photograph captures the lynching of Laura and Lawrence Nelson, a mother and son, on May 25, 1911, in Okemah, Oklahoma. In response to national attention, the local white newspaper in Okemah simply wrote, “While the general sentiment is adverse to the method, it is generally thought that the negroes got what would have been due them under due process of law.&#8221; <a href="https://commons.wikimedia.org/wiki/File:Lynching_of_Laura_Nelson_and_her_son_2.jpg">Wikimedia</a>.</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Black activists and white allies worked to outlaw lynching. Ida B. Wells, an African American woman born in the last years of slavery and a pioneering anti-lynching advocate, lost three friends to a lynch mob in Memphis, Tennessee, in 1892. That year, Wells published <em>Southern Horrors: Lynch Law in All Its Phases</em>, a groundbreaking work that documented the South’s lynching culture and exposed the myth of the Black rapist. <sup><a href="#footnote_16_4405" id="identifier_16_4405" class="footnote-link footnote-identifier-link" title="Ida B. Wells, Crusade for Justice: The Autobiography of Ida B. Wells (Chicago: University of Chicago Press, 1970).">16</a></sup> The Tuskegee Institute and the NAACP both compiled and publicized lists of every reported lynching in the United States. In 1918, Representative Leonidas Dyer of Missouri introduced federal anti-lynching legislation that would have made local counties where lynchings took place legally liable for such killings. Throughout the early 1920s, the Dyer Bill was the subject of heated political debate, but, fiercely opposed by southern congressmen and unable to win enough northern champions, the proposed bill was never enacted.</p>
+
+
+
+<p class="wp-block-paragraph">Lynching was not only the form of racial violence that survived Reconstruction. White political violence continued to follow African American political participation and labor organization, however severely circumscribed. When the Populist insurgency created new opportunities for black political activism, white Democrats responded with terror. In North Carolina, Populists and Republicans &#8220;fused&#8221; together and won stunning electoral gains in 1896. Shocked White Democrats formed &#8220;Red Shirt&#8221; groups, paramilitary organizations dedicated to eradicating black political participation and restoring Democratic rule through violence and intimidation. Launching a self-described &#8220;white supremacy campaign&#8221; of violence and intimidation against black voters and officeholders during the 1898 state elections, the Red Shirts effectively took back state government. But municipal elections were not held that year in Wilmington, where Fusionists controlled city government. After manning armed barricades blocking black voters from entering the town to vote in the state elections, the Red Shirts drafted a &#8220;White Declaration of Independence&#8221; which declared &#8220;that that we will no longer be ruled and will never again be ruled, by men of African origin.&#8221; 457 white Democrats signed the document. They also issued a twelve-hour ultimatum that editor of the city&#8217;s black daily paper flee the city. The editor left, but it wasn&#8217;t enough. Twelve hours later, hundreds of Red Shirts raided the city&#8217;s armory and ransacked the newspaper office anyway. The mob swelled and turned on the city&#8217;s black neighborhood, destroying homes and businesses and opening fire on any Black person they found. Dozens were killed and hundreds more fled the city. The mob then forced the mayor, the city&#8217;s aldermen, and the police chief, at gun point, to immediately resign. To ensure their gains, the Democrats rounded up prominent fusionists, placed them on railroad cars, and, under armed guard, sent them out of the state. The mob installed and swore in their own replacements. It was a full-blown coup.</p>
+
+
+
+<p class="wp-block-paragraph">Lynching and organized terror campaigns were only the violent worst of the South&#8217;s racial world. Discrimination in employment and housing and the legal segregation of public and private life also reflected the rise of a new Jim Crow South. So-called Jim Crow laws legalized what custom had long dictated. Southern states and municipalities enforced racial segregation in public places and in private lives. Separate coach laws were some of the first such laws to appear, beginning in Tennessee in the 1880s. Soon schools, stores, theaters, restaurants, bathrooms, and nearly every other part of public life were segregated. So too were social lives. The sin of racial mixing, critics said, had to be heavily guarded against. Marriage laws regulated against interracial couples, and white men, ever anxious of relationships between Black men and white women, passed miscegenation laws and justified lynching as an appropriate extralegal tool to police the racial divide.</p>
+
+
+
+<p class="wp-block-paragraph">In politics, de facto limitations of Black voting had suppressed Black voters since Reconstruction. Whites stuffed ballot boxes and intimidated Black voters with physical and economic threats. And then, from roughly 1890 to 1908, southern states implemented de jure, or legal, disfranchisement. They passed laws requiring voters to pass literacy tests (which could be judged arbitrarily) and pay poll taxes (which hit poor white and poor Black Americans alike), effectively denying Black men the franchise that was supposed to have been guaranteed by the Fifteenth Amendment. Those responsible for such laws posed as reformers and justified voting restrictions as for the public good, a way to clean up politics by purging corrupt African Americans from the voting rolls.</p>
+
+
+
+<p class="wp-block-paragraph">With white supremacy secured, prominent white southerners looked outward for support. New South boosters hoped to confront post-Reconstruction uncertainties by rebuilding the South’s economy and convincing the nation that the South could be more than an economically backward, race-obsessed backwater. And as they did, they began to retell the history of the recent past. A kind of civic religion known as the “Lost Cause” glorified the Confederacy and romanticized the Old South. White southerners looked forward while simultaneously harking back to a mythic imagined past inhabited by contented and loyal slaves, benevolent and generous masters, chivalric and honorable men, and pure and faithful southern belles. Secession, they said, had little to do with the institution of slavery, and soldiers fought only for home and honor, not the continued ownership of human beings. The New South, then, would be built physically with new technologies, new investments, and new industries, but undergirded by political and social custom.</p>
+
+
+
+<p class="wp-block-paragraph">Henry Grady might have declared the Confederate South dead, but its memory pervaded the thoughts and actions of white southerners. Lost Cause champions overtook the South. Women’s groups, such as the United Daughters of the Confederacy, joined with Confederate veterans to preserve a pro-Confederate past. They built Confederate monuments and celebrated Confederate veterans on Memorial Day. Across the South, towns erected statues of General Robert E. Lee and other Confederate figures. By the turn of the twentieth century, the idealized Lost Cause past was entrenched not only in the South but across the country. In 1905, for instance, North Carolinian Thomas F. Dixon published a novel, <em>The Clansman</em>, which depicted the Ku Klux Klan as heroic defenders of the South against the corruption of African American and northern “carpetbag” misrule during Reconstruction. In 1915, acclaimed film director David W. Griffith adapted Dixon’s novel into the groundbreaking blockbuster film, <em>Birth of a Nation</em>. (The film almost singlehandedly rejuvenated the Ku Klux Klan.) The romanticized version of the antebellum South and the distorted version of Reconstruction dominated popular imagination. <sup><a href="#footnote_17_4405" id="identifier_17_4405" class="footnote-link footnote-identifier-link" title="Charles Reagan Wilson, Baptized in Blood: The Religion of the Lost Cause, 1865&ndash;1920 (Athens: University of Georgia Press, 1980).">17</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">While Lost Cause defenders mythologized their past, New South boosters struggled to wrench the South into the modern world. The railroads became their focus. The region had lagged behind the North in the railroad building boom of the midnineteenth century, and postwar expansion facilitated connections between the most rural segments of the population and the region’s rising urban areas. Boosters campaigned for the construction of new hard-surfaced roads as well, arguing that improved roads would further increase the flow of goods and people and entice northern businesses to relocate to the region. The rising popularity of the automobile after the turn of the century only increased pressure for the construction of reliable roads between cities, towns, county seats, and the vast farmlands of the South.</p>
+
+
+
+<p class="wp-block-paragraph">Along with new transportation networks, New South boosters continued to promote industrial growth. The region witnessed the rise of various manufacturing industries, predominantly textiles, tobacco, furniture, and steel. While agriculture—cotton in particular—remained the mainstay of the region’s economy, these new industries provided new wealth for owners, new investments for the region, and new opportunities for the exploding number of landless farmers to finally flee the land. Industries offered low-paying jobs but also opportunity for rural poor who could no longer sustain themselves through subsistence farming. Men, women, and children all moved into wage work. At the turn of the twentieth century, nearly one fourth of southern mill workers were children aged six to sixteen.</p>
+
+
+
+<p class="wp-block-paragraph">In most cases, as in most aspects of life in the New South, new factory jobs were racially segregated. Better-paying jobs were reserved for whites, while the most dangerous, labor-intensive, dirtiest, and lowest-paying positions were relegated to African Americans. African American women, shut out of most industries, found employment most often as domestic help for white families. As poor as white southern mill workers were, southern Black people were poorer. Some white mill workers could even afford to pay for domestic help in caring for young children, cleaning houses, doing laundry, and cooking meals. Mill villages that grew up alongside factories were whites-only, and African American families were pushed to the outer perimeter of the settlements.</p>
+
+
+
+<p class="wp-block-paragraph">That a “New South” emerged in the decades between Reconstruction and World War I is debatable. If measured by industrial output and railroad construction, the New South was a reality but if measured relative to the rest of the nation, it was a limited one. If measured in terms of racial discrimination, however, the New South looked much like the Old. Boosters such as Henry Grady said the South was done with racial questions but lynching and segregation and the institutionalization of Jim Crow exposed the South’s lingering racial obsessions. Meanwhile, most southerners still toiled in agriculture and still lived in poverty. Industrial development and expanding infrastructure, rather than re-creating the South, coexisted easily with white supremacy and an impoverished agricultural economy. The trains came, factories were built, and capital was invested, but the region remained mired in poverty and racial apartheid. Much of the “New South,” then, was anything but new.</p>
+
+
+
+<h1 class="wp-block-heading"><span id="V_Gender_Religion_and_Culture">V. Gender, Religion, and Culture</span></h1>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter"><a href="https://www.americanyawp.com/text/wp-content/uploads/Chi-fair-11-200809241.jpg"><img loading="lazy" decoding="async" width="1000" height="754" src="https://www.americanyawp.com/text/wp-content/uploads/Chi-fair-11-200809241-1000x754.jpg" alt="A photograph of visitors to the Columbian Exposition of 1893 enjoying the view of the Court of Honor from the roof of the Manufacturers Building. C.D. Arnold photo, Art Institute of Chicago, via Wikimedia " class="wp-image-2316" srcset="https://www.americanyawp.com/text/wp-content/uploads/Chi-fair-11-200809241-1000x754.jpg 1000w, https://www.americanyawp.com/text/wp-content/uploads/Chi-fair-11-200809241-250x188.jpg 250w, https://www.americanyawp.com/text/wp-content/uploads/Chi-fair-11-200809241-500x377.jpg 500w, https://www.americanyawp.com/text/wp-content/uploads/Chi-fair-11-200809241-624x471.jpg 624w, https://www.americanyawp.com/text/wp-content/uploads/Chi-fair-11-200809241.jpg 1440w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /></a><figcaption class="wp-element-caption">Visitors to the Columbian Exposition of 1893 took in the view of the Court of Honor from the roof of the Manufacturers Building. Art Institute of Chicago, via Wikimedia</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">In 1905, Standard Oil tycoon John D. Rockefeller donated $100,000 (about $2.5 million today) to the American Board of Commissioners for Foreign Missions. Rockefeller was the richest man in America but also one of the most hated and mistrusted. Even admirers conceded that he achieved his wealth through often illegal and usually immoral business practices. Journalist Ida Tarbell had made waves describing Standard Oil’s long-standing ruthlessness and predilections for political corruption. Clergymen, led by reformer Washington Gladden, fiercely protested the donation. A decade earlier, Gladden had asked of such donations, “Is this clean money? Can any man, can any institution, knowing its origin, touch it without being defiled?” Gladden said, “In the cool brutality with which properties are wrecked, securities destroyed, and people by the hundreds robbed of their little all to build up the fortunes of the multi-millionaires, we have an appalling revelation of the kind of monster that a human being may become.” <sup><a href="#footnote_18_4405" id="identifier_18_4405" class="footnote-link footnote-identifier-link" title="Washington Gladden, The New Idolatry and Other Discussions (New York: McClure, Phillips, 1905), 21.">18</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">Despite widespread criticism, the board accepted Rockefeller’s donation. Board president Samuel Capen did not defend Rockefeller, arguing that the gift was charitable and the board could not assess the origin of every donation, but the dispute shook Capen. Was a corporate background incompatible with a religious organization? The “tainted money debate” reflected questions about the proper relationship between religion and capitalism. With rising income inequality, would religious groups be forced to support either the elite or the disempowered? What was moral in the new industrial United States? And what obligations did wealth bring? Steel magnate Andrew Carnegie popularized the idea of a “gospel of wealth” in an 1889 article, claiming that “the true antidote for the temporary unequal distribution of wealth” was the moral obligation of the rich to give to charity. <sup><a href="#footnote_19_4405" id="identifier_19_4405" class="footnote-link footnote-identifier-link" title="Andrew Carnegie, &ldquo;Wealth,&rdquo; North American Review 391 (June 1889): 656, 660.">19</a></sup> Farmers and labor organizers, meanwhile, argued that God had blessed the weak and that new Gilded Age fortunes and corporate management were inherently immoral. As time passed, American churches increasingly adapted themselves to the new industrial order. Even Gladden came to accept donations from the so-called robber barons, such as the Baptist John D. Rockefeller, who increasingly touted the morality of business.</p>
+
+
+
+<p class="wp-block-paragraph">Secular knowledge-seeking and Gilded Age dollars increasingly muscled out the traditional role of religion in American higher education as well. The Gilded Age elite funneled their fortunes into new elite private institutions. The Morrill Land Grants of 1862 and 1890 subsidized new schools that emphasized practical knowledge in science, engineering, and agriculture. The 1890 Act also provided for Black colleges in states with segregated universities, nine years after Booker T. Washington founded the Tuskegee Institute in Alabama, a model of Black vocational education that Washington championed across the South and much of the country. Daniel Coit Gilman, meanwhile, borrowed the models of research-based graduate education from German universities—a popular destination for elite Americans who studied abroad—when he presided over the newly established Johns Hopkins University in 1876. At Harvard, educational reformer Charles William Elliot advocated for and modeled for the nation the replacement of a strictly guided classical curriculum with a more open-ended and practical-minded elective system. At the same time, women occupied a larger and larger percentage of American college students, either as students at separate women’s colleges or, increasingly, at co-educational institutions. Such trends, in many ways, mirrored emerging social and cultural forces in America, and women&#8217;s greater presence in American life&#8211;as typified by higher education&#8211;became sites for public discussion over the fate of traditional American masculinity. <sup><a href="#footnote_20_4405" id="identifier_20_4405" class="footnote-link footnote-identifier-link" title="George M. Marsden, The Soul of the American University: From Protestant Establishment to Established Nonbelief (New York: Oxford University Press, 1994); Julie A. Reuben, The Making of the Modern University: Intellectual Transformation and the Marginalization of Morality (Chicago: University of Chicago Press, 1996); John R. Thelin, A History of American Higher Education, 3rd edition (Baltimore: Johns Hopkins University Press, 2019).">20</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">The economic and social changes of the late nineteenth and early twentieth centuries—including increased urbanization, immigration, advancements in science and technology, patterns of consumption and the new availability of goods, and new awareness of economic, racial, and gender inequalities—challenged traditional gender norms. At the same time, urban spaces and shifting cultural and social values presented new opportunities to challenge traditional gender and sexual norms. Many women, carrying on a campaign that stretched long into the past, vied for equal rights. They became activists: they targeted municipal reforms, launched labor rights campaigns, and, above all, bolstered the suffrage movement.</p>
+
+
+
+<p class="wp-block-paragraph">Urbanization and immigration fueled anxieties that old social mores were being subverted and that old forms of social and moral policing were increasingly inadequate. The anonymity of urban spaces presented an opportunity in particular for female sexuality and for male and female sexual experimentation along a spectrum of orientations and gender identities. Anxiety over female sexuality reflected generational tensions and differences, as well as racial and class ones. As young women pushed back against social mores through premarital sexual exploration and expression, social welfare experts and moral reformers labeled such girls feeble-minded, believing even that such unfeminine behavior could be symptomatic of clinical insanity rather than free-willed expression. Generational differences exacerbated the social and familial tensions provoked by shifting gender norms. Youths challenged the norms of their parents’ generations by donning new fashions and enjoying the delights of the city. Women’s fashion loosed its physical constraints: corsets relaxed and hemlines rose. The newfound physical freedom enabled by looser dress was also mimicked in the pursuit of other freedoms.</p>
+
+
+
+<p class="wp-block-paragraph">While many women worked to liberate themselves, many, sometimes simultaneously, worked to uplift others. Women’s work against alcohol propelled temperance into one of the foremost moral reforms of the period. Middle-class, typically Protestant women based their assault on alcohol on the basis of their feminine virtue, Christian sentiment, and their protective role in the family and home. Others, like Jane Addams and settlement house workers, sought to impart a middle-class education on immigrant and working-class women through the establishment of settlement homes. Other reformers touted a “scientific motherhood”: the new science of hygiene was deployed as a method of both social uplift and moralizing, particularly of working-class and immigrant women.</p>
+
+
+<div class="wp-block-image">
+<figure class="alignleft"><a href="https://www.americanyawp.com/text/wp-content/uploads/Charlotte_Perkins_Gilman_3.jpg"><img loading="lazy" decoding="async" width="500" height="573" src="https://www.americanyawp.com/text/wp-content/uploads/Charlotte_Perkins_Gilman_3-500x573.jpg" alt="Taken a few years after the publication of “The Yellow Wallpaper,” this portrait photograph shows activist Charlotte Perkins Gilman’s feminine poise and respectability even as she sought massive change for women’s place in society. An outspoken supporter of women’s rights, Gilman’s works challenged the supposedly “natural” inferiority of women. Her short stories, novels, and poetry have been an inspiration to feminists for over a century. Photograph, 1895. Wikimedia, http://commons.wikimedia.org/wiki/File:Charlotte_Perkins_Gilman_3.jpg. " class="wp-image-808" srcset="https://www.americanyawp.com/text/wp-content/uploads/Charlotte_Perkins_Gilman_3-500x573.jpg 500w, https://www.americanyawp.com/text/wp-content/uploads/Charlotte_Perkins_Gilman_3-1000x1146.jpg 1000w, https://www.americanyawp.com/text/wp-content/uploads/Charlotte_Perkins_Gilman_3-250x286.jpg 250w, https://www.americanyawp.com/text/wp-content/uploads/Charlotte_Perkins_Gilman_3-624x715.jpg 624w, https://www.americanyawp.com/text/wp-content/uploads/Charlotte_Perkins_Gilman_3.jpg 1600w" sizes="auto, (max-width: 500px) 100vw, 500px" /></a><figcaption class="wp-element-caption">Taken a few years after the publication of “The Yellow Wallpaper,” this portrait photograph shows activist Charlotte Perkins Gilman’s feminine poise and respectability even as she sought massive change for women’s place in society. An outspoken supporter of women’s rights, Gilman’s works challenged the supposedly “natural” inferiority of women. <a href="https://commons.wikimedia.org/wiki/File:Charlotte_Perkins_Gilman_3.jpg">Wikimedia</a>.</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Women vocalized new discontents through literature. Charlotte Perkins Gilman’s short story “The Yellow Wallpaper” attacked the “naturalness” of feminine domesticity and critiqued Victorian psychological remedies administered to women, such as the “rest cure.” Kate Chopin’s <em>The Awakening</em>, set in the American South, likewise criticized the domestic and familial role ascribed to women by society and gave expression to feelings of malaise, desperation, and desire. Such literature directly challenged the status quo of the Victorian era’s constructions of femininity and feminine virtue, as well as established feminine roles.</p>
+
+
+
+<p class="wp-block-paragraph">While many men worried about female activism, they worried too about their own masculinity. To anxious observers, industrial capitalism was withering American manhood. Rather than working on farms and in factories, where young men formed physical muscle and spiritual grit, new generations of workers labored behind desks, wore white collars, and, in the words of Supreme Court Justice Oliver Wendell Holmes, appeared “black-coated, stiff-jointed, soft-muscled, [and] paste-complexioned.” <sup><a href="#footnote_21_4405" id="identifier_21_4405" class="footnote-link footnote-identifier-link" title="Michael S. Kimmel, Manhood in America: A Cultural History (New York: Oxford University Press, 2006), 41.">21</a></sup> Neurologist George Beard even coined a medical term, <em>neurasthenia</em>, for a new emasculated condition that was marked by depression, indigestion, hypochondria, and extreme nervousness. The philosopher William James called it “Americanitis.” Academics increasingly warned that America had become a nation of emasculated men.</p>
+
+
+
+<p class="wp-block-paragraph">Churches too worried about feminization. Women had always comprised a clear majority of church memberships in the United States, but now the theologian Washington Gladden said, “A preponderance of female influence in the Church or anywhere else in society is unnatural and injurious.” Many feared that the feminized church had feminized Christ himself. Rather than a rough-hewn carpenter, Jesus had been made “mushy” and “sweetly effeminate,” in the words of Walter Rauschenbusch. Advocates of a so-called muscular Christianity sought to stiffen young men’s backbones by putting them back in touch with their primal manliness. Pulling from contemporary developmental theory, they believed that young men ought to evolve as civilization evolved, advancing from primitive nature-dwelling to modern industrial enlightenment. To facilitate “primitive” encounters with nature, muscular Christians founded summer camps and outdoor boys’ clubs like the Woodcraft Indians, the Sons of Daniel Boone, and the Boy Brigades—all precursors of the Boy Scouts. Other champions of muscular Christianity, such as the newly formed Young Men’s Christian Association, built gymnasiums, often attached to churches, where youths could strengthen their bodies as well as their spirits. It was a Young Men’s Christian Association (YMCA) leader who coined the term <em>bodybuilding</em>, and others invented the sports of basketball and volleyball. <sup><a href="#footnote_22_4405" id="identifier_22_4405" class="footnote-link footnote-identifier-link" title="Norman Vance, The Sinews of the Spirit: The Ideal of Christian Manliness in Victorian Literature and Religious Thought (New York: Cambridge University Press, 1985).">22</a></sup></p>
+
+
+
+<p class="wp-block-paragraph">Muscular Christianity, though, was about even more than building strong bodies and minds. Many advocates also ardently championed Western imperialism, cheering on attempts to civilize non-Western peoples. Gilded Age men were encouraged to embrace a particular vision of masculinity connected intimately with the rising tides of nationalism, militarism, and imperialism. Contemporary ideals of American masculinity at the turn of the century developed in concert with the United States’ imperial and militaristic endeavors in the West and abroad. During the Spanish-American War in 1898, Teddy Roosevelt and his Rough Riders embodied the idealized image of the tall, strong, virile, and fit American man that simultaneously epitomized the ideals of power that informed the United States’ imperial agenda. Roosevelt and others like him believed a reinvigorated masculinity would preserve the American race’s superiority against foreign foes and the effeminizing effects of overcivilization.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter"><a href="https://www.americanyawp.com/text/wp-content/uploads/Luna-Park-11.jpg"><img loading="lazy" decoding="async" width="1000" height="562" src="https://www.americanyawp.com/text/wp-content/uploads/Luna-Park-11-1000x562.jpg" alt="Amusement-hungry Americans flocked to new entertainments at the turn of the twentieth century. In this early-twentieth century photograph, visitors enjoy Luna Park, one of the original amusement parks on Brooklyn's famous Coney Island. Visitors to Coney Island's Luna Park, ca.1910-1915. Via Library of Congress (LC-B2- 2240-13)." class="wp-image-2492" srcset="https://www.americanyawp.com/text/wp-content/uploads/Luna-Park-11-1000x562.jpg 1000w, https://www.americanyawp.com/text/wp-content/uploads/Luna-Park-11-250x140.jpg 250w, https://www.americanyawp.com/text/wp-content/uploads/Luna-Park-11-500x281.jpg 500w, https://www.americanyawp.com/text/wp-content/uploads/Luna-Park-11-624x350.jpg 624w, https://www.americanyawp.com/text/wp-content/uploads/Luna-Park-11.jpg 1222w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /></a><figcaption class="wp-element-caption">Amusement-hungry Americans flocked to new entertainments at the turn of the twentieth century. In this early-twentieth-century photograph, visitors enjoy Luna Park, one of the original amusement parks on Brooklyn&#8217;s famous Coney Island. Visitors to Coney Island&#8217;s Luna Park, ca.1910-1915. Library of Congress (LC-B2- 2240-13).</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">But while many fretted about traditional American life, others lost themselves in new forms of mass culture. Vaudeville signaled new cultural worlds. A unique variety of popular entertainments, these traveling circuit shows first appeared during the Civil War and peaked between 1880 and 1920. Vaudeville shows featured comedians, musicians, actors, jugglers, and other talents that could captivate an audience. Unlike earlier rowdy acts meant for a male audience that included alcohol, vaudeville was considered family-friendly, “polite” entertainment, though the acts involved offensive ethnic and racial caricatures of African Americans and recent immigrants. Vaudeville performances were often small and quirky, though venues such as the renowned Palace Theatre in New York City signaled true stardom for many performers. Popular entertainers such as silent film star Charlie Chaplin and magician Harry Houdini made names for themselves on the vaudeville circuit. But if live entertainment still captivated audiences, others looked to entirely new technologies.</p>
+
+
+
+<p class="wp-block-paragraph">By the turn of the century, two technologies pioneered by Edison—the phonograph and motion pictures—stood ready to revolutionize leisure and help create the mass entertainment culture of the twentieth century. The phonograph was the first reliable device capable of recording and reproducing sound. But it was more than that. The phonograph could create multiple copies of recordings, sparking a great expansion of the market for popular music. Although the phonograph was a technical success, Edison at first had trouble developing commercial applications for it. He thought it might be used for dictation, recording audio letters, preserving speeches and dying words of great men, producing talking clocks, or teaching elocution. He did not anticipate that its greatest use would be in the field of mass entertainment, but Edison’s sales agents soon reported that many phonographs were being used for just that, especially in so-called phonograph parlors, where customers could pay a nickel to hear a piece of music. By the turn of the century, Americans were purchasing phonographs for home use. Entertainment became the phonograph’s major market.</p>
+
+
+
+<p class="wp-block-paragraph">Inspired by the success of the phonograph as an entertainment device, Edison decided in 1888 to develop “an instrument which does for the Eye what the phonograph does for the Ear.” In 1888, he patented the concept of motion pictures. In 1889, he innovated the rolling of film. By 1891, he was exhibiting a motion-picture camera (a <em>kinetograph</em>) and a viewer (a <em>kinetoscope</em>). By 1894, the Edison Company had produced about seventy-five films suitable for sale and viewing. They could be viewed through a small eyepiece in an arcade or parlor. They were short, typically about three minutes long. Many of the early films depicted athletic feats and competitions. One 1894 film, for example, showed a six-round boxing match. The catalog description gave a sense of the appeal it had for male viewers: “Full of hard fighting, clever hits, punches, leads, dodges, body blows and some slugging.” Other early kinetoscope subjects included Indian dances, nature and outdoor scenes, re-creations of historical events, and humorous skits. By 1896, the Edison Vitascope could project film, shifting audiences away from arcades and pulling them into theaters. Edison’s film catalog meanwhile grew in sophistication. He sent filmmakers to distant and exotic locales like Japan and China. Long-form fictional films created a demand for “movie stars,” such as the glamorous Mary Pickford, the swashbuckling Douglas Fairbanks, the acrobatic comedian Buster Keaton, who began to appear in the popular imagination beginning around 1910. Alongside professional boxing and baseball, the film industry was creating the modern culture of celebrity that would characterize twentieth-century mass entertainment. <sup><a href="#footnote_23_4405" id="identifier_23_4405" class="footnote-link footnote-identifier-link" title="Hochfelder, &ldquo;Edison and the Age of Invention,&rdquo; 499&ndash;517.">23</a></sup></p>
+
+
+
+<h1 class="wp-block-heading"><span id="VI_Conclusion">VI. Conclusion</span></h1>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter"><a href="https://www.americanyawp.com/text/wp-content/uploads/Chicago_Worlds_Columbian_Exposition_1893.jpg"><img loading="lazy" decoding="async" width="1000" height="798" src="https://www.americanyawp.com/text/wp-content/uploads/Chicago_Worlds_Columbian_Exposition_1893-1000x798.jpg" alt="Photograph of the neoclassical buildings of the White City at the 1893 Columbian Exposition in Chicago. " class="wp-image-835" srcset="https://www.americanyawp.com/text/wp-content/uploads/Chicago_Worlds_Columbian_Exposition_1893-1000x798.jpg 1000w, https://www.americanyawp.com/text/wp-content/uploads/Chicago_Worlds_Columbian_Exposition_1893-250x199.jpg 250w, https://www.americanyawp.com/text/wp-content/uploads/Chicago_Worlds_Columbian_Exposition_1893-500x399.jpg 500w, https://www.americanyawp.com/text/wp-content/uploads/Chicago_Worlds_Columbian_Exposition_1893-624x498.jpg 624w, https://www.americanyawp.com/text/wp-content/uploads/Chicago_Worlds_Columbian_Exposition_1893.jpg 1600w" sizes="auto, (max-width: 1000px) 100vw, 1000px" /></a><figcaption class="wp-element-caption">Designers of the 1893 Columbian Exposition in Chicago built the White City in a neoclassical architectural style. The integrated design of buildings, walkways, and landscapes propelled the burgeoning City Beautiful movement. The Fair itself was a huge success, bringing more than twenty-seven million people to Chicago and helping to establish the ideology of American exceptionalism. <a href="https://commons.wikimedia.org/wiki/File:Chicago_World%27s_Columbian_Exposition_1893.jpg">Wikimedia</a>.</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">After enduring four bloody years of warfare and a strained, decade-long effort to reconstruct the defeated South, the United States abandoned itself to industrial development. Businesses expanded in scale and scope. The nature of labor shifted. A middle class rose. Wealth concentrated. Immigrants crowded into the cities, which grew upward and outward. The Jim Crow South stripped away the vestiges of Reconstruction, and New South boosters papered over the scars. Industrialists hunted profits. Evangelists appealed to people’s morals. Consumers lost themselves in new goods and new technologies. Women emerging into new urban spaces embraced new social possibilities. In all of its many facets, by the turn of the twentieth century, the United States had been radically transformed. And the transformations continued to ripple outward into the West and overseas, and inward into radical protest and progressive reforms. For Americans at the twilight of the nineteenth century and the dawn of the twentieth, a bold new world loomed.</p>
+
+
+
+<h1 class="wp-block-heading"><span id="VIInbspPrimary_Sources">VII.&nbsp;Primary Sources</span></h1>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.americanyawp.com/reader/18-industrial-america/andrew-carnegie-on-the-triumph-of-america-1885/">1. Andrew Carnegie on “The Triumph of America” (1885)</a></p>
+
+
+
+<p class="wp-block-paragraph"><em>Steel magnate Andrew Carnegie celebrated and explored American economic progress in this 1885 article, later reprinted in his 1886 book,&nbsp;</em>Triumphant Democracy.<a href="https://www.americanyawp.com/reader/18-industrial-america/henry-grady-on-the-new-south-1886/">2. Henry Grady on the New South (1886)</a></p>
+
+
+
+<p class="wp-block-paragraph"><em>Atlanta newspaperman and apostle of the “New South,” Henry Grady, won national recognition for his December 21, 1886 speech to the New England Society in New York City.</em><a href="https://www.americanyawp.com/reader/18-industrial-america/ida-b-wells-barnett-lynch-law-in-america-1900/">3. Ida B. Wells-Barnett, “Lynch Law in America” (1900)</a></p>
+
+
+
+<p class="wp-block-paragraph"><em>Ida B. Wells-Barnett, born enslaved in Mississippi, was a pioneering activist and journalist. She did much to expose the epidemic of lynching in the United States and her writing and research exploded many of the justifications—particularly&nbsp;the rape of white women by Black men—commonly offered to justify the practice.</em><a href="https://www.americanyawp.com/reader/18-industrial-america/henry-adams-the-education-of-henry-adams-1918/">4. Henry Adams,&nbsp;<em>The Education of Henry Adams</em>&nbsp;(1918)</a></p>
+
+
+
+<p class="wp-block-paragraph"><em>Henry Adams, the great grandson of President John Adams, the grandson of President John Quincy Adams, the son of a major American diplomat, and an accomplished Harvard historian, writing in the third person, describes his experience at the Great Exposition in Paris in 1900 and writes of his encounter with “forces totally new.”</em><a href="https://www.americanyawp.com/reader/18-industrial-america/charlotte-perkins-gilman-why-i-wrote-the-yellow-wallpaper-1913/">5. Charlotte Perkins Gilman, “Why I Wrote&nbsp;<em>The Yellow Wallpaper</em>” (1913)</a></p>
+
+
+
+<p class="wp-block-paragraph"><em>Charlotte Perkins Gilman won much attention in 1892 for publishing “The Yellow Wallpaper,” a semi-autobiographical short story dealing with mental health and contemporary social expectations for women. In the following piece, Gilman reflected on writing and publishing the piece.</em><a href="https://www.americanyawp.com/reader/18-industrial-america/jacob-riis-how-the-other-half-lives-1890/">6. Jacob Riis,&nbsp;<em>How the Other Half Lives</em>&nbsp;(1890)</a></p>
+
+
+
+<p class="wp-block-paragraph"><em>Jacob Riis, a Danish immigrant, combined photography and journalism into a powerful indictment of poverty in America. His 1890,&nbsp;</em>How the Other Half Lives&nbsp;<em>shocked Americans with its raw depictions of urban slums. Here, he describes poverty in New York.</em><a href="https://www.americanyawp.com/reader/18-industrial-america/rose-cohen-on-the-world-beyond-her-immigrant-neighborhood-ca-1897-1918/">7. Rose Cohen on the World Beyond her Immigrant Neighborhood (ca.1897/1918)</a></p>
+
+
+
+<p class="wp-block-paragraph"><em>Rose Cohen was born in Russia in 1880 as Rahel Golub. She immigrated to the United States in 1892 and lived in a Russian Jewish neighborhood in New York’s Lower East Side. Here, she writes about her encounter with the world outside of her ethnic neighborhood.</em><a href="https://www.americanyawp.com/reader/18-industrial-america/mulberry-street-new-york-city11/">8. Mulberry Street (ca. 1900)</a></p>
+
+
+
+<p class="wp-block-paragraph"><em>At the turn of&nbsp;the&nbsp;century,&nbsp;New York City’s Lower East Side&nbsp;</em><em>became the most densely packed urban area in the world. This&nbsp;colorized photomechanical&nbsp;print from the Detroit Photographic depicts daily life on Mulberry Street, the area’s central artery.</em><a href="https://www.americanyawp.com/reader/18-industrial-america/luna-park/">9. Coney Island (ca. 1910-1915)</a></p>
+
+
+
+<p class="wp-block-paragraph"><em>Amusement-hungry Americans flocked to new entertainments at the turn of the twentieth century. In this early-twentieth century photograph, visitors enjoy Luna Park, one of the original amusement parks on Brooklyn’s famous Coney Island.&nbsp;</em></p>
+
+
+
+<h1 class="wp-block-heading"><span id="VIII_ReferencenbspMaterial">VIII. Reference&nbsp;Material</span></h1>
+
+
+
+<p class="wp-block-paragraph">This chapter was edited by David Hochfelder, with content contributions by Jacob Betz, David Hochfelder, Gerard Koeppel, Scott Libson, Kyle Livie, Paul Matzko, Isabella Morales, Andrew Robichaud, Kate Sohasky, Joseph Super, Susan Thomas, Shawn Varghese, Kaylynn Washnock, and Kevin Young.</p>
+
+
+
+<p class="wp-block-paragraph">Recommended citation: Jacob Betz et al., “Life in Industrial America,” David Hochfelder, ed., in <em>The American Yawp</em>, eds. Joseph Locke and Ben Wright (Stanford, CA: Stanford University Press, 2018).</p>
+
+
+
+<p class="wp-block-paragraph">&nbsp;Recommended Reading</p>
+
+
+
+<ul class="wp-block-list">
+<li>Ayers, Edward. <em>The Promise of the New South.</em> New York: Oxford University Press, 1992.</li>
+
+
+
+<li>Beckert, Sven. <em>Monied Metropolis: New York City and the Consolidation of the American Bourgeoisie, 1850–1896.</em> Cambridge, UK: Cambridge University Press, 2001.</li>
+
+
+
+<li>Bederman, Gail. <em>Manliness and Civilization: A Cultural History of Gender and Race in the United States, 1880–1917.</em> Chicago: University of Chicago Press, 1995.</li>
+
+
+
+<li>Blight, David. <em>Race and Reunion: The Civil War in American Memory.</em> Cambridge, MA: Harvard University Press, 2001.</li>
+
+
+
+<li>Briggs, Laura. “The Race of Hysteria: ‘Overcivilization’ and the ‘Savage’ Woman in Late Nineteenth-Century Obstetrics and Gynecology.” <em>American Quarterly</em> 52 (June 2000). 246–273.</li>
+
+
+
+<li>Chauncey, George. <em>Gay New York: Gender, Urban Culture, and the Making of the Gay Male World, 1890–1940.</em> New York: Basic Books, 1995.</li>
+
+
+
+<li>Cole, Stephanie, and Natalie J. Ring, eds. <em>The Folly of Jim Crow: Rethinking the Segregated South.</em> College Station: Texas A&amp;M University Press, 2012.</li>
+
+
+
+<li>Cott, Nancy. <em>The Grounding of Modern Feminism.</em> New Haven, CT: Yale University Press, 1987.</li>
+
+
+
+<li>Cronon, William. <em>Nature’s Metropolis: Chicago and the Great West.</em> New York: Norton, 1991.</li>
+
+
+
+<li>Edwards, Rebecca. <em>New Spirits: Americans in the Gilded Age, 1865–1905.</em> New York: Oxford University Press, 2005.</li>
+
+
+
+<li>Gilmore, Glenda Elizabeth. <em>Gender and Jim Crow: Women and the Politics of White Supremacy in North Carolina, 1896–1920.</em> Chapel Hill: University of North Carolina Press, 1996.</li>
+
+
+
+<li>Gutman, Herbert. <em>Work, Culture and Society in Industrializing America: Essays in American Working-Class and Social History.</em> New York: Knopf, 1976.</li>
+
+
+
+<li>Hale, Grace Elizabeth. <em>Making Whiteness: The Culture of Segregation in the South, 1890–1940.</em> New York: Pantheon Books, 1998.</li>
+
+
+
+<li>Hicks, Cheryl. <em>Talk with You Like a Woman: African American Women, Justice, and Reform in New York, 1890–1935.</em> Chapel Hill: University of North Carolina Press, 2010.</li>
+
+
+
+<li>Kasson, John F. <em>Amusing the Million: Coney Island at the Turn of the Century.</em> New York: Hill and Wang, 1978.</li>
+
+
+
+<li>Leach, William. <em>Land of Desire: Merchants, Power, and the Rise of a New American Culture.</em> New York: Random House, 1993.</li>
+
+
+
+<li>Lears, T. J. Jackson. <em>No Place of Grace: Antimodernism and the Transformation of American Culture, 1880–1920.</em> Chicago: University of Chicago Press, 1981.</li>
+
+
+
+<li>Odem, Mary. <em>Delinquent Daughters: Protecting and Policing Adolescent Female Sexuality in the United States, 1885–1920.</em> Chapel Hill: University of North Carolina Press, 1995.</li>
+
+
+
+<li>Peiss, Kathy. <em>Cheap Amusements. Working Women and Leisure in Turn-of-the-Century New York.</em> Philadelphia: Temple University Press, 1986.</li>
+
+
+
+<li>Peiss, Kathy. <em>Hope in a Jar: The Making of America’s Beauty Culture.</em> Philadelphia: University of Pennsylvania Press, 1999.</li>
+
+
+
+<li>Putney, Clifford. <em>Manhood and Sports in Protestant America, 1880–1920.</em> Cambridge, MA: Harvard University Press, 2001.</li>
+
+
+
+<li>Silber, Nina. <em>The Romance of Reunion: Northerners and the South, 1865–1900.</em> Chapel Hill: University of North Carolina Press, 1997.</li>
+
+
+
+<li>Strouse, Jean. <em>Alice James: A Biography.</em> New York: Houghton Mifflin, 1980.</li>
+
+
+
+<li>Trachtenberg, Alan. <em>The Incorporation of America: Culture and Society in the Gilded Age.</em> New York: Hill and Wang, 2007.</li>
+
+
+
+<li>Woodward, C. Vann. <em>Origins of the New South, 1877–1913.</em> Baton Rouge: LSU Press, 1951.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Notes</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+<ol class="footnotes"><li id="footnote_1_4405" class="footnote">Rudyard Kipling, <em>The Works of Rudyard Kipling, Volume II</em> (New York: Doubleday, 1899), 141.<span class="footnote-back-link-wrapper">[<a href="#identifier_1_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_2_4405" class="footnote">For the transformation of Chicago, see William Cronon’s defining work, <em>Nature’s Metropolis: Chicago and the West</em> (New York: Norton, 1991).<span class="footnote-back-link-wrapper">[<a href="#identifier_2_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_3_4405" class="footnote">See Richard White, <em>Railroaded: The Transcontinentals and the Making of Modern America</em> (New York: Norton, 2011).<span class="footnote-back-link-wrapper">[<a href="#identifier_3_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_4_4405" class="footnote">Cronon, <em>Nature’s Metropolis</em>, 239.<span class="footnote-back-link-wrapper">[<a href="#identifier_4_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_5_4405" class="footnote">David Hochfelder, “Edison and the Age of Invention,” in <em>A Companion to the Reconstruction Presidents 1865–1881</em>, ed. Edward O. Frantz (Chichester, UK: Blackwell, 2014), 499.<span class="footnote-back-link-wrapper">[<a href="#identifier_5_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_6_4405" class="footnote">Ibid., 499–517.<span class="footnote-back-link-wrapper">[<a href="#identifier_6_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_7_4405" class="footnote">William L. Riordon, <em>Plunkitt of Tammany Hall: A Series of Very Plain Talks on Very Practical Politics</em> (New York: McClure, Phillips, 1905).<span class="footnote-back-link-wrapper">[<a href="#identifier_7_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_8_4405" class="footnote">Kenyon L. Butterfield, <em>Chapters in Rural Progress</em> (Chicago: University of Chicago Press, 1908), 15.<span class="footnote-back-link-wrapper">[<a href="#identifier_8_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_9_4405" class="footnote">L. H. Bailey, <em>The Harvest of the Year to the Tiller of the Soil</em> (New York: Macmillan, 1927), 60.<span class="footnote-back-link-wrapper">[<a href="#identifier_9_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_10_4405" class="footnote">Oscar Osburn Winther, “The Rise of Metropolitan Los Angeles, 1870–1900,” <em>Huntington Library Quarterly</em> 10 (August 1947), 391-405.<span class="footnote-back-link-wrapper">[<a href="#identifier_10_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_11_4405" class="footnote">“Chamber Meeting,” Glendora <em>Gleaner</em>, September 28, 1923.<span class="footnote-back-link-wrapper">[<a href="#identifier_11_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_12_4405" class="footnote">Henry Grady, <em>The Complete Orations and Speeches of Henry Grady</em>, ed. Edwin DuBois Shurter (New York: Hinds, Noble and Eldredge, 1910), 7.<span class="footnote-back-link-wrapper">[<a href="#identifier_12_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_13_4405" class="footnote">William Fitzhugh Brundage, <em>Lynching in the New South: Georgia and Virginia, 1880–1930</em> (Champaign: University of Illinois Press, 1993), 82–84.<span class="footnote-back-link-wrapper">[<a href="#identifier_13_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_14_4405" class="footnote">Grace Elizabeth Hale, <em>Making Whiteness: The Culture of Segregation in the South, 1890–1940</em> (New York: Pantheon Books, 1998), 201.<span class="footnote-back-link-wrapper">[<a href="#identifier_14_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_15_4405" class="footnote">Jacquelyn Dowd Hall, <em>Revolt Against Chivalry: Jessie Daniel Ames and the Women’s Campaign Against Lynching</em> (New York: Columbia University Press, 1993), 195.<span class="footnote-back-link-wrapper">[<a href="#identifier_15_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_16_4405" class="footnote">Ida B. Wells, <em>Crusade for Justice: The Autobiography of Ida B. Wells</em> (Chicago: University of Chicago Press, 1970).<span class="footnote-back-link-wrapper">[<a href="#identifier_16_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_17_4405" class="footnote">Charles Reagan Wilson, <em>Baptized in Blood: The Religion of the Lost Cause, 1865–1920</em> (Athens: University of Georgia Press, 1980).<span class="footnote-back-link-wrapper">[<a href="#identifier_17_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_18_4405" class="footnote">Washington Gladden, <em>The New Idolatry and Other Discussions</em> (New York: McClure, Phillips, 1905), 21.<span class="footnote-back-link-wrapper">[<a href="#identifier_18_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_19_4405" class="footnote">Andrew Carnegie, “Wealth,” <em>North American Review</em> 391 (June 1889): 656, 660.<span class="footnote-back-link-wrapper">[<a href="#identifier_19_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_20_4405" class="footnote">George M. Marsden, <em>The Soul of the American University: From Protestant Establishment to Established Nonbelief</em> (New York: Oxford University Press, 1994); Julie A. Reuben, <em>The Making of the Modern University: Intellectual Transformation and the Marginalization of Morality</em> (Chicago: University of Chicago Press, 1996); John R. Thelin, <em>A History of American Higher Education, 3rd edition</em> (Baltimore: Johns Hopkins University Press, 2019).<span class="footnote-back-link-wrapper">[<a href="#identifier_20_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_21_4405" class="footnote">Michael S. Kimmel, <em>Manhood in America: A Cultural History</em> (New York: Oxford University Press, 2006), 41.<span class="footnote-back-link-wrapper">[<a href="#identifier_21_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_22_4405" class="footnote">Norman Vance, <em>The Sinews of the Spirit: The Ideal of Christian Manliness in Victorian Literature and Religious Thought</em> (New York: Cambridge University Press, 1985).<span class="footnote-back-link-wrapper">[<a href="#identifier_22_4405" class="footnote-link footnote-back-link">↩</a>]</span></li><li id="footnote_23_4405" class="footnote">Hochfelder, “Edison and the Age of Invention,” 499–517.<span class="footnote-back-link-wrapper">[<a href="#identifier_23_4405" class="footnote-link footnote-back-link">↩</a>]</span></li></ol>					</div><!-- .entry-content -->
+		<footer class="entry-meta">
+					</footer><!-- .entry-meta -->
+	</article><!-- #post -->
+                                  
+<div id="comments" class="comments-area">
+
+	
+	
+	
+</div><!-- #comments .comments-area -->			
+		</div><!-- #content -->
+	</div><!-- #primary -->
+
+
+		</div><!-- #main .wrapper -->
+	<footer id="colophon" role="contentinfo">
+		<!-- --> <div class="site-info">
+			<center>
+			<a href="http://wordpress.org/" title="Semantic Personal Publishing Platform"></a><a href="http://creativecommons.org/licenses/by-sa/4.0/"><img src="https://www.americanyawp.com/text/wp-content/uploads/cc_footer_icon.jpg" alt="Creation Commons Attribution-ShareAlike 2.0 Generic (CC BY-SA 2.0)"></a><a href="https://www.sup.org/books/title/?id=27850"><img src="https://www.americanyawp.com/text/wp-content/uploads/SUP_footer_logo.jpg" alt="Stanford University Press"></a></a><P>
+</center>
+		</div><!-- --> <!-- .site-info --> 
+	</footer><!-- #colophon -->
+</div><!-- #page -->
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/text/*"},{"not":{"href_matches":["/text/wp-*.php","/text/wp-admin/*","/text/wp-content/uploads/*","/text/wp-content/*","/text/wp-content/plugins/*","/text/wp-content/themes/twentytwelve-child/*","/text/wp-content/themes/twentytwelve/*","/text/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="toc-front-js" src="https://www.americanyawp.com/text/wp-content/plugins/table-of-contents-plus/assets/front.min.js?ver=202608.2"></script>
+<script id="twentytwelve-navigation-js" src="https://www.americanyawp.com/text/wp-content/themes/twentytwelve/js/navigation.js?ver=1.0"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://www.americanyawp.com/text/wp-includes/js/wp-emoji-release.min.js?ver=7.1"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://www.americanyawp.com/text/wp-includes/js/wp-emoji-loader.min.js
+</script>
+
+
+<!-- Google tag (gtag.js) added 12/15/23 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EGN6K88JDV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-EGN6K88JDV');
+</script>
+
+<!-- 
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-25687043-1']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script> -->
+
+</body>
+</html>

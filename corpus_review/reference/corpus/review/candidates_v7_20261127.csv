@@ -1,0 +1,46 @@
+candidate_id,domain,title,chatgpt_grade,decision,reason,raw_used,source_ids
+yawp,History,The American Yawp,A,승인,"CC BY-SA 4.0(사이트 Open 정책), robots.txt가 장 페이지 허용. 1판(보관본) 30장. 기존 Corpus 13-gram 겹침 0. v4 회차 '중복·관련성 낮음' 판정은 2-B-1의 미국사 공백 확인으로 재검토",americanyawp.com 장 HTML 30개,american-yawp-ch01~ch30
+etsu-world-1500,History,World History Since 1500 – ETSU,A,제외,bepress Digital Commons 저장소 — v5 회차에서 bepress(Elsevier 약관) 자료를 제외한 기준 적용,,
+traces-archaeology,History,Traces: An Open Invitation to Archaeology,B,보류,CC BY-NC 4.0 확인. 전문 PDF가 LibreTexts '@api/deki/pages' API 경로로만 제공 → 외부 API 사용은 TA 확인 필요,,
+hominini,History,The History of Our Tribe: Hominini,B,승인,CC BY-NC-SA 4.0. BCcampus 페이지 대신 eCampusOntario 저장소(약관 확인된 저장소) PDF 사용,eCampusOntario 260 PDF,welker-history-of-our-tribe-hominini
+bioanth-brief,History,Biological Anthropology: A Brief Introduction,B,보류,ASCCC 페이지는 디렉터리 — 실제 호스트·판본 미확인,,
+nara-founding,History,National Archives – Founding Documents,A,부분 승인,공공 영역. 독립선언문·권리장전·수정조항 11–27 승인. 헌법 원문 전사는 평가 문항(헌법 전문 인용)과 3% 겹침으로 자동 제외 → 사람 검토 필요,archives.gov transcript HTML 4개,nara-declaration-transcript; nara-bill-of-rights-transcript; nara-amendments-11-27 (제외: nara-constitution-transcript)
+phronesis,Philosophy,Phronesis: An Ethics Primer with Readings,B,보류,pressbooks.pub 403(우회 안 함). 수록 원전 읽기 자료의 별도 저작권 확인도 필요,,
+levin-ethics,Philosophy,Introduction to Ethics – Noah Levin,A,보류,ASCCC 페이지는 디렉터리 — 실제 호스트·라이선스 미확인,,
+matthews-ethics-gh,Philosophy,Ethics – G. W. Matthews (GitHub),A,보류(다음 회차),CC BY-SA 4.0 표기 확인. 원문이 R Markdown 원고라 가공 규칙(코드 블록·YAML 제거) 구현 필요,,
+rebus-phil-religion,Philosophy,Philosophy of Religion – Rebus,A,승인,CC BY 4.0. press.rebus.community는 403 → eCampusOntario 저장소 PDF 사용,eCampusOntario 877 PDF,rebus-intro-phil-religion
+world-religions-ss,Philosophy,World Religions: The Spirit Searching,B,보류,pressbooks.pub 403(우회 안 함),,
+vancleave-logic,Philosophy,Introduction to Logic and Critical Thinking 2e,A,제외(자동),LibreTexts 2e 대신 eCampusOntario v1.4(CC BY 4.0) 등록 → 가공본에 'answer key' 문구 패턴이 남아 진실성 규칙으로 자동 제외(연습 해답 구간 추정),eCampusOntario 314 PDF,vancleave-logic-critical-thinking-v14 (removed)
+openlogic,Philosophy,Open Logic Project,A,보류,CC BY 4.0. 메타논리 중심이라 범위 대비 규모가 크고 LaTeX 원고라 가공 규칙 필요,,
+forallx-calgary,Philosophy,forall x: Calgary,A,보류,기존 활성 자료 Magnus forall x의 개작본(중복 우려). v4 회차 '권한 불명확' 판정 이력,,
+gutenberg,Philosophy,Project Gutenberg,C,보류,저장소(개별 작품 미선정). 사이트 503·robots.txt 제한. 작품별 PD 확인·선정 기준 필요,,
+wikisource,Philosophy,Wikisource,C,보류,저장소(개별 작품 미선정). 위키미디어 비위키백과 프로젝트 수집 방식은 TA 확인 필요,,
+conan,Law,Constitution Annotated,A,제외(자동) — 사람 검토 필요,"공공 영역(CRS, S. Doc. 117-12, 2022). 판례 목록·색인 제외 가공 후 15,661청크. 평가 문항 M-HIS-04746(헌법 전문 인용)과 3% 약한 겹침 → 원본 진실성 표시가 남아 자동 제외(v4 OpenStax American Government와 같은 규칙)",GovInfo GPO-CONAN-2022 PDF,us-constitution-annotated-2022 (removed)
+cali-conlaw-twist,Law,Constitutional Law with a Twist (CALI),B,보류,cali.org 403(우회 안 함),,
+cali-liberty,Law,"Liberty, Equality, and Due Process (CALI)",B,제외,v4b 회차에서 평가 문항 M-HIS-05045와 39.6% 겹쳐 자동 제외된 자료. 이번 접속은 연결 오류,,
+h2o-civpro-2025,Law,Civil Procedure 2025 – H2O,B,보류,opencasebook.org 403·robots.txt 제한(우회 안 함),,
+cali-civpro-pleading,Law,Civil Procedure: Pleading (CALI),A,보류,연결 오류. v4 회차 '권한 불명확' 판정 이력,,
+h2o-bruckner-contracts,Law,Bruckner Contracts 2024 – H2O,B,보류,opencasebook.org 403·robots.txt 제한,,
+h2o-story-contract,Law,The Story of Contract Law: Formation – H2O,B,보류,about.opencasebook.org 403·robots.txt 제한,,
+wikibooks-pil,Law,Public International Law (Wikibooks),A,보류,"CC BY-SA 4.0. robots.txt가 /w/·/api/ 제한, 위키미디어 비위키백과 프로젝트 수집 방식은 TA 확인 필요",,
+h2o-intl-comp-law,Law,Introduction to International & Comparative Law – H2O,B,보류,opencasebook.org 403·robots.txt 제한,,
+uscourts-opinions,Law,United States Courts Opinions,A,보류,컬렉션(개별 판결 미선정). 판결 선정 기준이 없으면 평가 문항 맞춤 수집 위험,,
+wsu-learning,Psychology,Principles of Learning and Behavior – WSU,B,보류,"wsu.pressbooks.pub 403(우회 안 함), eCampusOntario 미확인",,
+bccampus-socpsych,Psychology,Principles of Social Psychology – BCcampus,B,제외,같은 책(1st International ed.)이 v6에서 '정답 표기 문구'로 자동 제외. 이번에 eCampusOntario의 원저(Stangor v1.0)도 같은 패턴으로 자동 제외,eCampusOntario 608 PDF,stangor-social-psychology-principles-v1 (removed)
+wsu-disorders,Psychology,Fundamentals of Psychological Disorders – WSU,B,대체 승인,"wsu.pressbooks.pub 403. 같은 분야(이상심리)의 Cummings 'Abnormal Psychology'(CC BY-NC-SA 4.0, WSU 판을 원 OER로 포함)를 eCampusOntario에서 사용",eCampusOntario 686 PDF,cummings-abnormal-psychology
+petersen-assessment,Psychology,Principles of Psychological Assessment,A,보류(다음 회차),CC BY 4.0(LICENSE). 원문이 Quarto 원고(.qmd)라 가공 규칙 필요. 검사 도구 문항 자체는 제외 대상,,
+rmip3,Psychology,Research Methods in Psychology – 3rd American Edition,A,승인,CC BY-NC-SA 4.0(판별 표기). eCampusOntario 683 PDF,eCampusOntario 683 PDF,price-research-methods-psych-3am
+noba,Psychology,Noba Psychology Project,B,보류,"이용약관 확인 불가(페이지 내용 없음), v4 회차 '권한 불명확' 판정 이력",,
+nimh,Psychology,NIMH,A,보류,사이트(개별 문서 미선정). 선정 기준 필요,,
+samhsa-library,Psychology,SAMHSA Library,A,보류,403·robots.txt 제한,,
+samhsa-nsduh,Psychology,SAMHSA NSDUH Reports,A,보류,403·robots.txt 제한,,
+lorig-derivatives,Business,An Introduction to Financial Derivatives – Lorig,A,보류(다음 회차),CC BY-SA 4.0(LICENSE). 원문이 LaTeX 단일 파일이라 가공 규칙 필요(pandoc 없음),,
+mit-18642,Business,Topics in Mathematics with Applications in Finance – MIT OCW,B,보류,"OCW 약관의 AI 조항: AI 학습은 비상업·저작자 표시·'OCW 콘텐츠를 포함한 AI 시스템은 CC BY-NC-SA로 배포', 상업적 AI 적용 금지 → RAG·상용 API 입력이 해당하는지 해석 불명(추가 확인 필요)",,
+mit-15450,Business,Analytics of Finance – MIT OCW,B,보류,위와 같은 OCW AI 조항,,
+legal-ethical-env,Business,The Legal and Ethical Environment of Business,B,보류,"ASCCC 링크 404, 실제 호스트 미확인",,
+isbb,Business,Information Systems for Business and Beyond,B,승인,"2019판 CC BY-NC 4.0(Bourgeois, 저자 표기). eCampusOntario 656 PDF",eCampusOntario 656 PDF,bourgeois-info-systems-business-2019
+galileo-advertising,Business,Introduction to Advertising: Advertising Practices,B,제외,bepress Digital Commons 저장소(GALILEO) — v5 bepress 제외 기준,,
+imc-open-guide,Business,An Open Guide to Integrated Marketing Communications,B,보류,"BCcampus 이용약관 403, robots.txt에 AI 크롤러 차단 — 약관 확인 전 보류. eCampusOntario에서 같은 책 미확인",,
+wtcs-promotions,Business,Promotions – WTCS,B,보류,wtcs.pressbooks.pub 403,,
+tmu-marketing,Business,Principles of Marketing – TMU,B,제외,PDF 판권 면: UMN 'Principles of Marketing [Author removed at request of original publisher]'의 개작 — v5 회차 FWK(저자 비표시) 계열 제외 기준 적용,TMU Pressbooks PDF 내보내기(등록 안 함),
+umn-finacct,Business,Financial Accounting – UMN,B,제외,open.lib.umn.edu 403(우회 안 함) + FWK 계열,,

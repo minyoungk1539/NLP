@@ -1,0 +1,316 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Bullying",
+ "retrieved_at": "2026-11-24T10:06:07+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 432459,
+     "ns": 0,
+     "title": "Bullying",
+     "extract": "Bullying is the use of force, aggression, coercion, hurtful teasing, comments, or threats, in order to abuse, dominate, or intimidate one or more others. The behavior is often repeated and habitual. One essential prerequisite is the perception (by the bully or by others) that an imbalance of physical or social power exists or is currently present. This perceived presence of physical or  social imbalance is what distinguishes the behavior from being interpreted or perceived as bullying from instead being interpreted or perceived as conflict. \nBullying is a subcategory of aggressive behavior characterized by hostile intent, the goal (whether consciously or subconsciously) of addressing or attempting to \"fix\" the imbalance of power, as well as repetition over a period of time.\nBullying can be performed individually or by a group, typically referred to as mobbing, in which the bully may have one or more followers who are willing to assist the primary bully or who reinforce the bully's behavior by providing positive feedback such as laughing. Bullying in school and in the workplace is also referred to as \"peer abuse\". Robert W. Fuller has analyzed bullying in the context of rankism. The Swedish-Norwegian researcher Dan Olweus stated that bullying occurs when a person is \"exposed, repeatedly and over time, to negative actions on the part of one or more other persons\", and that negative actions occur \"when a person intentionally inflicts injury or discomfort upon another person, through physical contact, through words or in other ways\". Individual bullying is usually characterized by a person using coercive, intimidating, or hurtful words or comments, exerting threatening or intimidating behavior, or using harmful physical force in order to gain power over another person.\nA bullying culture can develop in any context in which humans regularly interact with one another. This may include settings such as within a school, family, or the workplace, the home, and within neighborhoods. When bullying occurs in college and university settings, the practice is known as ragging in certain countries, especially those of the Indian subcontinent. The main platform for bullying in contemporary culture involves the use of social media websites. In a 2012 study of male adolescent American football players, \"the strongest predictor [of bullying] was the perception of whether  the most influential male in a player's life would approve of the bullying behavior.\" A study by The Lancet Child & Adolescent Health medical journal in 2019 showed a relationship between social media use by girls and an increase in their exposure to bullying.\nBullying may be defined in many different ways. In the United Kingdom, there is no legal definition of the term \"bullying\", while some states in the United States currently have laws specifically against it. Bullying is divided into four basic types of abuse: psychological (sometimes referred to as \"emotional\" or \"relational\"), verbal, physical, and cyber (or \"electronic\"), though an encounter can fall into more than one of these categories.\nBehaviors used to assert such domination may include physical assault or coercion, verbal harassment, or the use of threats, and such acts may be directed repeatedly toward particular targets. Rationalizations of such behavior sometimes include differences of social class, race, religion, gender, sexual orientation, appearance, behavior, body language, personality, reputation, lineage, strength, size, or ability.\n\n\n== Etymology ==\nThe word \"bully\" was first used in the 1530s, meaning \"sweetheart\", applied to either sex, from the Dutch: boel, \"lover, brother\", probably diminutive of Middle High German: buole, \"brother\", of uncertain origin (compare with the German word buhle \"lover\"). The meaning deteriorated through the 17th century through \"fine fellow\", \"blusterer\", to \"harasser of the weak\". This may have been as a connecting sense between \"lover\" and \"ruffian\" as in \"protector of a prostitute\", which was one sense of \"bully\" (though not specifically attested until 1706). The verb \"to bully\" was first attested in 1710.\nIn the past, in American culture, the term has been used as an exclamation and exhortation. The term has been especially associated with Theodore Roosevelt.  In 1907, Roosevelt coined the phrase as a deprecating term, \"bully for him\". The \"bully pulpit\" refers to the use of a high position to influence the general public's thoughts and to initiate changes. The term \"bully\" has been significantly modified through the years, and through language translations, it has shifted from terms of endearment to a form of sarcastic jesting, and then to one or more actions made against others, as well as behavior or activity to be fearful of.\n\n\n== Types ==\n\n\n=== Internet ===\n\nCyberbullying is any bullying done through the use of technology. This form of bullying can easily go undetected because of lack of authoritative (including parental) supervision. Because bullies can pose as someone else, it is the most anonymous form of bullying. Cyberbullying includes abuse using email, instant messaging, text messaging, websites, and social networking sites. Particular watchdog organizations have been designed to contain the spread of cyberbullying.\n\n\n=== Disability ===\n\nDisabled people are disproportionately affected by bullying and abuse, and such activity has been cited as a hate crime. The bullying is not limited to those who are visibly disabled, such as wheelchair users or physically deformed such as those with a cleft lip, but also those with developmental disabilities such as autism and developmental coordination disorder.\n\n\n=== Homosexuality ===\n\nGay bullying and gay bashing designate direct or indirect verbal or physical actions by a person or group against someone who is gay or lesbian, or perceived to be so due to rumors or because they are considered to fit gay stereotypes. Gay and lesbian youth are more likely than straight youth to report bullying, as well as be bullied.\n\n\n=== Law ===\n\nLegal bullying is the bringing of a vexatious legal action to control and punish a person. Legal bullying can often take the form of frivolous, repetitive, or burdensome lawsuits brought to intimidate the defendant into submitting to the litigant's request, not because of the legal merit of the litigant's position, but principally due to the defendant's inability to maintain the legal battle. This can also take the form of Strategic Lawsuit Against Public Participation (SLAPP). It was partially concern about the potential for this kind of abuse that helped to fuel the protests against SOPA and PIPA in the United States in 2011 and 2012.\n\n\n=== Military ===\n\nIn 2000, the UK Ministry of Defence (MOD) defined bullying as \"the use of physical strength or the abuse of authority to intimidate or victimize others, or to give unlawful punishments\".\nSome argue that this behaviour should be allowed, due to ways in which \"soldiering\" is different from other occupations. Soldiers expected to risk their lives should, according to them, develop strength of body and spirit to accept bullying.\n\n\n=== Parenting ===\n\nParents who may displace their anger, insecurity, or a persistent need to dominate and control upon their children in excessive ways have been proven to increase the likelihood that their own children will in turn become overly aggressive or controlling towards their peers.\nThe American Psychological Association advises on its website that parents who may suspect their own children may be engaging in bullying activities among their peers should carefully consider the examples which they themselves may be setting for their own children regarding how they typically interact with their own peers, colleagues, and children.\n\n\n=== Prison ===\n\nThe prison environment is known for bullying. An additional complication is the staff and their relationships with the inmates. Thus, the following possible bullying scenarios are possible:\n\nInmate bullies inmate (echoing school bullying)\nStaff bullies inmate\nStaff bullies staff (a manifestation of workplace bullying)\nInmate bullies staff\n\n\n=== School ===\n\nIt is important to distinguish school bullying that per definition has the goal of harming the victim from normal peer conflict that is an inherent part of everyday school life and often promotes social development. Unlike normal conflict, bullying is a systematic and repeated abuse committed intentionally by another student who has more power (physical, social, or otherwise). School bullies may taunt and tease their target before finally physically bullying them. Bystanders typically choose to either participate or watch, sometimes out of fear of becoming the next target.\nBullying can occur in nearly any part in or around the school building, although it may occur more frequently during physical education classes and activities such as recess. Bullying also takes place in school hallways, bathrooms, on school buses and while waiting for buses, and in classes that require group work and/or after school activities. Bullying in school sometimes consists of a group of students taking advantage of or isolating one student in particular and gaining the loyalty of bystanders who want to avoid becoming the next target. The 2011 documentary Bully showcases the lives of five American public school students who face bullying in school and while on the school bus. The bullying is shown to affect the students both at school and in their homes.\nTeachers play an important role in bullying prevention and intervention because they are the adults who spend most of their time with the students.\nBullying can, however, also be perpetrated by teachers and the school system itself; there is an inherent power differential in the system that can easily predispose to subtle or covert abuse (relational aggression or passive aggression), humiliation, or exclusion – even while maintaining overt commitments to anti-bullying policies.\nIn 2016, in Canada, a North American legal precedent was set by a mother and her son, after the son was bullied in his public school. The mother and son won a court case against the Ottawa-Carleton District School Board, making this the first case in North America where a school board has been found negligent in a bullying case for failing to meet the standard of care (the \"duty of care\" that the school board owes to its students). Thus, it sets a precedent of a school board being found liable in negligence for harm caused to a child, because they failed to protect a child from the bullying actions of other students. There has been only one other similar bullying case and it was won in Australia in 2013 (Oyston v. St. Patricks College, 2013).\n\n\n=== Gendered ===\n\nSexual bullying is \"any bullying behaviour, whether physical or non-physical, that is based on a person's sexuality or gender. It is when sexuality or gender is used as a weapon by boys or girls towards other boys or girls – although it is more commonly directed at girls. It can be carried out to a person's face, behind their back or through the use of technology.\"\n\n\n=== Transsexuality ===\n\nTrans bashing is the act of victimizing a person physically, sexually, or verbally because they are transgender or transsexual. Unlike gay bashing, it is committed because of the target's actual or perceived gender identity, not sexual orientation.\n\n\n=== Work ===\n\nWorkplace bullying occurs when an employee experiences a persistent pattern of mistreatment from others in the workplace that causes harm. Workplace bullying can include such tactics as verbal, nonverbal, psychological, physical abuse and humiliation. This type of workplace aggression is particularly difficult because, unlike the typical forms of school bullying, workplace bullies often operate within the established rules and policies of their organization and their society. Bullying in the workplace is in the majority of cases reported as having been perpetrated by someone in authority over the target. Bullies can also be peers, and occasionally can be subordinates.\nThe first known documented use of \"workplace bullying\" is in 1992 in a book by Andrea Adams called Bullying at Work: How to Confront and Overcome It.\nResearch has also investigated the impact of the larger organizational context on bullying as well as the group-level processes that impact on the incidence, and maintenance of bullying behavior. Bullying can be covert or overt. It may be missed by superiors or known by many throughout the organization. Negative effects are not limited to the targeted individuals, and may lead to a decline in employee morale and a change in organizational culture. A Cochrane Collaboration systematic review has found very low quality evidence to suggest that organizational and individual interventions may prevent bullying behaviors in the workplace.\n\n\n==== Academia ====\n\nBullying in academia is workplace bullying of scholars and staff in academia, especially places of higher education such as colleges and universities. It is believed to be common, although has not received as much attention from researchers as bullying in some other contexts.\n\n\n==== Blue-collar jobs ====\nBullying has been identified as prominent in blue-collar jobs, including on oil rigs and in mechanic shops and machine shops. It is thought that intimidation and fear of retribution cause decreased incident reports. In industry sectors dominated by males, typically of little education, where disclosure of incidents are seen as effeminate, reporting in the socioeconomic and cultural milieu of such industries would likely lead to a vicious circle. This is often used in combination with manipulation and coercion of facts to gain favour among higher-ranking administrators.\n\n\n==== Information technology ====\n\nA culture of bullying is common in information technology (IT), leading to high sickness rates, low morale, poor productivity, and high staff-turnover. Deadline-driven project work and stressed-out managers take their toll on IT workers.\n\n\n==== Courts ====\n\nBullying in the legal profession is believed to be more common than in some other professions. It is believed that its adversarial, hierarchical tradition contributes towards this. Women, trainees and solicitors who have been qualified for five years or less are more affected, as are ethnic minority lawyers and lesbian, gay and bisexual lawyers.\n\n\n==== Medicine ====\n\nBullying in the medical profession is common, particularly of student or trainee doctors and of nurses. It is thought that this is at least in part an outcome of conservative traditional hierarchical structures and teaching methods in the medical profession, which may result in a bullying cycle.\nEven though The American Nurses Association believes that all nursing personnel have the right to work in safe, non-abusive environments, bullying has been identified as being particularly prevalent in the nursing profession although the reasons are not clear. It is thought that relational aggression (psychological aspects of bullying such as gossiping and intimidation) are relevant. Relational aggression has been studied among girls but not so much among adult women.\n\n\n==== Teaching ====\n\nSchool teachers are commonly the subject of bullying but they are also sometimes the originators of bullying within a school environment.\n\n\n=== Machines ===\nChildren have been observed bullying anthropomorphic robots designed to assist the elderly. Their attacks start with blocking the robots' paths of movement and then escalate to verbal abuse, hitting and destroying the object. Seventy-five percent of the kids interviewed perceived the robot as \"human-like\" yet decided to abuse it anyway, while 35% of the kids who beat up the robot did so \"for enjoyment\".\n\n\n== Characteristics ==\n\n\n=== Bullies and accomplices ===\nStudies have shown that envy and resentment may be motives for bullying. Research on the self-esteem of bullies has produced equivocal results. While some bullies are arrogant and narcissistic, they can also use bullying as a tool to conceal shame or anxiety or to boost self-esteem: by demeaning others, the abuser feels empowered. Bullies may bully out of jealousy or because they themselves are bullied. Psychologist Roy Baumeister asserts that people who are prone to abusive behavior tend to have inflated but fragile egos. Because they think too highly of themselves, they are frequently offended by the criticisms and lack of deference of other people, and react to this disrespect with violence and insults.\nResearchers have identified other risk factors such as depression and personality disorders, as well as quickness to anger and use of force, addiction to aggressive behaviors, mistaking others' actions as hostile, concern with preserving self-image, and engaging in obsessive or rigid actions. A combination of these factors may also be causes of this behavior. In one study of youth, a combination of antisocial traits and depression was found to be the best predictor of youth violence, whereas video game violence and television violence exposure were not predictive of these behaviors.\nBullying may also result from a genetic predisposition or a brain abnormality in the bully. While parents can help a toddler develop emotional regulation and control to restrict aggressive behavior, some children fail to develop these skills due to insecure attachment with their families, ineffective discipline, and environmental factors such as a stressful home life and hostile siblings. Moreover, according to some researchers, bullies may be inclined toward negativity and perform poorly academically.\nContrarily, some researchers have suggested that some bullies are psychologically strongest and have high social standing among their peers, while their targets are emotionally distressed and socially marginalized. Peer groups often promote the bully's actions, and members of these peer groups also engage in behaviors, such as mocking, excluding, punching, and insulting one another as a source of entertainment. Other researchers also argued that a minority of the bullies, those who are not in-turn bullied, enjoy going to school, and are least likely to take days off sick.\nResearch indicates that adults who bully have authoritarian personalities, combined with a strong need to control or dominate. It has also been suggested that a prejudicial view of subordinates can be a particularly strong risk factor.\nIn a recent study, bullies showed lower school performance-related self-esteem than non-involved students. They also showed higher social self-esteem than victims of traditional bullying.\nBrain studies have shown that the section of the brain associated with reward becomes active when bullies are shown a video of someone inflicting pain on another.\n\n\n=== Bystanders ===\nOften, bullying takes place in the presence of a large group of relatively uninvolved bystanders. In many cases, it is the bully's ability to create the illusion they have the support of the majority present that instills the fear of \"speaking out\" in protestation of the bullying activities being observed by the group. Unless the \"bully mentality\" is effectively challenged in any given group in its early stages, it often becomes an accepted, or supported, norm within the group. In addition, sometimes bystanders do not intervene because of the bystander effect, in that the more bystanders there are the less individual responsibility each one feels to take action.\nUnless action is taken, a \"culture of bullying\" is often perpetuated within a group for months, years, or longer.\nBystanders who have been able to establish their own \"friendship group\" or \"support group\" have been found to be far more likely to opt to speak out against bullying behavior than those who have not.\nIn addition to communication of clear expectations that bystanders should intervene and increasing individual self-efficacy, there is growing research to suggest interventions should build on the foundation that bullying is morally wrong.\nAmong adults, being a bystander to workplace bullying was linked to depression.\n\n\n=== Victims ===\nVictims often have characteristics such as being physically and mentally weak, as well as being easily distraught emotionally. They may also have physical characteristics that make them easier targets for bullies such as being overweight or having some type of physical deformity. Boys are more likely to be victims of physical bullying while girls are more likely to be bullied indirectly.\nLow levels of self-esteem has been identified as a frequent antecedent of bullying victimization. Victims of traditional bullying tend to have lower global, social, body-related, and emotional self-esteem compared to uninvolved students.\nVictims of cyberbullying, on the other hand, may not have lower self-esteem scores than uninvolved students but might have higher body-related self-esteem than both victims of traditional bullying and bullies.\nIt has also been shown that victims are more likely to employ self-defeating or self-deprecating humor intended to entertain others at the expense of themselves and their own feelings.\n\n\n== Effects ==\nMona O'Moore of the Anti-Bullying Centre at Trinity College Dublin, has written, \"There is a growing body of research which indicates that individuals, whether child or adult, who are persistently subjected to abusive behavior are at risk of stress related illness which can sometimes lead to suicide.\"\nThose who have been the targets of bullying can develop long-term emotional and behavioral problems. Bullying can cause loneliness, depression, anxiety, lead to low self-esteem and increased susceptibility to illness. Bullying has also been shown to cause maladjustment in young children, and targets of bullying who were also bullies themselves exhibit even greater social difficulties. A mental health report also found that bullying was linked to eating disorders, anxiety, body dysmorphia and other negative psychological effects. Both victims and perpetrators have been shown to exhibit higher levels of loneliness.\n\n\n=== Suicide ===\n\nEven though there is evidence that bullying increases the risk of suicide, bullying alone does not cause suicide. Depression is one of the main reasons why children who are bullied die by suicide. It is estimated that between 15 and 25 children die by suicide every year in the UK alone because they are being bullied. Certain groups seem to incur a higher risk for suicide, such as Native Americans, Alaskan Natives, Asian Americans, and LGBT people. When someone feels unsupported by family or friends, it can make the situation much worse for the victim.\nIn a self-report study completed in New York by 9th through 12th graders, victims of bullying reported more depressive symptoms and psychological distress than those who did not experience bullying. All types of involvement in bullying among both boys and girls is associated with depression even a couple years later. Another study that followed up with Finnish teens two years after the initial survey showed that depression and suicidal ideation is higher with teens who are bullied than those who did not report experiencing bullying. A Dutch longitudinal study on elementary students reported that boys who are bully-victims, who play both roles of a victim and a bully, were more likely to experience depression or serious suicidal ideation than the other roles, victims or bullies only, while girls who have any involvement in bullying have a higher level of risk for depression. In a study of high school students completed in Boston, students who self reported being victims of bullying were more likely to consider suicide when compared to youth who did not report being bullied. The same study also showed a higher risk of suicidal consideration in youth who report being a perpetrator, victim, or victim-perpetrator. Victims and victim-bullies are associated with a higher risk of suicide attempts. The place where youth live also appears to differentiate their bullying experiences such that those living in more urban areas who reported both being bullied and bullying others appear to show higher risk of suicidal ideation and suicide attempts. A national survey given to American 6th through 10th grade students found that cyberbullying victims experience a higher level of depression than victims experiencing other forms of bullying. This can be related to the anonymity behind social media. If a teen is being bullied and is displaying symptoms of depression it should be questioned and interventions should be implemented. The Danish study showed that kids who are bullied talked to their parents and teachers about it and some reported a decrease in bullying or a stop in the bullying after a teacher or parent intervened. The study emphasizes the importance of implementing program-collaborations in schools to have programs and anti-bullying interventions in place to prevent and properly intervene when it occurs. The study also shows the importance of having parents and teachers talk to the bullies about their bullying behavior in order to provide the necessary support for those experiencing bullying.\nWhile some people find it very easy to ignore a bully, others may find it very difficult and reach a breaking point. There have been cases of apparent bullying suicides that have been reported closely by the media. These include the deaths of Ryan Halligan, Phoebe Prince, Dawn-Marie Wesley, Nicola Ann Raphael, Megan Meier, Audrie Pott, Tyler Clementi, Jamey Rodemeyer, Kenneth Weishuhn, Jadin Bell, Kelly Yeomans, Rehtaeh Parsons, Amanda Todd, Brodie Panlock, Jessica Haffer, Hamed Nastoh, Sladjana Vidovic, April Himes, Cherice Moralez and Rebecca Ann Sedwick. According to the suicide awareness voices for education, suicide is one of the leading causes of death for youth from 15 to 24 years old. Over 16 percent of students seriously consider suicide, 13 percent create a plan, and 8 percent have made a serious attempt.\n\n\n=== Strength and wisdom ===\nSome have argued that bullying can teach life lessons and instill strength. Helene Guldberg, a child development academic, sparked controversy when she argued that being a target of bullying can teach a child \"how to manage disputes and boost their ability to interact with others\", and that teachers should not intervene but leave children to respond to the bullying themselves. Others, however, have pointed out that this is only true for normal peer conflicts but not for bullying cases.\nThe teaching of anti-bullying coping skills to children, carers and teachers has been found to be an effective long-term means of reducing bullying incidence rates and a valuable skill-set for individuals.\n\n\n=== Testosterone production ===\nStatistically controlling for age and pubertal status, results indicated that \"on average verbally bullied girls produced less testosterone, and verbally bullied boys produced more testosterone than their nonbullied counterparts.\"\n\n\n== Emotional intelligence ==\n\nBullying is abusive social interaction between peers which can include aggression, harassment, and violence. Bullying is typically repetitive and enacted by those who are in a position of power over the victim. A growing body of research illustrates a significant relationship between bullying and emotional intelligence (EI). Mayer et al., (2008) defines the dimensions of overall EI as \"accurately perceiving emotion, using emotions to facilitate thought, understanding emotion, and managing emotion\". The concept combines emotional and intellectual processes. Lower emotional intelligence appears to be related to involvement in bullying, as the bully and/or the victim of bullying. EI seems to play an important role in both bullying behavior and victimization in bullying; given that EI is illustrated to be malleable, EI education could greatly improve bullying prevention and intervention initiatives.\n\n\n== Prevention ==\nBullying prevention is the collective effort to prevent, reduce and stop bullying. Many campaigns and events are designated to bullying prevention throughout the world. Bullying prevention campaigns and events include Anti-Bullying Day, Anti-Bullying Week, International Day of Pink, International STAND UP to Bullying Day and National Bullying Prevention Month. Anti-bullying laws in the U.S. have also been enacted in 23 of its 50 states, making bullying in schools illegal.\nA 2019 study by McCallion & Feder found that school-based anti-bullying programs may lower the incidence of bullying by 25%.\nBullying prevention programs allow schools to help decrease cyberbullying within the realm of school. The prevention methods are targeted mainly for middle schoolers, where we see the most bullying occur. To help decrease cyberbullying, people need to take preventative measures. One preventative method was implemented to determine the effectiveness against cyberbullying. This program called \"Media Heroes\" showed how educating teachers on bullying behaviors in school can help them educate and stop students from bullying. This educational program decreased bullying in their schools. Having trusted adults become educated on what can go on online, can help prevent further cyberbullying.\n\n\n== Responses ==\nOne study showed that attempts to ignore bullying often does nothing to stop the bullying continuing, and it allows it to become worse over time.\nIt can be important to address bullying behaviour early on, as it can be easier to control the earlier it is detected.\nBystanders play an important role in responding to bullying, as doing nothing can encourage it to continue, while small steps that oppose the behaviour can reduce it.\nAuthority figures can play an important role, such as parents or teachers in child or adolescent situations, or supervisors, human-resources staff or parent-bodies in workplace and volunteer settings. In the school context, teachers who set clear boundaries, communicate seriously that bullying behavior is unacceptable and will not be tolerated, and involve school administrators have been shown to reduce bullying. Discussing bullying and its consequences with the whole class is also an important intervention that not only reduces bullying, but also encourages other students to step in and stop bullying even before it reaches its full form. In general, authority figures can be influential in recognising and stopping bullying behaviour, and creating an environment that does not encourage or promote bullying.\nIn many situations, authority figures are untrained and unqualified, do not know how to respond, and can make the situation worse.\nIn some cases the authority figures even support the people doing the bullying, facilitating it continuing and increasing the isolation and marginalising of the target.\nSome of the most effective ways to respond are to recognise that harmful behaviour is taking place, and to create an environment where it will not continue.\n\n\n== See also ==\n\n\n== References ==\n\n\n== Further reading ==\nIacob C, Mircea R, eds. (2026). The Anti-Bullying Handbook: A Prevention and Intervention Programme for Schools. Routledge. ISBN 9781003748809.\nKohut MR The Complete Guide to Understanding, Controlling, and Stopping Bullies & Bullying: A Complete Guide for Teachers & Parents (2007)\nThe Fight That Never Ends by Tim Brown\nOdd Girl Out: The Hidden Culture of Aggression in Girls by Rachel Simmons ISBN 0-15-602734-8\nBullycide, Death at Playtime by Neil Marr and Tim Field ISBN 0-9529121-2-0\nBullycide in America: Moms Speak Out about the Bullying/Suicide Connection – by Brenda High, Bullycide.org\nA Journey Out of Bullying: From Despair to Hope by Patricia L. Scott\n\"Peer Abuse Know More! Bullying From A Psychological Perspective\" By Elizabeth Bennett\nNew Perspectives on Bullying by Ken Rigby\nGarbarino, J. & de Lara, E. (2003). And Words Can Hurt Forever: How to Protect Adolescents from Bullying, Harassment, and Emotional Violence. Archived 2011-09-27 at the Wayback Machine The Free Press: New York.\nJoanne Scaglione, Arrica Rose Scaglione Bully-proofing children: a practical, hands-on guide to stop bullying 2006\nWhy Is Everybody Always Picking on Me: A Guide to Handling Bullies for Young People. by Terrence Webster-Doyle. Book and Teaching curriculum.\n\"Why Nerds are Unpopular\", by Paul Graham. This essay is an example of how even medium differences, in a hierarchical, zero-sum, or negative environments, can lead to ostracism or persecution.\nLord of the Flies by William Golding (1954). A famous work describing how a group of schoolboys trapped on an island descends into savagery.\n\n\n== External links ==\n\nCitizens Advice in the UK\nBullying. No Way! (Australian Education Authorities)\nBullying in schools (UK – schools)\nPBSKids.org \"Great Books About Bullies\"\nBe Brave Against Bullying, a UFT project\nU.S. Department of Education's Education Resources Information Center (ERIC)\nBully Online",
+     "revisions": [
+      {
+       "revid": 1387038277,
+       "parentid": 1384725432,
+       "timestamp": "2026-11-22T03:28:18Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-23T09:29:46Z",
+     "lastrevid": 1387038277,
+     "length": 94176,
+     "fullurl": "https://en.wikipedia.org/wiki/Bullying",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Bullying&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Bullying"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=432459&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 432459,
+       "ns": 0,
+       "title": "Bullying",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:Abuse"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Bullying"
+        },
+        {
+         "ns": 10,
+         "title": "Template:CS1 config"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Category-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite journal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite news"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Clear"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Columns-list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Columns list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Conformity"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cs1 config"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Discrimination"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dubious"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Failed verification"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Full citation needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISBN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Langx"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Library link about"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Library resources box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Manipulation (psychology)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Move-protected"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pp-move"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pp-semi-indef"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Redirect"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:See also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Self-reference link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Semi-protected indefinitely"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project links"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Snd"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Spaced en dash"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Srlink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Webarchive"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        },
+        {
+         "ns": 10,
+         "title": "Template:\\"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

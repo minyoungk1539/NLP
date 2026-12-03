@@ -1,0 +1,49 @@
+{
+ "corpus_version": "ext-cc66776e95",
+ "base": "ext-7f5a4fe828",
+ "counts": {
+  "db": 49927,
+  "manifest": 49927,
+  "snapshot": 49927,
+  "ids_equal_snapshot": true,
+  "manifest_versions": [
+   "ext-cc66776e95"
+  ]
+ },
+ "chunk_text_matches_processed": {
+  "docs": 339,
+  "mismatch": [],
+  "extra_docs_in_db": []
+ },
+ "base_unchanged": {
+  "base_chunks": 34223,
+  "compared_active": 34223,
+  "reprocessed_sources": [],
+  "not_compared_now_inactive": 0,
+  "changed_or_missing": 0,
+  "examples": []
+ },
+ "new_vectors": {
+  "new_chunks": 15704,
+  "new_sources": [
+   "nara-constitution-transcript",
+   "us-constitution-annotated-2022"
+  ],
+  "dim": 1024,
+  "nan": 0,
+  "norm_min": 0.9999999403953552,
+  "norm_max": 1.000000238418579,
+  "snapshot_vectors_equal_db": true
+ },
+ "retrieval": {
+  "self_top1": "300/300",
+  "new_nn_same_source": 0.99,
+  "base_textbook_nn_same_source": 0.932
+ },
+ "excluded_not_in_db": {
+  "excluded_sources": 113,
+  "found_in_db": []
+ },
+ "fails": [],
+ "verdict": "PASS"
+}

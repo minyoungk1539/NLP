@@ -1,0 +1,52 @@
+{
+ "corpus_version": "ext-d61ec9ca52",
+ "base": "ext-cf9654f6f8",
+ "counts": {
+  "db": 27930,
+  "manifest": 27930,
+  "snapshot": 27930,
+  "ids_equal_snapshot": true,
+  "manifest_versions": [
+   "ext-d61ec9ca52"
+  ]
+ },
+ "chunk_text_matches_processed": {
+  "docs": 299,
+  "mismatch": [],
+  "extra_docs_in_db": []
+ },
+ "base_unchanged": {
+  "base_chunks": 27967,
+  "compared_active": 24296,
+  "reprocessed_sources": [
+   "cali-ristroph-criminal-law-2d",
+   "cali-said-torts-2d",
+   "lyryx-intro-financial-accounting-2023a",
+   "rebus-intro-phil-ethics",
+   "ung-principles-managerial-accounting"
+  ],
+  "not_compared_now_inactive": 3671,
+  "changed_or_missing": 0,
+  "examples": []
+ },
+ "new_vectors": {
+  "new_chunks": 0,
+  "new_sources": [],
+  "dim": 1024,
+  "nan": 0,
+  "norm_min": 1.0,
+  "norm_max": 1.0,
+  "snapshot_vectors_equal_db": true
+ },
+ "retrieval": {
+  "self_top1": "200/200",
+  "new_nn_same_source": null,
+  "base_textbook_nn_same_source": 0.952
+ },
+ "excluded_not_in_db": {
+  "excluded_sources": 111,
+  "found_in_db": []
+ },
+ "fails": [],
+ "verdict": "PASS"
+}

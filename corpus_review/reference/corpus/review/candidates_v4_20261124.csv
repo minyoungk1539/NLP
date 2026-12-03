@@ -1,0 +1,35 @@
+domain,candidate,decision,reason
+Law,CALI eLangdell: Tort Law: A 21st-Century Approach 2e (Said),제외(보류),"책 공지 CC BY-NC-SA 4.0 확인, 제3자 허락 자료 없음. 그러나 공지가 따르라는 CALI 이용약관(cali.org/legal/termsofservice)이 우리 요청에 403·웹 읽기 도구도 403 → 약관 확인 불가(이전 LII·SEP 기준과 같음). 약관 확인되면 추가 가능"
+Law,"CALI: Liberty, Equality, and Due Process (Robson)",제외(보류),CC BY-NC-SA 4.0 공지 확인. CALI 약관 확인 불가 (위와 같음)
+Law,CALI: Criminal Law: An Integrated Approach 2d (Ristroph),제외(보류),CC BY-NC-SA 4.0 공지 확인. CALI 약관 확인 불가. MPC 조문 인용은 가공본에서 제외 예정이었음
+Law,"CALI: Contracts Doctrine, Theory and Practice v1 (Verkerke)",제외(보류),책 공지 CC BY-NC-SA 3.0 ≠ 플랫폼 메타데이터 CC BY-SA 4.0 (공지 우선). CALI 약관 확인 불가
+Law,CALI: Property Volume Two (Turner),제외(보류),"공지 CC BY-NC-SA 3.0, 로리뷰 논문 3건 'used/reprinted by permission'(Sovereigns and Individuals·Covenants 장) → 그 장 제외 예정. CALI 약관 확인 불가"
+Law,CALI: Property Volume One (Turner),제외,"책 안에 라이선스 문구 없음, 플랫폼 메타데이터(CC BY-SA 4.0)만 — 같은 시리즈에서 메타데이터·공지 불일치 확인 → 권한 불명확"
+Law,CALI: Civil Procedure: Pleading (Levin),제외,책 안에 라이선스 문구 없음 (메타데이터만) → 권한 불명확
+Law,CALI: Sources of American Law,제외,법률 조사 방법서 — 관련성 낮음. Thomson Reuters·LexisNexis 허락 그림 다수
+Law,CALI: Selected Materials on the Law of Evidence,제외,cali.org(eLangdell 서점)만 배포 — 403으로 접근 불가
+Law,Criminal Procedure: A Free Law School Casebook (Alexander & Trachtenberg),제외,CALI 판은 cali.org 403. 미주리대 저장소 판(CC BY 4.0) 페이지는 열리나 PDF 다운로드 403
+Law,Open Source Property: A Free Casebook,제외,"원본이 Dropbox 공유 링크로만 배포(자동 다운로드 허용 여부 미확인), H2O 판 고지상 ALI 발췌는 허락 자료 → 불명확"
+Law,Harvard H2O Open Casebooks (Intro to International & Comparative Law 등),제외,H2O 고지: ALI Restatement·MPC 발췌는 CC가 아닌 허락 자료로 수록 → 원본 재배포 불가 부분 포함. 판례 원문 위주
+Law,계약·회사·행정법 기타 교재,제외,접근 가능한 공식 원본·약관을 확인한 자료 없음 (CALI 약관 문제와 같음)
+Psychology,OpenStax Lifespan Development,승인,"CC BY-NC-SA 4.0, OpenStax 공통 근거 재사용. 'used with permission' 표 1개(Table 1.3)는 가공본에서 표 본문까지 제외, 허락 그림 2개는 이미지라 인덱싱 안 함"
+Psychology,Lifespan Development: A Psychological Perspective (Lally & Valentine-French),제외,공식 배포처 dept.clcillinois.edu 403. 다른 곳은 미러(원 출판처 아님)
+Psychology,Principles of Learning and Behavior (WSU),제외,wsu.pressbooks.pub·opentext.wsu.edu 모두 403
+Psychology,"Cognitive Psychology (Kahan, Bates)",제외,"Bates 저장소엔 파일 없음, Manifold 웹 열람만 — 공식 원본 파일 경로 없음"
+Psychology,The Practice of Counselling and Psychotherapy (UQ),제외,uq.pressbooks.pub 403
+Psychology,Ethical Practice in Co-Occurring SUD and MH Counseling (UMN),제외,open.lib.umn.edu 403
+Psychology,Noba Project 모듈,제외,"라이선스가 회원 가입(Sign Up)으로 부여되고 서비스 약관이 그 위에 적용·접근 취소 가능 → 계정 기반, 권한 불명확"
+Philosophy,Rebus Introduction to Philosophy 시리즈 (Ethics·Logic·Epistemology·Mind·Religion·Aesthetics),제외,press.rebus.community 403 (CC BY 4.0이나 원 출판처 접근 불가)
+Philosophy,forall x: An Introduction to Formal Logic (P.D. Magnus) — Rebus Logic 대체,승인,"CC BY 4.0 (판권 면·저자 사이트), 제3자 허락 표기 없음. 연습문제·해답 구간은 가공본에서 제외"
+Philosophy,forall x: Calgary,제외,'A Modal Logic Primer … used with permission' 포함 → 원본 재배포 범위 불명확
+Business,OpenStax Principles of Finance 2e,승인,"CC BY-NC-SA 4.0, OpenStax 공통 근거 재사용, 제3자 허락 표기 없음"
+Business,"Introduction to Financial Analysis / Corporate Finance (Bigel, Touro)",제외,"Pressbooks 403, Touro 저장소 PDF 403. 저장소 표기 CC BY-NC 4.0 ≠ 검색 결과 CC BY 4.0"
+Business,Business Math: A Step-by-Step Handbook (BCcampus/Lyryx),제외,BCcampus CDN PDF 403
+Business,"Introduction to Financial Mathematics (Fahim, FSU)",제외,확률·수리금융 중심 — MMLU business 범위와 관련성 낮음
+Business,"Investments: An Introduction (→ ACC Introduction to Investments, Paiano 기반)",제외,상세 라이선스 페이지에 'Undeclared' 6개 → 권한 불명확. 범위는 Principles of Finance 2e가 다룸
+History,Western Civilization: A Concise History v3.0 (Brooks) 1–3권,승인,CC BY-NC-SA 4.0 (PCC). PDF판엔 'Fair Use' 사진 3개 → 이미지 없는 공식 텍스트 내보내기본을 원본으로. 장 끝 이미지 출처 목록 제외
+History,The American Yawp,제외,CC BY-SA 4.0이나 기존 OpenStax U.S. History와 같은 수준·범위 → 중복
+History,World Religions: The Spirit Searching (Ondich),제외,"OTL 403, CSU Ohio 401 — 원 출판처 원본 접근 불가"
+History,OpenStax American Government 4e,승인,"CC BY-NC-SA 4.0, OpenStax 공통 근거 재사용. 헌법·시민권·연방제 등 법·역사 보완"
+History,OpenStax Introduction to Political Science,제외,5개 평가 과목 밖 — 관련성 낮음
+History,"Explorations 2e 나머지 장(4·6·8–13·15장, 부록 B)",제외,기존 검사(runs/textbook_probe/explorations_scan.json)에서 제3자 허락 그림 확인 → 재사용

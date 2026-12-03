@@ -1,0 +1,300 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Will+and+testament",
+ "retrieved_at": "2026-11-24T10:13:23+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 77697,
+     "ns": 0,
+     "title": "Will and testament",
+     "extract": "A will and testament is a legal document that expresses a person's (testator) wishes as to how their property (estate) is to be distributed after their death and as to which person (executor) is to manage the property until its final distribution. For the distribution (devolution) of property not determined by a will, see inheritance and intestacy.\nThough it has been thought that a \"will\" historically applied only to real property, while \"testament\" applied only to personal property (thus giving rise to the popular title of the document as \"last will and testament\"), records show the terms have been used interchangeably. Thus, the word \"will\" validly applies to both personal and real property. A will may also create a testamentary trust that becomes effective only after the testator's death.\n\n\n== History ==\n\nThroughout most of the world, the disposition of a dead person's estate has been a matter of social custom. According to Plutarch, the written will was invented by Solon. Originally, it was a device intended solely for men who died without an heir.\nThe English phrase \"will and testament\" is derived from a period in English law when Old English and Law French were used side by side for maximum clarity. Other such legal doublets include \"breaking and entering\" and \"peace and quiet\".\n\n\n== Freedom of disposition ==\nThe concept of the freedom of disposition by will, familiar as it is in modern England and the United States, both generally considered common law systems, is by no means universal. In fact, complete freedom is the exception rather than the rule. Civil law systems often put restrictions on the possibilities of disposal; see for example \"Forced heirship\".\nLGBT advocates have pointed to the inheritance rights of spouses as desirable for same-sex couples as well, through same-sex marriage or civil unions. Opponents of such advocacy rebut this claim by pointing to the ability of same-sex couples to disperse their assets by will. Historically, however, it was observed that \"[e]ven if a same-sex partner executes a will, there is risk that the survivor will face prejudice in court when disgruntled heirs challenge the will\", with courts being more willing to strike down wills leaving property to a same-sex partner on such grounds as incapacity or undue influence.\n\n\n== Types of wills ==\nTypes of wills generally include:\n\nnuncupative (non-culpatory) – oral or dictated; often limited to sailors or military personnel.\nholographic will – written in the hand of the testator; in many jurisdictions, the signature and the material terms of the holographic will must be in the handwriting of the testator.\nself-proved – in solemn form with affidavits of subscribing witnesses to avoid probate.\nnotarial – will in public form and prepared by a civil-law notary (civil-law jurisdictions and Louisiana, United States).\nmystic – sealed until death.\nserviceman's will – will of a person in active-duty military service and usually lacking certain formalities, particularly under English law.\nreciprocal/mirror/mutual/husband and wife wills – wills made by two or more parties (typically spouses) that make similar or identical provisions in favor of each other.\njoint will – similar to reciprocal wills but one instrument; has a binding effect on the surviving testator(s). First documented in English law in 1769.\nunsolemn will – will in which the executor is unnamed.\nwill in solemn form – signed by testator and witnesses.\nSome jurisdictions recognize a holographic will, made out entirely in the testator's own hand, or in some modern formulations, with material provisions in the testator's hand. The distinctive features of a holographic will are that it is handwritten by the testator and that it need not be witnessed. In Louisiana, this type of testament is called an olographic testament. It must be entirely written, dated, and signed in the handwriting of the testator. Although the date may appear anywhere in the testament, the testator must sign the testament at the end of the testament. Any additions or corrections must also be entirely handwritten to have effect.\nIn England, the formalities of wills are relaxed for soldiers who express their wishes on active service; any such will is known as a serviceman's will. A minority of jurisdictions even recognize the validity of nuncupative wills (oral wills), particularly for military personnel or merchant sailors. However, there are often constraints on the disposition of property if such an oral will is used.\n\n\n== Terminology ==\nAdministrator – person appointed or who petitions to administer an estate in an intestate succession. The antiquated English term of administratrix was used to refer to a female administrator but is generally no longer in standard legal usage.\nApertura tabularum – in ancient law books, signifies the breaking open of a last will and testament.\nBeneficiary – anyone receiving a gift or benefiting from a trust\nBequest – testamentary gift of personal property, traditionally other than money.\nCodicil – (1) amendment to a will; (2) a will that modifies or partially revokes an existing or earlier will.\nDecedent – the deceased (U.S. term)\nDemonstrative Legacy – a gift of a specific sum of money with a direction that is to be paid out of a particular fund.\nDescent – succession to real property.\nDevise – testamentary gift of real property.\nDevisee – beneficiary of real property under a will.\nDistribution – succession to personal property.\nExecutor/executrix or personal representative [PR] – person named to administer the estate, generally subject to the supervision of the probate court, in accordance with the testator's wishes in the will. In most cases, the testator will nominate an executor/PR in the will unless that person is unable or unwilling to serve. In some cases, a literary executor may be appointed to manage a literary estate.\nExordium clause is the first paragraph or sentence in a will and testament, in which the testator identifies himself or herself, states a legal domicile, and revokes any prior wills.\nInheritor – a beneficiary in a succession, testate or intestate.\nIntestate – a person who has not created a will, or who does not have a valid will at the time of death.\nLegacy – testamentary gift of personal property, traditionally of money. Note: historically, a legacy has referred to either a gift of real property or personal property.\nLegatee – beneficiary of personal property under a will, i.e., a person receiving a legacy.\nProbate – legal process of settling the estate of a deceased person.\nResiduary estate - the portion of an estate remaining after the payment of expenses and the distribution of specific bequests; this passes to the residuary legatees.\nSpecific legacy (or specific bequest) – a testamentary gift of a precisely identifiable object.\nTestate – person who dies having created a will before death.\nTestator – person who executes or signs a will; that is, the person whose will it is. The antiquated English term of Testatrix was used to refer to a female.\nTrustee – a person who has the duty under a will trust to ensure that the rights of the beneficiaries are upheld.\n\n\n== Requirements for creation ==\n\nAny person over the age of majority and having \"testamentary capacity\" (i.e., generally, being of sound mind) can make a will, with or without the aid of a lawyer.\n\n\n=== Content of the will ===\nRequired content varies, depending on the jurisdiction, but generally includes the following:\n\nThe testator must clearly identify themselves as the maker of the will, and that a will is being made; this is commonly called \"publication\" of the will, and is typically satisfied by the words \"last will and testament\" on the face of the document.\nThe testator should declare that they revoke all previous wills and codicils. Otherwise, a subsequent will revokes earlier wills and codicils only to the extent to which they are inconsistent. However, if a subsequent will is completely inconsistent with an earlier one, the earlier will is considered completely revoked by implication.\nThe testator may demonstrate that they have the capacity to dispose of their property (\"sound mind\") and do so freely and willingly.\nThe testator must sign and date the will, usually in the presence of at least two disinterested witnesses (persons who are not beneficiaries). There may be extra witnesses; these are called \"supernumerary\" witnesses if there is a question of an interested-party conflict. Some jurisdictions, notably Pennsylvania, have long abolished any requirement for witnesses. In the United States, Louisiana requires both attestation by two witnesses and notarization by a notary public. Holographic wills generally require no witnesses to be valid, but, depending on the jurisdiction, may need to be proved later as to the authenticity of the testator's signature.\nIf witnesses are designated to receive property under the will they are witnesses to, this has the effect, in many jurisdictions, of either (i) disallowing them to receive under the will, or (ii) invalidating their status as a witness. In a growing number of states in the United States, however, an interested party is only an improper witness as to the clauses that benefit them (for instance, in Illinois).\nThe testator's signature must be placed at the end of the will. If this is not observed, any text following the signature will be ignored, or the entire will may be invalidated if what comes after the signature is so material that ignoring it would defeat the testator's intentions.\nOne or more beneficiaries (devisees, legatees) must generally be clearly stated in the text, but some jurisdictions allow a valid will that merely revokes a previous will, revokes a disposition in a previous will, or names an executor.\nA will may not include a requirement that an heir commit an illegal, immoral, or other act against public policy as a condition of receipt.\nIn community property jurisdictions, a will cannot be used to disinherit a surviving spouse, who is entitled to at least a portion of the testator's estate. In the United States, children may be disinherited by a parent's will, except in Louisiana, where a minimum share is guaranteed to surviving children except in specifically enumerated circumstances. Many civil law countries follow a similar rule. In England and Wales from 1933 to 1975, a will could disinherit a spouse; however, since the Inheritance (Provision for Family and Dependants) Act 1975 such an attempt can be defeated by a court order if it leaves the surviving spouse (or other entitled dependent) without \"reasonable financial provision\".\n\n\n=== Role of lawyers ===\nThere is no legal requirement that a will be drawn up by a lawyer, and some people may resist hiring a lawyer to draft a will. People may draft a will with the assistance of a lawyer, use a software product or will form, or write their wishes entirely on their own. Some lawyers offer educational classes for people who want to write their own will.\nWhen obtained from a lawyer, a will may come as part of an estate planning package that includes other instruments, such as a living trust. A will that is drafted by a lawyer should avoid possible technical mistakes that a layperson might make that could potentially invalidate part or all of a will. While wills prepared by a lawyer may seem similar to each other, lawyers can customize the language of wills to meet the needs of specific clients.\n\n\n=== International wills ===\nIn 1973 an international convention, the Convention providing a Uniform Law on the Form of an International Will, was concluded in the context of UNIDROIT. The Convention provided for a universally recognized code of rules under which a will made anywhere, by any person of any nationality, would be valid and enforceable in every country that became a party to the Convention. These are known as \"international wills\". It is in force in Australia, Belgium, Bosnia-Herzegovina, Canada (in 9 provinces, not Quebec), Croatia, Cyprus, Ecuador, France, Italy, Libya, Niger, Portugal and Slovenia. The Holy See, Iran, Laos, the Russian Federation, Sierra Leone, the United Kingdom, and the United States have signed but not ratified. International wills are only valid where the convention applies. Although the U.S. has not ratified on behalf of any state, the Uniform Law has been enacted in 23 states and the District of Columbia.\nFor individuals who own assets in multiple countries and at least one of those countries is not a part of the Convention, it may be appropriate for the person to have multiple wills, one for each country. In some nations, multiple wills may be useful to reduce or avoid taxes upon the estate and its assets. Care must be taken to avoid accidental revocation of prior wills, avoid conflicts between the wills, and anticipate jurisdictional and choice of law issues that may arise during probate.\n\n\n== Revocation ==\n\n\n=== Methods and effect ===\n\nIntentional physical destruction of a will by the testator will revoke it, through deliberately burning or tearing the physical document itself, or by striking out the signature. In most jurisdictions, partial revocation is allowed if only part of the text or a particular provision is crossed out. Other jurisdictions will either ignore the attempt or hold that the entire will was actually revoked. A testator may also be able to revoke by the physical act of another (as would be necessary if they are physically incapacitated), if this is done in their presence and in the presence of witnesses. Some jurisdictions may presume that a will has been destroyed if it had been last seen in the possession of the testator but is found mutilated or cannot be found after their death.\nA will may also be revoked by the execution of a new will. Most wills contain stock language that expressly revokes any wills that came before them, because otherwise a court will normally still attempt to read the wills together to the extent they are consistent.\nIn some jurisdictions, the complete revocation of a will automatically revives the next-most recent will, while others hold that revocation leaves the testator with no will, so that their heirs will instead inherit by intestate succession.\nIn England and Wales, marriage will automatically revoke a will, for it is presumed that upon marriage a testator will want to review the will. A statement in a will that it is made in contemplation of forthcoming marriage to a named person will override this.\nDivorce, conversely, will not revoke a will, but in many jurisdictions will have the effect that the former spouse is treated as if they had died before the testator and so will not benefit.\nWhere a will has been accidentally destroyed, on evidence that this is the case, a copy will or draft will may be admitted to probate.\n\n\n=== Dependent relative revocation ===\n\nMany jurisdictions exercise an equitable doctrine known as \"dependent relative revocation\" (\"DRR\"). Under this doctrine, courts may disregard a revocation that was based on a mistake of law on the part of the testator as to the effect of the revocation. For example, if a testator mistakenly believes that an earlier will can be revived by the revocation of a later will, the court will ignore the later revocation if the later will comes closer to fulfilling the testator's intent than not having a will at all. The doctrine also applies when a testator executes a second, or new will and revokes their old will under the (mistaken) belief that the new will would be valid. However, if for some reason the new will is not valid, a court may apply the doctrine to reinstate and probate the old will, if the court holds that the testator would prefer the old will to intestate succession.\nBefore applying the doctrine, courts may require (with rare exceptions) that there have been an alternative plan of disposition of the property. That is, after revoking the prior will, the testator could have made an alternative plan of disposition. Such a plan would show that the testator intended the revocation to result in the property going elsewhere, rather than just being a revoked disposition. Secondly, courts require either that the testator have recited their mistake in the terms of the revoking instrument, or that the mistake be established by clear and convincing evidence. For example, when the testator made the original revocation, he must have erroneously noted that he was revoking the gift \"because the intended recipient has died\" or \"because I will enact a new will tomorrow\".\nDRR may be applied to restore a gift erroneously struck from a will if the intent of the testator was to enlarge that gift, but will not apply to restore such a gift if the intent of the testator was to revoke the gift in favor of another person. For example, suppose Tom has a will that bequeaths $5,000 to his secretary, Alice Johnson. If Tom crosses out that clause and writes \"$7,000 to Alice Johnson\" in the margin, but does not sign or date the writing in the margin, most states would find that Tom had revoked the earlier provision, but had not effectively amended his will to add the second; however, under DRR the revocation would be undone because Tom was acting under the mistaken belief that he could increase the gift to $7,000 by writing that in the margin. Therefore, Alice will receive $ 5,000. However, the doctrine of relative revocation will not apply if the interlineation decreases the amount of the gift from the original provision (e.g., \"$5,000 to Alice Johnson\" is crossed out and replaced with \"$3,000 to Alice Johnson\" without the testator's signature or the date in the margin; DRR does not apply and Alice Johnson will take nothing).\nSimilarly, if Tom crosses out that clause and writes in the margin \"$5,000 to Betty Smith\" without signing or dating the writing, the gift to Alice will be effectively revoked. In this case, it will not be restored under the doctrine of DRR because, even though Tom was mistaken about the gift's effectiveness to Betty, that mistake does not affect Tom's intent to revoke the gift to Alice. Because the gift to Betty will be invalid for lack of proper execution, that $5,000 will go to Tom's residuary estate.\n\n\n=== Election against the will ===\nAlso referred to as \"electing to take against the will\". In the United States, many states have probate statutes that permit the surviving spouse to choose to receive a particular share of the decedent's estate in lieu of the specified share left to them under the decedent's will. As a simple example, under Iowa law (see Code of Iowa Section 633.238 (2005) Archived 2018-06-27 at the Wayback Machine), the deceased spouse leaves a will which expressly devises the marital home to someone other than the surviving spouse. The surviving spouse may elect, contrary to the intent of the will, to live in the home for the remainder of his/her lifetime. This is called a \"life estate\" and terminates immediately upon the surviving spouse's death.\nThe historical and social policy purposes of such statutes are to assure that the surviving spouse receives a statutorily set minimum amount of property from the decedent. Historically, these statutes were enacted to prevent the deceased spouse from leaving the survivor destitute, thereby shifting the burden of care to the social welfare system.\nIn New York, a surviving spouse is entitled to one-third of her deceased spouse's estate. The decedent's debts, administrative expenses and reasonable funeral expenses are paid before calculating the spousal elective share. The elective share is calculated through the \"net estate\". The net estate is inclusive of property that passed by the laws of intestacy, testamentary property, and testamentary substitutes, as enumerated in EPTL 5-1.1-A. New York's classification of testamentary substitutes that are included in the net estate makes it challenging for a deceased spouse to disinherit their surviving spouse.\n\n\n== Notable wills ==\n\nIn antiquity, Julius Caesar's will, which named his grand-nephew Octavian as his adopted son and heir, funded and legitimized Octavian's rise to political power in the late Republic; it provided him the resources necessary to win the civil wars against the \"Liberators\" and Antony and to establish the Roman Empire under the name Augustus. Antony's officiating at the public reading of the will led to a riot and moved public opinion against Caesar's assassins. Octavian's illegal publication of Antony's sealed will was an important factor in removing his support within Rome, as it described his wish to be buried in Alexandria beside the Egyptian queen Cleopatra.\nIn the modern era, the Thellusson v Woodford case led to British legislation against the accumulation of money for later distribution and was fictionalized as Jarndyce and Jarndyce in Charles Dickens's Bleak House. The Nobel Prizes were established by Alfred Nobel's will. Charles Vance Millar's will provoked the Great Stork Derby, as he successfully bequeathed the bulk of his estate to the Toronto-area woman who had the greatest number of children in the ten years after his death. (The prize was divided among four women who had nine, with smaller payments made to women who had borne 10 children but lost some to miscarriage. Another woman who bore ten children was disqualified, for several were illegitimate.)\nThe longest known legal will is that of Englishwoman Frederica Evelyn Stilwell Cook. Probated in 1925, it was 1,066 pages and had to be bound in four volumes; her estate was worth $102,000. The shortest known legal wills are those of Bimla Rishi of Delhi, India (four characters in Hindi meaning \"all to son\") and Karl Tausch of Hesse, Germany, (\"Alles meiner Frau\", meaning \"all to wife\"). The shortest will is of Shripad Krishnarao Vaidya of Nagpur, Maharashtra, consisting of five letters (\"HEIR'S\").\nAn unusual holographic will, admitted to probate as valid, resulted from an accident. On 8 June 1948 in Saskatchewan, Canada, a farmer named Cecil George Harris became trapped under his own tractor. Thinking he would not survive (though he was found alive later, he died of his injuries in hospital), Harris carved a will into the tractor's fender, which read:\n\nIn case I die in this mess, I leave all to the wife. Cecil Geo. Harris.\nThe fender was probated and stood as his will. The fender is currently on display at the law library of the University of Saskatchewan College of Law.\n\n\n== Probate ==\n\nAfter the testator has died, an application for probate may be made in a court with probate jurisdiction to determine the validity of the will or wills that the testator may have created, i.e., which will satisfy the legal requirements, and to appoint an executor. In most cases, during probate, at least one witness is called upon to testify or sign a \"proof of witness\" affidavit. In some jurisdictions, however, statutes may require a \"self-proving\" will (which must be met during the execution of the will), in which case witness testimony may be dispensed with during probate. There is often a time limit, usually 30 days, within which a will must be admitted to probate. In some jurisdictions, only an original will may be admitted to probate—even the most accurate photocopy will not suffice.  Some jurisdictions will admit a copy of a will if the original was lost or accidentally destroyed and the validity of the copy can be proved to the satisfaction of the court.\nIf the will is ruled invalid in probate, then inheritance will occur under the laws of intestacy as if a will were never drafted.\n\n\n== See also ==\nAdemption\nDeath and the Internet, including password vaults\nEthical will\nPower of attorney\nRule against perpetuities\nTrust law\nHenson trust\nTotten trust\nWill Aid\nWill contest\n\n\n== References ==\n\n\n== Books ==\nAdministration of Wills, Trusts, and Estates by Gordon W. Brown, Delmar Cengage Learning (ISBN 978-0-7668-5281-5)\n\n\n== External links ==\n\nCitizens Advice Bureau (UK)\nPrerogative Court of Canterbury wills (1384–1858) at the National Archives (pay per view)\nPrerogative Court of Canterbury wills on Ancestry.co.uk (subscription)\nDownload the wills of famous people (UK National Archives)\nWilliam Shakespeare's Will\nThomas Jefferson's Last Will\nJane Austen's Will",
+     "revisions": [
+      {
+       "revid": 1372866443,
+       "parentid": 1372799940,
+       "timestamp": "2026-09-02T17:51:22Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-23T17:52:23Z",
+     "lastrevid": 1372866443,
+     "length": 33318,
+     "fullurl": "https://en.wikipedia.org/wiki/Will_and_testament",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Will_and_testament&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Will_and_testament"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=77697&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 77697,
+       "ns": 0,
+       "title": "Will and testament",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:Ambox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Blockquote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Blockquote/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite EB1911"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite encyclopedia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite news"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite wikisource/make link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Commons category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Death"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:EB1911"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISBN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ifsubst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Law"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Law sidebar style/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Original research"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pending changes–protected"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pp-pc"
+        },
+        {
+         "ns": 10,
+         "title": "Template:R/superscript"
+        },
+        {
+         "ns": 10,
+         "title": "Template:R/where"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Redirect"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reference page"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Rp"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:See also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Template other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Unreferenced"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Unreferenced section"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Webarchive"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikiquote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wills, trusts, estates"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

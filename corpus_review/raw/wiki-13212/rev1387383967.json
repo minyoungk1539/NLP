@@ -1,0 +1,548 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=History+of+Europe",
+ "retrieved_at": "2026-11-24T10:25:59+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 13212,
+     "ns": 0,
+     "title": "History of Europe",
+     "extract": "The history of Europe can be traced back to the appearance of the first modern humans identified as ancestors of contemporary Europeans about 37,000 years ago during the Paleolithic. Early European Farmers migrating from Anatolia spread agriculture across the continent during the Neolithic (7000–2000 BC), a period that also included early metallurgy. Starting around 4000 BC, westward migrations of steppe pastoralists spread Indo-European languages. The rise of the city-states of ancient Greece defines the beginning of classical antiquity (c. 800 BC-AD 500). The Hellenistic period (323–30 BC) began with the death of Alexander the Great and ended with the Roman Empire's control of the entire Mediterranean basin. Christianity emerged under Roman rule in the 1st century AD. The Migration Period of the Germanic peoples began in the 4th century.\nThe abdication of the last Western Roman Emperor in 476 traditionally marks the beginning of the Middle Ages (c. 500–1500). While the Eastern Roman (\"Byzantine\") Empire with its capital in Constantinople continued for another 1000 years, the former lands of the Western Roman Empire fragmented into the barbarian kingdoms. During the Byzantine-Muslim wars for the Mediterranean beginning in the 7th century, the 8th-century Muslim conquest of the Iberian Peninsula established Al-Andalus. The Rome-based Latin Church proclaimed the King of the Franks, Charlemagne, as \"Emperor of the Romans\" in the early 9th century and increasingly competitive missionary efforts by the Latin West and Byzantines resulted in the division of the Slavic peoples between Latin and Cyrillic use. Under pressure from Norse and Magyar invasions, Charlemagne's divided empire evolved into the Kingdom of France and the Holy Roman Empire in the 10th century.\n\nDuring the High Middle Ages (c. 1000–1300), the Latin Church split with the Eastern Orthodox Church, was convulsed by reform and entangled in conflict with secular monarchs, called for the Crusades, and provided key support for northern Italian city-states achieving independence from the Holy Roman Empire. The world's oldest continuously operating university was established in the 12th century amid a commercial revolution and rapid population and urban growth that continued until the end of the 13th century. Despite a decline in population caused by the Great Famine and the Black Death in the 14th century, 15th-century Europe experienced a cultural Renaissance as well as revolutions in both printing and seafaring. Printing changed how knowledge was created, preserved and disseminated while the Age of Discovery led to extensive colonization, the Atlantic slave trade and the Columbian exchange. The 16th-century Reformation challenged the hegemony of the Catholic Church and precipitated over a century of religious wars. With leadership from Italian astronomer Galileo Galilei and English mathematical physicist Isaac Newton, modern science emerged during the Scientific Revolution of the 17th century.\nThe Industrial Revolution and waves of liberal and nationalist upheaval shaped the long 19th century dominated by the five great powers of the Concert of Europe. Two rival military alliances fought World War I (1914–1918), which ended with multi-ethnic empires fragmented into nation states. Nazi Germany's invasion of Poland launched World War II (1939–1945), and as its armies overran Europe the regime systematically perpetrated the Holocaust. During the Cold War (1947–1991), Europe was divided between a U.S.-led Western bloc of countries and the NATO military alliance and the Soviet-led Eastern bloc and the Warsaw Pact. The Western bloc's colonial empires and remaining military dictatorships in Portugal, Greece and Spain were dismantled. After Soviet leader Mikhail Gorbachev refused to intervene militarily against democratic reforms in Poland and elsewhere, the Revolutions of 1989 led to all European communist states transitioning to market economies and then the Soviet Union itself dissolving. The European Union (\"EU\") was established in 1993. In the 21st century, most of the former communist states joined the EU and Europe faced the Euro area crisis (2009–2018) and the Russian invasion of Ukraine (2022–).\n\n\n== Prehistoric Europe ==\n\nPrehistoric Europe refers to the earliest era of human life in Europe predating any written records.\n\n\n=== Paleolithic and Mesolithic ===\n\nThe Paleolithic (\"Old Stone Age\") and Mesolithic (\"Middle of Stone Age\") eras in Europe were defined by a hunter-gatherer way of life and increasingly specialized stone tools. Kostenki 14, who lived in the Don River basin around 37,000 years ago, is among the earliest Europeans whose genome carries an ancestry signature recognizable in contemporary populations of the continent. The Last Glacial Maximum, roughly 27,000 to 19,000 years ago, pushed populations into southern refugia and may have reduced the human population of Europe to as few as 20,000 people. The Western Hunter-Gatherers, who would later dominate the continent and form one of the three main ancestral components of modern Europeans, probably later expanded from southeastern Europe. By the late Mesolithic, the coastal foraging Ertebølle of southern Scandinavia (c. 5,400–3,950 BC) were one of the most complex hunter-gatherer cultures in Europe.\n\n\n=== Neolithic and Copper Age ===\n\nNeolithic Europe emerged in the 7th millennium BC as the first permanent settlements – with houses, wells, granaries, and defensive structures – appeared in the Balkans. These settlements are linked to Early European Farmers migrating from Anatolia, the second main ancestral component (after the earlier Mesolithic Western hunter-gatherers) of contemporary Europeans. Three Balkan archaeological sites hold, respectively, the world's oldest securely dated evidence of high-temperature copper smelting (c. 5000 BC), the world's oldest gold artifacts (c. 4600 BC), and Europe's oldest urban center (c. 4700–4200 BC). Yamnaya pastoralists began expanding into Southeast Europe around 4200 BC but the main Indo-European migration came c. 3300–2600 BC, after which Indo-European languages spread across the continent.\n\n\n== Protohistoric Europe ==\n\n\n=== Bronze Age ===\n\nThe first well-known literate civilization in Europe was the Minoan civilization that arose on the island of Crete and flourished from approximately the 27th century BC to the 15th century BC.\nThe Minoans were replaced by the Mycenaean civilization which flourished during the period roughly between 1600 BC, when Helladic culture in mainland Greece was transformed under influences from Minoan Crete, and 1100 BC. The major Mycenaean cities were Mycenae and Tiryns in Argolis, Pylos in Messenia, Athens in Attica, Thebes and Orchomenus in Boeotia, and Iolkos in Thessaly. In Crete, the Mycenaeans occupied Knossos. Mycenaean settlement sites also appeared in Epirus, Macedonia, on islands in the Aegean Sea, on the coast of Asia Minor, the Levant, Cyprus and Italy. Mycenaean artefacts have been found well outside the limits of the Mycenaean world.\n\nQuite unlike the Minoans, whose society benefited from trade, the Mycenaeans advanced through conquest. Mycenaean civilization was dominated by a warrior aristocracy. Around 1400 BC, the Mycenaeans extended their control to Crete, the centre of the Minoan civilization. The Mycenaean civilization perished with the collapse of Bronze-Age civilization on the eastern shores of the Mediterranean Sea. The collapse has been variously attributed to Dorian invasion, natural disasters and/or climate change. Whatever the causes, the Mycenaean civilization had disappeared after LH III C, when the sites of Mycenae and Tiryns were again destroyed. This end, during the last years of the 12th century BC, occurred after a slow decline of the Mycenaean civilization, which lasted many years before dying out. The beginning of the 11th century BC opened a new context, that of the protogeometric, the beginning of the geometric period, the Greek Dark Ages of traditional historiography.\nThe Bronze Age collapse may be seen in the context of technological history that saw the slow spread of ironworking technology from present-day Bulgaria and Romania in the 13th and the 12th centuries BC.\nThe Tumulus culture and the following Urnfield culture of central Europe were part of the origin of the Roman and Greek cultures.\n\n\n=== Iron Age ===\n\n\n== Classical antiquity ==\n\nClassical antiquity, also known as the classical era, classical period, classical age, or simply antiquity, is the period between the 8th century BC and the 5th century AD during which the interwoven civilizations of ancient Greece and ancient Rome, known together as the Greco-Roman world and centered on the Mediterranean Basin, flourished and influenced Europe, North Africa, and West Asia.\n\n\n=== Ancient Greece ===\n\nAncient Greece (also \"Hellenic civilisation\") was a group of several hundred relatively independent but culturally and linguistically related city-states (\"poleis\") – including Athens, Sparta, Thebes, Corinth, and Syracuse – distinguished by remarkable accomplishments in architecture, philosophy, mathematics, sports, theatre and music. Athens governed itself with a form of direct democracy and by the late 4th century BC as many as half of the over one thousand existing Greek cities might have been democracies. Athens was the home of Socrates (c. 470–399 BC), Plato (c. 428–347 BC), the Platonic Academy, Aristotle (384–322 BC) and the Peripatetic school. Hellenic city-states established colonies on the shores of the Black Sea (Greek Crimea and Pontic Greeks) and Mediterranean (Anatolia, Sicily, and southern Italy) and also fought a half century of wars with the Persian Empire.\n\nHellenic infighting left Greek city states vulnerable, and Philip II of Macedon (r. 359–336 BC) united the Greek city states under his control. His son, Alexander the Great (r. 336–323 BC), conquered Egypt and Persia and going as far off as India. During the Hellenistic period (323–30 BC) following the death of Alexander and the wars between his generals, the resulting Ptolemaic, Seleucid, and Macedonian kingdoms spread Greek culture to regions as far away as Bactria. In the newly founded city of Alexandria, Euclid's (fl. 300 BC) Elements revolutionized geometry and has been referred to as the most successful textbook ever written and second only to the Bible in the number of editions that have been published. The Syracusan mathematician, physicist, astronomer, engineer and inventor Archimedes (c. 287–c. 212 BC) is considered one of the greatest mathematicians of all time as well as the father of mathematical physics.\n\n\n=== Ancient Rome ===\n\nBeginning in the 3rd century BC, the Roman Republic fought a series of major wars against the Phoenician colony of Carthage which established Roman dominance over the western Mediterranean. In the Macedonian Wars, the Romans turned their attention to the eastern Mediterranean, defeating and absorbing Hellenistic states and assimilating Greek culture. First governed by kings, then as a senatorial republic, Rome was transformed into an empire at the end of the 1st century BC after Julius Caesar's (r. 49–44 BC) military seizure of power ended republican rule, enabling Augustus (r. 27 BC-AD 14) and his authoritarian successors. During the reign of the early emperors, Christianity emerged in the Roman province of Judaea as a movement centered on the 1st-century Jewish preacher and religious leader Jesus of Nazareth (c. 6 BC-AD 33) and spread through the empire's cities over the following centuries despite periodic persecution. During the two-century Pax Romana, the Roman Empire became the only state in history to encircle the entire Mediterranean, spanning three continents from the Atlantic to the Persian Gulf.\n\nIn the 3rd century, barbarian invasions and a series of civil wars undermined the Empire. The emperors Diocletian (r. 284–305) and Constantine (r. 306–337) split the empire into a Western and an Eastern part with the capital in the Greek city of Byzantium, renamed Nova Roma in 330 (marking the conventional start of the Byzantine Empire) and later as Constantinople (\"City of Constantine\"). Constantine declared an official end to state-sponsored persecution of Christians in 313 and convened the council that standardized the doctrines (\"Nicene Christianity\") still followed by most Christian churches today. Following the catastrophic Roman defeat by the Goths at Adrianople (378), Theodosius I (r. 379–395) made Nicene Christianity the official religion of the Roman Empire in 381. Amidst constant conflicts with Hunnic, Germanic, Slavic and other \"barbarian\" tribes (see: Migration Period), fifth-century emperors specifically assigned authority over the territories of the Western Empire to the bishop of Rome. In 476 the Western Empire fell when its last emperor surrendered to a barbarian king.\n\n\n== Post-classical and medieval Europe ==\n\n\n=== Early Middle Ages ===\n\nAfter the fall of Rome, Western Europe fragmented into warring kingdoms that continued to struggle with the destructive trends of late antiquity: depopulation, deurbanization, and barbarian invasions. Roman governance collapsed and Greco-Roman culture was all but lost in the western part of the old empire. The gradual adoption of costly parchment, followed by the end of imports of much cheaper papyrus, deepened the Rome-based Latin Church's monopoly on literacy in the region – already entrenched by the collapse of the municipal schools and civic offices that rewarded literate civil officials – and left the Church as the primary source of institutional continuity, legal memory, and administrative expertise for the turbulent post-Roman kingdoms of Western Europe. The Visigoths and Lombards abandoned Arianism for Nicene Christianity and the pagan Anglo-Saxons, Thuringians, and Bavarians converted to Christianity between the late 6th and mid-8th centuries but Muslim conquests of North Africa and the Visigothic Kingdom in Iberia (711–720s) left the Kingdom of the Franks (\"Francia\"), Kingdom of the Lombards (on the Italian Peninsula) and petty Anglo-Saxon kingdoms (in the British Isles) as the only significant Latin Christian realms. Within these three realms, however, the cultural influence of the Latin Church - including its prohibitions on cousin marriage, polygamy, and remarriage within kin groups – ran longest and cut deepest, gradually eroding the extended clans and kinship groups that had long organized Western European society.\n\nThe change in the character of the Constantinople-based Eastern Roman Empire (\"Byzantine Empire\") was gradual but by the 7th century Latin titles and usages had been officially replaced with Greek versions. During most of its existence, the Empire was one of the most powerful economic, cultural, and military forces in Europe and Constantinople was Europe's largest and wealthiest city. During the period of the Byzantine Papacy (537–752), the bishops of Rome required Byzantine approval of their elevation, and many were selected from among the apocrisiarii, ambassadors from the Latin Church to the Byzantine court in Constantinople. The Empire survived plague (541–549), won the Gothic War (535–554),  lost most of Italy to the Lombards (568–c. 600), lost the last of its Iberian province (624), prevailed over a Persian/Avar siege of its capital (626), lost Syria (639) and Egypt (642) to the Rashidun Caliphate, survived another siege of Constantinople this time by the Umayyads (674–678), lost the Balkans (681) to the First Bulgarian Empire, lost all of North Africa (by 709) to the Umayyads, and then survived a 2nd siege by the Umayyads (717 to 718). From the 650s onward, the Mediterranean became a battleground between Arab and Byzantine naval forces, with both sides launching raids, counter raids and invasions against islands and coastal settlements and engaging in a naval arms race. In the latter part of the Arab–Byzantine wars, the Republic of Venice emerged as an important ally of the Byzantines.\n\nThe Latin Church pivoted from the Byzantine Papacy to the Frankish Papacy (756–857) when Pope Stephen II (r. 752–757) became the first bishop of Rome to ever cross the Alps and appealed in person to Frankish leadership for military aid against the Lombards, resulting in the creation of the Papal States ruled by the bishops of Rome for the next 1000 years. In 800, Pope Leo III (r. 795–816) crowned Charlemagne (r. 768–814), the King of the Franks, as the first western \"Roman\" emperor in over 300 years, a direct provocation to the Byzantines who considered themselves to be the Roman Empire. After the Christianization of the First Bulgarian Empire (c. 864) and with key support from Byzantine scholars, the early Cyrillic alphabet, purpose-built for Slavic phonology, was developed there. An increasing rivalry between the Greek East and Latin West was then expressed in an intense missionary competition among the Slavs through the 9th and 10th centuries, in which Cyrillic played an important role. While Moravia (c. 863), Bohemia (c. 884), Croatia (by 900), and Poland (966) were drawn into the Latin West, the Serbs (c. 870) and Kievan Rus' (988) embraced Cyrillic and linked themselves with the Greek East.\n\nFrom the 8th until the 11th centuries, Muslims, Vikings and Magyars raided and invaded from the south, north, and east. Charlemagne's empire was partitioned into West Francia and East Francia (843). In West Francia, Vikings occupied and plundered Paris (845). Arab raiders plundered the outskirts of Rome (846). Vikings sacked Pisa (860), seized York (867), reduced Anglo-Saxon Britain to a single surviving kingdom (878) and besieged Paris for over a year (885–886). The Muslim Aghlabids completed their conquest of Sicily (902). In East Francia, Magyar horse archers annihilated almost the entire secular and ecclesiastical leadership of southeastern Francia in a single battle (907), followed by three additional crushing defeats of East Francian armies soon after at Eisenach (908), Lechfeld (910) and Rednitz (910). In 911, however, after Robert I of France defeated an attacking Viking force at Chartres, the King of West Francia signed a treaty with the defeated Vikings that established the Duchy of Normandy at the mouth of the Seine, turning former raiders into a defensive bulwark and helping to set in motion West Francia’s evolution into the Kingdom of France. East Francia also showed its resilience by winning decisive victories against the Magyars at Riade (933) and Lechfeld (955) that directly led to it evolving into the Holy Roman Empire. By the turn of the millennium, the Magyars had ended their Western European raids, settled into a sedentary lifestyle, converted to Latin Christianity, and established the Kingdom of Hungary. Further expanding the Latin West, Scandinavians (Denmark, Norway and Sweden) also converted to Christianity. When a Danish prince invaded England in 1016 after centuries of Norse raiding, he won himself a Christian kingdom, not Viking loot.\n\n\n=== High Middle Ages ===\n\nIn 1046 the Holy Roman Emperor Henry III (r. 1046–1056) deposed Pope Gregory VI (r. 1045–1046) – who had purchased his office – along with two other claimants, beginning the process of freeing the leadership of the Latin Church from the control of the local Roman nobility. Pope Leo IX (r. 1049–1054), a German, recruited an international circle of radical reformers who helped him create an \"itinerant papacy\" that moved from city to city to hold church councils, consecrate cathedrals, and negotiate with secular rulers. After centuries of growing rivalry, Leo's dynamic papacy also precipitated the East–West Schism (also \"Great Schism\") that split the Latin Church from the Eastern Orthodox Church of the Byzantine Empire in 1054. One of Leo's reformist successors, Pope Nicholas II (r. 1059–1061), and his influential advisor Cardinal Hildebrand of Sovana, issued the papal bull In nomine Domini (1059), which stripped the Holy Roman Emperor of his traditional role in appointing popes and established the College of Cardinals as the sole electors. After Cardinal Hildebrand was himself elected Pope Gregory VII (r. 1073–1085), he worked to improve the moral integrity and independence of Church clergy, protect Church property and establish the total freedom of the Church from secular interference (\"libertas ecclesiae\"). By challenging the Holy Roman Emperor Henry IV's (r. 1084–1105) right to appoint church officials, Gregory began the Investiture Controversy, the \"first of the great world revolutions of western history\" and \"the turning point in medieval civilization.\"\nIn 1095 the Byzantine emperor requested military support in his Empire's conflict with the Seljuk Empire. In response, Pope Urban II (r. 1088–1099) spread a message of holy war across Western Europe. The ensuing Crusades raised Papal prestige, as did the compromise the Church won with the Holy Roman Emperor in 1122. In addition, with the consistent support of the Church, Iberian Christian attacks on Muslim-ruled al-Andalus were reversing the 8th century Muslim conquest of the Visigothic Kingdom.\n\nAlong with the existing Republic of Venice, new Italian city-state maritime republics like Genoa and Pisa (from c. 1000), and Florence (from 1115), thrived on expanding commerce. Pope Alexander III (r. 1159–1181) strongly backed the 1167–1168 alliance of these northern Italian cities, which defeated the Holy Roman Empire at the Battle of Legnano (1176) and won their effective independence from the Empire in the Peace of Constance (1183). Aligned with the Church in its bitter conflict with the Holy Roman Emperor, the commune of Bologna captured the Emperor’s son near Modena (1249) and purchased the freedom of nearly 6,000 serfs in 1256, the first abolition of serfdom in Europe. After the Battle of Campaldino (1289), Florence passed laws in the 1290s to align itself with the Church against the Empire and ensure that the city's merchant and artisan guilds controlled the government. Northern Italian cities led a commercial revolution and made Italy the most productive region of Europe in the Middle Ages.\n\nAs trade through the heart of Europe linked the dynamic city-states of Northern Italy with the Flemish textile industry starting in the 11th century and medieval Europe became perhaps the first society in human history to build an economy on nonhuman power, land under cultivation and the number of towns grew together in northern and central Europe. Central Europe alone saw some three thousand new towns founded between the eleventh and early fourteenth centuries. Beginning in the 13th century, the Hanseatic League, a commercial and defensive network of merchant guilds and market towns in northern Europe, grew to dominate maritime trade in the Baltic and North seas in the following century. Northern European glassworks grew by producing less expensive window glass from wood ashes while Venetian artisans specialized in the more expensive clear soda-lime glass for luxury products that later enabled the 13th century invention of spectacles. Medieval engineers produced the first weight-driven mechanical clocks around the same time and every city in Europe soon possessed at least one. Historical demographers estimate that sustained growth during the High Middle Ages – enabled by a thriving north-south \"bipolar urban network\" and major breakthroughs in technology – pushed Europe's population by 1250 beyond the peak levels reached during the era of the Roman Empire and in some places to levels it would not see again until the 19th century.\nBeginning with the University of Bologna and the University of Oxford, the oldest universities currently in continuous operation in the world emerged in the late 11th and 12th centuries. These new institutions were key participants in the Renaissance of the 12th century and the absorption of lost knowledge from Latin translations of Greek writers, and became a foundation for many of Europe's future achievements, especially in science. At the turn of the 13th century, Leonardo da Pisa (c. 1170-c. 1240-50) - commonly known as Fibonacci - popularized Arabic numerals and base-10 positional notation. Reacting to the rediscovery of Aristotle, the Italian priest Thomas Aquinas (1225–1274) and other thinkers developed the philosophy of scholasticism.\n\nAfter conquering the fractured principalities of the former Kievan Rus' and the Kipchak-Cuman Confederation, Mongol armies invaded Central Europe in 1241, defeating a Polish-Moravian force at Legnica and crushing the Hungarians at Mohi before withdrawing. The adjacent Russian principalities had a vassalage relationship with Mongolian khanates for the next two centuries.\n\n\n=== Late Middle Ages ===\n\nCenturies of European prosperity and growth unraveled during the crisis of the late Middle Ages. The Great Famine of 1315–1317 caused extreme levels of crime, disease, mass death, and even cannibalism and infanticide. The Black Death (1346–1353) killed people in a matter of days, reducing the population of some areas by half as many survivors fled.\nMore than a century of intermittent warfare and popular uprisings, including the Jacquerie (1358) and the Peasants' Revolt (1381), staggered France and England, while the prestige and unity of the Catholic Church suffered long-term damage from the Avignon Papacy (1309–1376) and the Western Schism (1378–1417).\nDespite these crises, a great effort to rediscover and revive the cultural achievements of classical antiquity began in 14th-century Florence, spread across Italy and Europe, and transformed art, architecture, and literature. Renaissance humanists, including several 15th- and 16th-century popes, perceived their repossession of a lost past as a rebirth of civilization.\nThe rising Ottoman Empire conquered the Second Bulgarian Empire by the end of the 14th century. The Byzantine Empire - the last remnant of the Roman Empire - fell in 1453 when the Ottomans' massive cannons finally breached the walls of Constantinople, ending eleven centuries of Byzantine civilization in Eastern Europe.\n\n\n== Early modern Europe ==\n\nEarly modern Europe spans the centuries between the Middle Ages and the Industrial Revolution. The period includes the rapid spread of mechanical movable-type printing, the Age of Discovery, the Protestant Reformation, the European colonisation of the Americas, the Scientific Revolution, the disastrous Thirty Years' War and the emergence of the five great European powers.\n\n\n=== Printing ===\n\nFrom a single location in the Free Imperial City of Mainz in the 1450s, movable type printing had spread to about 270 cities across Europe and produced more than 20 million volumes by the end of the 15th century. Just 25 miles away, the Frankfurt Book Fair was established by 1462 and remained the primary marketplace for printers and publishers and the center of Europe's book trade for the next two centuries. By the 16th century, the manuscript culture of the Middle Ages, where facts were few and far between, had begun to give way to a printing culture where living scholars could compare their own observations with those of other (living) scholars, transforming how knowledge was created, preserved and disseminated.\n\n\n=== Exploration, epidemics and colonies ===\n\nFollowing explorations of the coast of Africa using new ship technology led by the Kingdom of Portugal’s Prince Henry the Navigator (1394–1460) seeking an eastern maritime route to India and Spanish-funded voyages to the West, the two nations signed the Treaty of Tordesillas (1494), granting Africa and the East to Portugal while Spain claimed the Atlantic and everything beyond it. The Portuguese explorer Vasco da Gama (c. 1460s–1524) completed the first recorded trip directly from Europe to the Indian subcontinent (1497–1499). The Florentine Amerigo Vespucci's Mundus Novus letter, published in 1503 and repeatedly reprinted, provided the first explicit articulation in print that the lands discovered by European navigators to the West were not the edges of Asia, but rather an entirely different continent (a \"New World\"). Between 1519 and 1522, the Magellan–Elcano expedition achieved the first circumnavigation of Earth in history, including the first crossing of the Pacific by a European expedition, revealing the vast scale of that ocean. The encounter with continents that were completely unknown to the ancients had a profound impact on European intellectual life and specifically undermined the authority of Claudius Ptolemy, the 2nd-century Alexandrian scholar whose geographic and astronomical models had long been considered infallible.\n\nPortugal forged the first global empire, but by the late 16th century, the Hispanic Monarchy (incorporating Portugal from 1580 to 1640) had become the world's largest empire, with silver from its American colonies accounting for at least twenty percent of its total revenue. Epidemics of smallpox and other Eurasian diseases swept the Americas subsequent to European contact, killing between 10 million and 100 million people, up to 95% of the indigenous population of the Americas. While Spain dominated the Americas and controlled the Philippines, in the 17th and 18th centuries Spanish dominance was challenged by the Netherlands, France and Britain. With a plantation economy fueled by slave labor, Saint-Domingue – the \"Pearl of the Antilles\" – was the richest colony in the 18th-century French empire. Europe's colonial plantation economies were sustained by the Atlantic slave trade, which forcibly transported 12 million enslaved Africans to the Americas between the 16th and 19th centuries.\nThe diffusion of New World crops during the Columbian exchange reshaped Europe. Maize arrived first and spread swiftly through the Mediterranean and Balkans in the 16th century while the potato spread far more slowly in northern Europe. The higher and more reliable caloric yield per acre of both crops altered the peasant diet and contributed to the retreat of recurrent famine and to European population growth and urbanization.\n\n\n=== Reformation ===\n\nSparked by the German priest Martin Luther’s (1483–1546) Sermon on Indulgences and Grace (1518) and spread by the new movable type printing press in vernacular languages (i.e. not Latin), the Protestant Reformation was a religious and political challenge to the Catholic Church. In 1527, mutinous troops of the Habsburg Holy Roman Emperor Charles V (r. 1519-1556) – many of them fervent Protestant converts – sacked Rome, imprisoned Pope Clement VII (r. 1523–1534), humiliated the Church, and decimated Rome’s population, which plummeted from over 55,000 to barely 10,000 through a combination of massacre, starvation, and plague. As the movement branched into Lutheranism, Calvinism, and Anglicanism, it triggered the Catholic Counter-Reformation, reshaped Europe’s political landscape and exploded into nearly two centuries of religious wars. States were also torn apart internally by religious strife fostered by their external enemies, a fate suffered by France between 1562 and 1598 and the Habsburg Netherlands from 1568 to 1648 (the \"Eighty Years' War\").\n\nDuring the Thirty Years' War (1618–1648), entire regions of the German states and, to a lesser extent, the Low Countries, the Crown of Bohemia and northern parts of Italy were scavenged bare by foraging armies, causing widespread famine, while bankrupting many of the states involved. Between one-fourth and one-third of the German population perished from direct military causes or from disease and starvation as social order disintegrated. Between 4 and 8 million people died due to the war, the vast majority being civilians, making it the most devastating European conflict until the 20th century. The Peace of Westphalia (1648) ending the war guaranteed the right to practice Catholicism, Lutheranism and Calvinism as well as the independence of the religiously tolerant Dutch Republic, which established a safe haven for European Jews.\n\n\n=== Scientific Revolution ===\n\nItalian astronomer Galileo Galilei’s (1564–1642) early 17th-century telescopic observations began the transformation of what had been a narrowly technical revision of classical astronomy into an increasingly aggressive challenge to traditional cosmology and its long-standing synthesis with Christian theology. English mathematical physicist Isaac Newton’s (1643–1727) Philosophiæ Naturalis Principia Mathematica (1687) dissolved the ancient boundary between the celestial and the terrestrial by showing how a single mathematical law – the law of universal gravitation – ruled both realms, the first great unification of physics.\nThe upheaval of the Scientific Revolution ended the medieval view of natural philosophy as the servant (or \"handmaiden\") of theology. As natural philosophy continued to grow in power, self-confidence and independence during the 17th century, the intellectual attitude of educated people shifted from fides quaerens intellectum toward a mode of understanding increasingly detached from religion. The \"New Science\" that emerged by the end of the century broke sharply with the natural philosophy that had preceded it, departed from previous Greek conceptions and traditions, was more mechanistic in its worldview and more integrated with mathematics, and was obsessed with the acquisition and interpretation of new evidence.\n\n\n=== Great powers ===\n\nDuring the 1640s and 1650s, England endured civil war (1642–1651), the Spanish Empire fractured from simultaneous revolts in Portugal (1640–1668) and Catalonia (1640–1659), and the Polish–Lithuanian Commonwealth faced near-extinction from a Cossack rebellion (1648–1657), the Polish–Russian War (1654–1667) and Swedish invasion (1655–1660). The failure of the Ottoman Empire's second and last attempt to capture the Habsburg capital of Vienna (1683) resulted in the loss of Hungary to the Habsburgs (1699) and marked the end of Ottoman expansion into Europe.\n\nLargely spared from the devastation of the Thirty Years' War, France was the leading European power at the end of the 17th century. England, however, had surpassed Italy to have the most productive economy in the world and the Glorious Revolution (1688) - which subjected the English crown to Parliament – sparked a Financial Revolution that made the country into a more creditworthy borrower than its absolutist rivals on the Continent whose unchecked monarchs were considered poorer credit risks by lenders. These economic and financial advantages over France were tested in the War of the Spanish Succession (1701–1714), in which a pan-European coalition united to oppose France, Britain won the strategic ports of Gibraltar and Minorca, and the country was set on a course towards \"maritime, commercial, and financial supremacy.\"\nThe decline of the previously powerful Polish-Lithuanian Commonwealth,  Ottoman Empire and Kingdom of Sweden was mirrored by the ascent of three centralized, absolutist monarchies: the Habsburg monarchy (\"Austria\"), the Tsardom of Russia and Brandenburg–Prussia. Following the administrative and military models of France's Louis XIV the \"Sun King\" (r. 1643–1715), these states built the strong armies and large bureaucracies that the escalating costs of gunpowder warfare demanded and expanded at the expense of their neighbors. Sweden yielded territory to Russia and the Tsar of Russia became Emperor Peter the Great (r. Russia 1682–1725) of the Russian Empire in 1721 while Catherine the Great's (r. 1762–1796) reforms caused the Empire to develop into a major European power. Frederick the Great (r. Prussia 1740–1786) improved the Prussian army and took Silesia from Austria (1740–1742). Finally, the Polish-Lithuanian Commonwealth was carved up between the three rising powers (1772–1795).\nThe five great European powers that emerged in the 18th century – Austria, France, Prussia, Russia, and the United Kingdom – formed the Concert of Europe that dominated European politics in the 19th century and up to World War I.\n\n\n=== Enlightenment ===\n\nThe Age of Enlightenment (also \"Age of Reason\" or simply \"the Enlightenment\") was a period of intellectual and cultural flourishing that emerged in the late 17th century in Western Europe and reached its peak in the 18th century as its ideas spread more widely across Europe. Characterized by an emphasis on reason, empirical evidence, and the scientific method, the Enlightenment promoted ideals of individual liberty, religious tolerance, progress, and natural rights. Its thinkers advocated for constitutional government, the separation of church and state, and the application of rational principles to social and political reform. The movement was characterized by the widespread circulation of ideas through new institutions: scientific academies, literary salons, coffeehouses, Masonic lodges, and an expanding print culture of books, journals, and pamphlets. The ideas of the Enlightenment undermined the authority of the monarchy and religious officials and paved the way for the political revolutions of the 18th and 19th centuries. A variety of 19th-century movements, including liberalism, socialism, and neoclassicism, trace their intellectual heritage to the Enlightenment.\n\n\n== Industrial Revolution ==\n\nThe Industrial Revolution was the most significant transition in human civilization since the Agricultural Revolution. It was the first breakthrough from an agrarian, handicraft economy to one dominated by industry and machine manufacture, initiating unprecedented, cumulative and self-sustaining advances in technology and economic productivity during which Western Europe definitively emerged as the world's most powerful civilization, eclipsing all of its Eurasian rivals.\n\nOriginating in Britain in the mid-18th century with the mechanisation of textile manufacturing, advancements in iron-making and increased use of coal, it subsequently spread to Western Europe. Technological advancements, most notably the steam engine, accelerated and sustained the industrialisation process. Trade expansion was enabled by the introduction of canals, improved roads, and railways. The introduction of steam power (fuelled primarily by coal) and powered machinery (mainly in textile manufacturing) underpinned the dramatic increases in production capacity.\nThe development of all-metal machine tools in the first two decades of the 19th century facilitated the manufacture of more production machines for manufacturing in other industries. The effects spread throughout Western Europe and North America during the 19th century, eventually affecting most of the world.\nThe Industrial Revolution was the first time population and per-person income rose simultaneously. Europe's population increased from 100 million in 1700 to 400 million by 1900.\n\n\n== Long 19th century ==\n\nDuring the \"long 19th century\" (1789–1914), Europe was transformed by the Industrial Revolution and by the political upheavals of the French Revolution, Napoleonic Wars, the rise of nationalism, the revolutions of 1848 and German unification.\n\n\n=== French Revolution ===\n\nAfter France's costly intervention in the American Revolutionary War and repeated failed attempts, in 1789 King Louis XVI (r. 1774–1792) summoned the Estates-General – a representative body comprising the medieval \"estates\" of clergy, nobility and commoners – to help solve France's fiscal crisis. The Third Estate, joined by some members of the other two, declared itself a National Assembly. After the storming of the Bastille on 14 July, the Assembly passed the Declaration of the Rights of Man and of the Citizen, abolished feudalism, sought complete control over the Catholic Church in France, banned guilds and approved France's first written constitution, briefly turning France into a constitutional monarchy. The French Revolutionary Army's unexpected victory over an Austro-Prussian invasion emboldened the newly assembled National Convention to abolish the monarchy and make France a republic in 1792.\n\nFollowing the French general Napoleon Bonaparte’s 1796 invasion of Italy and the 1798 French invasion of Switzerland, a network of satellite states replaced previous regimes. In 1799 during the War of the Second Coalition, Napoleon abandoned a French army in Egypt, returned to Paris, overthrew the leadership of the Republic and then crowned himself Emperor in 1804. Despite crushing victories at Austerlitz (1805) and Jena (1806) ending both the third and fourth coalitions, however, his empire later collapsed following an invasion of Russia, a disastrous retreat from Moscow (1812) and a decisive defeat at Leipzig (1813).\nFrench politics were permanently polarized after the Revolution – new names were given, \"left\" and \"right\", for the supporters and opponents of the principles of the Revolution. French-controlled areas abolished feudal privileges and seigneurial dues, liberalised property laws, ended the guilds of merchants and craftsmen to facilitate entrepreneurship, reduced trade barriers, legalised divorce, closed Jewish ghettos and emancipated Jewish populations, and introduced the metric system. Italy and Switzerland both experienced radical change while the replacement of the thousand-year-old Holy Roman Empire with the Confederation of the Rhine (1806-1813) ignited German nationalism.\n\n\n=== Concert of Europe ===\n\nAt the Congress of Vienna (1814–1815), the great European powers agreed to massive territorial changes in Central and Eastern Europe and to maintain a European balance of power, initially intended to be managed with regular meetings between them.\n\nBeginning with uprisings in Sicily and France, the revolutions of 1848 became the most widespread revolutionary wave in European history. In Paris, street fighting forced the abdication of the king and the proclamation of the French Second Republic (1848–1852), a fast collapse of a great power monarchy that emboldened both liberals and nationalists and encouraged demands for both constitutions and nation states. While Denmark transitioned peacefully to a constitutional monarchy and Sardinia-Piedmont secured the Statuto Albertino (later the constitution of a united Italy), conservative reaction triumphed almost everywhere else. In France, the Second Republic curdled into authoritarian rule and then the Second French Empire (1852–1870). Most consequentially, the King of Prussia's rejection of the crown of a \"German Empire\" offered by the Frankfurt National Assembly – the first freely elected parliament for all German states – suggested to Germans that parliamentary liberalism was incapable of achieving a German nation state, a lesson with far-reaching consequences for Europe.\n\nGovernments increasingly took control of both education and marriage away from churches, abolished taxes and tithes for the support of established religions, and excluded bishops from legislative bodies. In France, hostility to the Catholic Church became a major issue and in Germany in the 1870s there was a fierce Kulturkampf (culture war) against Catholics. Notwithstanding these conflicts and tensions, however, the last decades of the long 19th century – sometimes known as the Belle Époque (1871–1914) – were characterised by unusual political stability in Western and Central Europe. With the notable exception of the Russian Empire, all of Europe's major powers had become constitutional monarchies or republics. For many Europeans, transnational, class-based affiliations were as important as national identities, particularly among aristocrats.\n\nThe Franco-Prussian War (1871) that ended a French empire and created a German one also left behind an enmity between France and Germany because of the loss of Alsace-Lorraine.  The new German Empire (1871–1918) industrialised rapidly and sought to overtake Britain to become Europe's leading industrial power. In 1882, Otto von Bismarck, the architect of the unification of Germany and chancellor of the Empire, drove the creation of the Triple Alliance, a military alliance of Germany, Austria-Hungary and Italy. In 1907, France, Russia and Britain formed the Triple Entente.\n\n\n=== Nationalism ===\n\nThe most revolutionary political force in 19th-century Europe was nationalism, which emerged initially among the South Slavs and Greeks in the multi-ethnic Ottoman Empire. The success of the anti-Ottoman Serbian Revolution (1804–1817) was followed by the Greek War of Independence (1821–1829), which became a cause for European 'philhellenes' who viewed the Greek conflict as a civilizational battle to free the Greek \"cradle of Europe\" from a foreign occupier. Closer to the heartland of the Empire, the anti-Ottoman Bulgarian insurrection of 1876, and the Russo-Turkish War (1877–1878) that followed led to the re-establishment of Bulgaria in 1878.\n\nThe Austro-Hungarian Empire had the advantage of size and a large army but rising nationalism acted as a powerful centrifugal force that strained the multi-ethnic fabric of the Empire, fostering internal dissent and demands for self-determination that progressively undermined the stability of Habsburg rule. In the Hungarian Revolution of 1848, Hungarian nationalists battled Austria only finally losing when Russia sent some 200,000 troops to restore Habsburg rule. Russia also crushed large nationalist revolts in Congress Poland in 1830 and 1863–64 and attempted to \"Russify\" Polish language, culture and religion.\nFrench conquests of smaller German and Italian states during the Napoleonic Wars encouraged 19th century demands for national unity. Italian unification (also known as the \"Risorgimento\") was the consolidation of the seven states of the Italian Peninsula into the Kingdom of Italy in the 1860s, culminating with the end of the Papal States in 1870. Von Bismarck, the Minister President of Prussia in the 1860s leveraged German nationalism and a series of short, decisive wars – including the Franco-Prussian War, which toppled the Second French Empire – to consolidate dozens of German states into the powerful German Empire in 1871.\nUnder the influence of Spanish nationalism, Spain's 18th century Castilian-centric assimilation policies towards Catalan-speaking territories (Catalonia, Valencia, the Balearic Islands, part of Aragon) and other national minorities accelerated in the 19th century.\nNationalism stimulated the emergence of national educational systems that prioritized the study of national heritage, national language, and patriotic identity over historical accuracy. Compulsory elementary education became standard in Germany and then across Western Europe and then was extended to girls. By the 1890s, strong movements emerged in some countries, including France and Germany, to extend compulsory education to the secondary level.\n\n\n=== Emigration ===\n\nPushed by both poverty and the displacement of peasant farming and artisan manufacturing, 20% of Europe's rapidly growing population – 65 million people – emigrated between 1815 and 1939, primarily to the United States, Argentina, Canada and Brazil:\n\n\n=== Second Industrial Revolution ===\n\nThe Second Industrial Revolution was a phase of rapid scientific discovery, standardization, mass production and industrialisation that is generally dated between 1870 and 1914.\nAlthough poverty remained pervasive, living standards for lower-class Europeans rose steadily as the century progressed. Wages increased, housing and diets improved, and working hours fell.\n\n\n=== New Imperialism ===\n\nThe Scramble for Africa was the colonisation of Africa from the mid-1870s to World War I by seven Western European powers (Belgium, France, Germany, Italy, Portugal, Spain and the United Kingdom) enabled by new technologies including steamships, railways and telegraphs. The United Kingdom combined naval supremacy and economic and other influence to build a global empire – the largest empire in human history (comprising more than 25% of all land on the planet in 1920) – on which \"the sun never set\".\n\n\n== World wars ==\n\n\n=== World War I ===\n\nAt the beginning of the 20th century two rival alliances of European great powers – the Triple Alliance of the German Empire, Austro-Hungarian Monarchy and Kingdom of Italy and the Triple Entente of the French Republic, Russian Empire and United Kingdom (Great Britain) – opposed each other and were committed to come to the aid of their alliance partners. In 1914, Austria-Hungary threatened the Kingdom of Serbia. In response, Russia mobilized to threaten Austria. Germany then mobilized to threaten Russia and preemptively strike France through Belgium while Britain declared war after Germany violated Belgian neutrality.\n\nModern armies with machine guns and massive artillery fought indecisively for 3 years from fortified and static trenches on the Western Front. Single battles like Verdun and the Somme killed hundreds of thousands. Russia collapsed in the February Revolution of 1917 and Germany claimed victory on the Eastern Front. The October Revolution brought the Bolsheviks to power, leading to the creation of the Soviet Union. With American entry into the war in 1917, and the failure of Germany's spring 1918 offensive, Germany had run out of manpower. Germany's allies, Austria-Hungary and the Ottoman Empire, surrendered and dissolved, followed by Germany.  Over 65 million European soldiers were mobilised from 1914 to 1918; 20 million soldiers and civilians died.\n\nThe Treaty of Versailles (1919) significantly reduced Germany's military power and required the nation to accept responsibility for the conflict and pay extensive financial reparations. The conference also created the League of Nations and transferred German and Ottoman territories to the control of Allied powers, chiefly Britain and France, as \"mandates\". The collapse of the Russian Empire in the First World War enabled the major powers to reestablish an independent Second Polish Republic, which survived until 1939, as well as an independent Finland, Latvia, Lithuania, Estonia and, briefly, independent Ukraine, Armenia, Georgia, and Azerbaijan. Independent nations of Czechoslovakia, Hungary and Yugoslavia were also created in central Europe from the defunct Austro-Hungarian and German empires. Multiple nations were required to sign minority rights treaties.\n\n\n=== Interwar period ===\n\nThe Allied victory in the First World War seemed to mark the triumph of liberalism. As early as 1917, however, the emerging liberal order was being challenged by the new communist movement. Communist revolts were beaten back everywhere else, but succeeded in Russia. During the 1920s, democratic institutions were dismantled in Italy, Albania, Poland, Portugal, Lithuania and Yugoslavia.\nAfter the Wall Street crash of 1929, most of the world sank into a Great Depression; prices and profits fell and unemployment soared. The worst hit sectors included heavy industry, export-oriented agriculture, mining and lumbering, and construction. World trade fell by two-thirds.\n\nIn the 1930s authoritarian regimes ended democracies in Portugal, Austria and Greece. A German fascist party began to transform Germany into a totalitarian state in 1933 and allied with the Empire of Japan in the Anti-Comintern Pact in 1936. The League of Nations failed to resolve any major crises and by 1937 it was largely ignored. Supported by Nazi Germany and Fascist Italy, Nationalist rebels overthrew the Second Spanish Republic in the Spanish Civil War (1936–1939). With acquiescence from Britain and France, Nazi Germany annexed part of Czechoslovakia in 1938, and then occupied the rest of Czechoslovakia, signed the \"Pact of Steel\" alliance with Fascist Italy and made a non-aggression treaty with the Soviet Union in 1939.\n\n\n=== World War II ===\n\nThe German Führer Adolf Hitler launched World War II with invasions of Poland (1939), Denmark (1940), Norway (1940), the Netherlands (1940), and France (1940). Britain defeated Germany's air attacks in the Battle of Britain (1940). The invasion of the Soviet Union began in June 1941. The German Wehrmacht was stopped close to Moscow in December 1941.\nOver the next year the Germans started to suffer a series of defeats. War raged between the Axis Powers (Nazi Germany, Fascist Italy, and the Empire of Japan) and the Allied Forces (British Empire, Soviet Union, and the United States). The Allied Forces won in North Africa, invaded Italy in 1943, and liberated France in 1944. In 1945 Germany itself was invaded from the east by the Soviet Union and from the west by the other Allies. The Soviet Red Army conquered the Reichstag in the Battle of Berlin and Germany surrendered.\nWorld War II was the deadliest conflict in human history, causing between 60 and 75 million deaths, the majority of whom were civilians (approximately 38 to 55 million). The period was also marked by systematic genocide. In 1942–1945, separately from the war-related deaths, the Nazis killed over 11 million civilians identified through IBM-enabled censuses, including the majority of the Jews and Gypsies of Europe, millions of Polish and Soviet Slavs, homosexuals, Jehovah's Witnesses, disabled people, and political enemies. Meanwhile, in the 1930s the Soviet system of forced labour, expulsions and allegedly engineered famine had a similar death toll. Millions of civilians were affected by forced population transfers.\n\n\n== Recent history ==\nThe world wars ended the pre-eminent position of Britain, France and Germany in Europe and the world.\n\n\n=== Cold War ===\n\nThe victors of World War II divided Europe into spheres of influence, with a Western Bloc and an Eastern Bloc of countries opposing each other in the Cold War. The United States donated about $20 billion in Marshall Plan grants and other funding to Western Europe between 1945 and 1951. The Soviet Union, concentrating on its own recovery, seized and transferred most of Germany's industrial plants and exacted war reparations from, and imposed unfair trading arrangements on, eastern European countries under its control.\nThe United States and the majority of European liberal democracies established the NATO military alliance in 1949. With the aim of uniting and defending Western Europe, first steps toward economic and political integration began with the Council of Europe (1949–), the European Coal and Steel Community (1952–2002) and European Economic Community (1958–1993). The Soviet Union and its satellites established the Warsaw Pact in 1955.\nThe peak period of European decolonization occurred in the two decades following World War II. During this window, European colonial powers began a rapid withdrawal from their overseas territories, starting with major Asian nations like India (1947) and Indonesia (1949). In the \"Year of Africa\" (1960), 17 African nations gained independence in a single year.\n\nAfter decades of economic growth and an increase in the standard of living of its working class, Western Europe experienced industrial decline, oil-fueled inflation and recession in the 1970s. Germany and Sweden sought to create a social consensus behind a gradual restructuring while Britain implemented aggressive austerity and privatization.\nWestern Europe's remaining military dictatorships all collapsed in quick succession in the 1970s. In Portugal's 1974 Carnation Revolution, military officers overthrew the decades-old Estado Novo regime, beginning a transition to democracy. Later that year, Greece's military junta collapsed over its role in the Cyprus crisis, restoring civilian rule in the period known as the Metapolitefsi. The death of Spain's caudillo in 1975 set off a top-down transition in Spain led by reformist politicians and King Juan Carlos I that replaced the old regime with a constitutional monarchy.\n\n\n=== Post–Cold War era ===\n\nSoviet leader Mikhail Gorbachev (1931–2022) repudiated the Brezhnev Doctrine in the late 1980s and refused to intervene militarily against Solidarność-led democratic reforms in Poland (1989), which led rapidly to fall of the Berlin Wall, the collapse of Communist governments outside the Soviet Union and the end of the Iron Curtain that had divided Europe since the end of World War II. In 1990 the Federal Republic of Germany absorbed East Germany. In 1991, the Soviet Union itself split into fifteen independent states. The most violent dissolution occurred in Yugoslavia.\nEnglish computer scientist Tim Berners-Lee’s (1955–) invention of the World Wide Web while working at the European Organization for Nuclear Research in Switzerland in 1989 began the transformation of the Internet from a specialized research network for scholars into a global interconnected information system used by billions of people every day, and the primary engine of the Digital Revolution.\nIn 1993, the Maastricht Treaty established the European Union, succeeding the EEC. The neutral countries of Austria, Finland and Sweden joined the EU in 1995, and those that did not join were tied into the EU's economic market via the European Economic Area and Schengen Agreement, which lifted border controls between member states. The euro was created in 1999 and replaced all previous currencies in participating states in 2002, forming the eurozone. In 2004, the EU gained 10 new members and two more in 2007.  Public opinion in the EU turned against further enlargement. A European Constitution was rejected by voters in 2005.\nRussia invaded Georgia in 2008.\nTouched off by the Great Recession and the 2008 financial crisis, which caused government borrowing costs to soar, the decade-long euro area crisis (2009–2018) was intensified by the structural inability of the most impacted countries to devalue their shared currency and further aggravated by a continent-wide pivot toward austerity resulting in widespread social unrest and the anti-austerity movement. In a referendum in the United Kingdom on the country's membership in the EU in 2016, 52% of voters voted to leave the EU, leading to the complex Brexit separation process and negotiations, which led to political and economic changes for both the UK and the remaining EU countries. Although multiple European countries currently outside of the EU remain interested in joining, the aspiration of a geographically and economically diminished EU to act as a third global superpower appeared increasingly unrealistic.\nBeginning the largest and deadliest war in Europe since World War II, Russia invaded Ukraine on 24 February 2022, vastly escalating an ongoing conflict that had started with the 2014 Russian annexation of Crimea and separatist fighting in Donbas. In response, Finland and Sweden became members of NATO in 2023 and in 2024, respectively.\n\n\n== Chronology ==\n7000 BC: Neolithic in Europe begins.\n4600 – 4200 BC: First European proto-civilisation, first golden artefacts and first fortified stone town – the Varna culture.\n5000 – 3500 BC: First European proto-script – the Old European script (Danubian script).\n3850 – 3600 BC: Malta's Temple period begins.\n3500 BC: First European civilization, Minoan civilization, begins on Crete.\n3000 BC: Indo-Europeans begin a large-scale settlement of the continent.\n2500 BC: Stonehenge is constructed.\n2100 BC: First European script, Cretan hieroglyphs, is invented by Minoans.\n1750 BC: Mycenaean civilization begins.\n1600 BC: Thera eruption occurs on the island of Santorini, destructing the Minoan city of Thera.\n1450 BC: Crete is conquered by Mycenaeans.\n1200 BC: Late Bronze Age collapse begins, that may be seen in the context of a technological history that saw the slow spread of ironworking technology from present-day Bulgaria and Romania in the 13th and the 12th centuries BC.\n1100 BC: Minoan civilization falls.\n1050 BC: Mycenaean civilization falls after a period of palace destruction, marking the beginning of Greek Dark Ages.\n900 BC: Etruscan civilization begins.\n800 BC: Greek Dark Ages end, marking the beginning of classical antiquity.\n753 BC: Traditional year of founding of Rome.\n700 BC: Homer composes The Iliad, an epic poem that represents the first extended work of European literature.\n509 BC: Roman Republic is created.\n499 BC: Greco-Persian Wars begin.\nc. 480 BC: The Thracian Odrysian kingdom was founded as the most important Daco-Thracian state union.\n449 BC: End of Greco-Persian Wars with Greeks defeating Achaemenid Empire.\n440 BC: Herodotus defends Athenian political freedom in the Histories.\n404 BC: Sparta wins the Peloponnesian War.\n323 BC: Alexander the Great dies and his Macedonian Empire (reaching far into Asia) fragments.\n264 BC: Punic Wars begin.\n212 BC: Archimedes killed after Roman siege of Syracuse.\n146 BC: Punic Wars end with destruction of Carthage.\n48 BC: Julius Caesar crosses the Rubicon river, marking the beginning of a civil war.\n44 BC: Julius Caesar is murdered. The Roman Republic enters its terminal crisis.\n27 BC: Establishment of the Roman Empire under Octavian.\nAD\n\n14 AD: Octavian dies.\n30 or 33 AD: Jesus, a popular religious leader, is crucified.\n45–55 (ca): First Christian congregations in mainland Greece and in Rome.\n68: First Roman imperial dynasty, Julio-Claudian, ends with suicide of Nero.\n79: Eruption of Vesuvius occurs, burying the cities of Pompeii, Herculaneum and Stabiae under the ashes.\n117: Roman Empire reaches its territorial peak.\n166: Antonine Plague begins.\n293: Diocletian reorganizes the Empire by creating the Tetrarchy.\n313: Constantine officially recognises Christianity, marking the end of the persecution of Christians.\n325: Constantine convenes the First Council of Nicaea.\n330: Constantine makes Constantinople into his capital, a new Rome.\n370: Huns first enter Europe.\n395: Following the death of Theodosius I, the Empire is permanently split into the Eastern Roman Empire (later Byzantium) and the Western Roman Empire.\n476: Odoacer captures Ravenna and deposes the last Roman emperor in the west: traditionally seen as the end date of the Western Roman Empire.\n527: Justinian I is crowned emperor of Byzantium. Orders the editing of Corpus Juris Civilis, Digest (Roman law).\n597: Beginning of Roman Catholic Christianization of Anglo-Saxon England (missions and churches had been in existence well before this date, but their contacts with Rome had been loose or nonexistent)\n600: Saint Columbanus uses the term \"Europe\" in a letter.\n655: Jus patronatus.\n681: Khan Asparukh leads the Bulgars and in a union with the numerous local Slavs invades the Byzantine Empire in the Battle of Ongal, creating Bulgaria.\n711: Beginning of the Muslim conquest of the Iberian Peninsula.\n718: Tervel of Bulgaria helps the Byzantine Empire stop the Arabic invasion of Europe, and breaks the siege of Constantinople.\n722: Battle of Covadonga in the Iberian Peninsula. Pelayo, a noble Visigoth, defeats a Muslim army that tried to conquer the Cantabrian coast. This helps establish the Christian Kingdom of Asturias, and marks the beginning of the Reconquista.\n732: At the Battle of Tours, the Franks stop the advance of the Arabs into Europe.\n752: Pope Stephen II is the first bishop of Rome to ever cross the Alps.\n800: Coronation of Charlemagne as Holy Roman Emperor.\n813: Third Council of Tours: Priests are ordered to preach in the native language of the population.\n828: Legendary theft of the relics of St Mark by Venetians.\n843: Treaty of Verdun.\n863: Saints Cyril and Methodius arrive in Great Moravia, initiating Christian mission among the Slav peoples.\n864: Boris I of Bulgaria officially baptises the whole nation, converting the non-Christian population from Tengrism, Slavic and other paganism to Christianity, and officially founding the Bulgarian Church\n872: Unification of Norway.\n885–886: Vikings siege Paris.\n886: Bulgarian students of Cyril and Methodius – Saint Sava, Kliment, Naum, Gorazd and Angelar– arrive back to Bulgaria, creating the Preslav and Ohrid Literary Schools.\n893: The Cyrillic alphabet, developed during the 9th century AD at the Preslav Literary School in the First Bulgarian Empire, becomes the official Bulgarian alphabet.\n895: Hungarian people led by Árpád start to settle in the Carpathian Basin.\n917: In the Battle of Achelous (917) Bulgaria defeats the Byzantine Empire, and Simeon I of Bulgaria is proclaimed as emperor, thus Bulgaria becomes an empire.\n935: Fatimid sack of Genoa.\n962: Otto I of East Francia is crowned as \"Emperor\" by the Pope, beginning the Holy Roman Empire.\n988 Kievan Rus adopts Christianity, often seen as the origin of the Orthodox Church of Ukraine, the Ukrainian Greek Catholic Church, and the Russian Orthodox Church.\n1049: Reformist Pope Leo IX begins reign.\n1054: Start of the East–West Schism, which divides the Christian church for centuries.\n1059: The papal bull In nomine Domini strips the Holy Roman Emperor of his traditional role in appointing popes.\n1066: Successful Norman invasion of England by William the Conqueror.\n1071: Decisive defeat of the Byzantine army by the Seljuk Empire at the Battle of Manzikert.\n1076: Investiture Controversy begins.\n1095: Pope Urban II calls for the First Crusade.\n12th century: The 12th century in literature saw an increase in the number of texts. The Renaissance of the 12th century occurs.\n1128: Battle of São Mamede, formation of Portuguese sovereignty.\n1131: Birth of the Kingdom of Sicily\n1176: Lombard League defeats Holy Roman Empire at the Battle of Legnano\n1183: Northern Italian city states win autonomy from Holy Roman Empire in the Peace of Constance\n1180s: The oldest university currently in continuous operation in the world is founded in Bologna.\n1185: Bulgarian sovereignty was reestablished with the anti-Byzantine uprising of the Bulgarians and Vlachs\n1202: Fibonacci (Leonardo Bonacci of Pisa) produces Liber Abaci, introducing both base-10 positional notation and the symbols known as Arabic numerals in Europe.\n1241: Mongol armies invade Central Europe and defeat a Polish-Moravian force at the Battle of Legnica and crush the Hungarians at the Battle of Mohi before withdrawing.\n1250: Death of emperor Frederick II; end of effective ability of emperors to exercise control in Italy.\n1256:  Bologna's Liber Paradisus purchases the freedom of nearly 6,000 serfs, the first abolition of serfdom in Europe.\n1295: Florence's Ordinances of Justice aligns the city with the Catholic Church against the Empire and ensures that the city's merchant and artisan guilds control its government.\n1303: The period of the Crusades is over.\n1309–1378: The Avignon Papacy\n1315–1317: The Great Famine of 1315–1317 in Northern Europe\n1341: Petrarch, the \"Father of Humanism\", becomes the first poet laureate since antiquity.\n1337–1453: The Hundred Years' War between England and France.\n1348–1351: Black Death kills about one-third of Europe's population.\n1439: Johannes Gutenberg invents first movable type and the first printing press for books, starting the Printing Revolution.\n1453: Fall of Constantinople to the Ottoman Turks.\n1487: The Wars of the Roses end.\n1492: The Reconquista ends in the Iberian Peninsula. A Spanish expeditionary group, commanded by Christopher Columbus, lands in the New World.\n1494: Treaty of Tordesillas grants Africa and the East to Portugal and the Atlantic and everything beyond it to Spain.\n1497: Vasco da Gama departs to India starting direct trade with Asia.\n1498: Leonardo da Vinci paints The Last Supper in Milan as the Renaissance flourishes.\n1503: Amerigo Vespucci's Mundus Novus letter is published.\n1508: Maximilian I the last ruling \"King of the Romans\" and the first \"elected Emperor of the Romans\".\n1517: Martin Luther nails his 95 theses on indulgences to the door of the church in Wittenberg, triggering discussions which would soon lead to the Reformation.\n1519: Ferdinand Magellan and Juan Sebastián Elcano begin first global circumnavigation. Their expedition returns in 1522.\n1519: Hernán Cortés begins conquest of Mexico for Spain.\n1527: Sack of Rome by the mutinous troops of the Holy Roman Emperor Charles V.\n1529: Failure of the Ottoman Empire's first attempt to capture the Habsburg capital of Vienna.\n1532: Francisco Pizarro begins the conquest of Peru (the Inca Empire) for Spain.\n1532: Niccolò Machiavelli's The Prince is published.\n1543: Nicolaus Copernicus publishes De revolutionibus orbium coelestium (On the Revolutions of the Celestial Spheres).\n1547: The Grand Duchy of Moscow becomes the Tsardom of Russia.\n1568–1570: The first of twelve Russo-Turkish wars.\n1572: Tycho Brahe witnesses a supernova.\n1582: The introduction of the Gregorian calendar; Russia refuses to adopt it until 1918.\n1609: Johannes Kepler's Astronomia nova includes the first mention of elliptical planetary orbits.\n1610: Galileo Galilei uses his telescope to discover the moons of Jupiter and publishes the Starry Messenger.\n1618: The Thirty Years' War brings massive devastation to central Europe.\n1648: The Peace of Westphalia ends the Thirty Years' War, and introduces the principle of the integrity of the nation state.\n1683: Failure of the Ottoman Empire's second and last attempt to capture the Habsburg capital of Vienna.\n1687: Isaac Newton publishes Principia Mathematica, having a profound impact on The Enlightenment.\n1688: Glorious Revolution in England.\n1699: Treaty of Karlowitz concludes the Austro-Ottoman War. This marks the end of Ottoman control of Central Europe and the beginning of Ottoman stagnation, establishing the Habsburg monarchy as the dominant power in Central and Southeastern Europe.\n1700: Outbreak of the War of the Spanish Succession and the Great Northern War. The first would check the aspirations of Louis XIV, king of France to dominate European affairs; the second would lead to Russia's emergence as a great power and a recognizably European state.\n18th century: Age of Enlightenment spurs an intellectual renaissance across Europe.\n1707: The Kingdom of Great Britain is formed by the union of the Kingdom of England and the Kingdom of Scotland.\n1712: Thomas Newcomen invents first practical steam engine which begins Industrial Revolution in Britain.\n1721: Treaty of Nystad and foundation of the Russian Empire.\n1772–1795: Three partitions of the Polish–Lithuanian Commonwealth\n1775: James Watt invents a new efficient steam engine accelerating the Industrial Revolution in Britain.\n1776: Adam Smith publishes The Wealth of Nations.\n1784: Immanuel Kant publishes Answering the Question: What Is Enlightenment?.\n1789: Beginning of the French Revolution.\n1793–1794: Reign of Terror\n1799: Napoleon's coup d'état\n1806: Dissolution of the Holy Roman Empire\n1812: Fire of Moscow\n1815: Battle of Waterloo and permanent exile of Napoleon\n1814–1815: Congress of Vienna; Treaty of Vienna; France is reduced to 1789 boundaries; Reactionary forces dominate across Europe.\n1825: George Stephenson opens the Stockton and Darlington Railway the first steam train railway for passenger traffic in the world.\n1830: The southern provinces secede from the United Kingdom of the Netherlands in the Belgian Revolution.\n1836: Louis Daguerre invents first practical photographic method, in effect the first camera.\n1838: SS Great Western, the first steamship built for regularly scheduled transatlantic crossings enters service.\n1848: Revolutions of 1848 and publication of The Communist Manifesto\n1853: Start of the Crimean War, which ends in 1856 in a defeat for Russia.\n1859: Charles Darwin publishes On the Origin of Species.\n1861: Unification of Italy after victories by Giuseppe Garibaldi.\n1866: First commercially successful transatlantic telegraph cable is completed.\n1860s: Russia emancipates its serfs and Karl Marx completes the first volume of Das Kapital.\n1870: Franco-Prussian War and the fall of the Second French Empire.\n1871: Unification of Germany under the direction of Otto von Bismarck.\n1873: Panic of 1873 occurs. The Long Depression begins.\n1877–1878: Russo-Turkish War (1877–1878) and re-establishment of Bulgaria, independence of Serbia, Montenegro and Romania\n1882: Triple Alliance formed between Germany, Austria-Hungary and Italy.\n1884: First permanent citywide electrical tram system in Europe (in Brighton).\n1885: Karl Benz invents Benz Patent-Motorwagen, the world's first automobile.\n1895: Auguste and Louis Lumière begin exhibitions of projected films before the paying public with their cinematograph, a portable camera, printer, and projector.\n1902: Guglielmo Marconi sends first transatlantic radio transmission.\n1905: Albert Einstein's annus mirabilis.\n1907: Triple Entente formed between French Republic, Russian Empire and United Kingdom.\n1914: Archduke Franz Ferdinand of Austria is assassinated in Sarajevo; World War I begins a month later.\n1917: Vladimir Lenin and the Bolsheviks seize power in the Russian Revolution. The ensuing Russian Civil War lasts until 1922.\n1918: World War I ends with the defeat of Germany and the Central Powers. Ten million soldiers killed; collapse of Russian, German, Austrian, and Ottoman empires.\n1918: Collapse of the German Empire and monarchic system; founding of Weimar Republic.\n1918: Worldwide Spanish flu epidemic kills millions in Europe.\n1918: Austro-Hungarian Empire dissolves.\n1919: Versailles Treaty strips Germany of its colonies, several provinces and its navy and air force; limits army; Allies occupy western areas; reparations ordered.\n1920: League of Nations begins operations; largely ineffective; defunct by 1939.\n1921–22: Ireland divided; Irish Free State becomes independent and civil war erupts.\n1922: Benito Mussolini and the Fascists take power in Italy.\n1929: Worldwide Great Depression begins with stock market crash in New York City.\n1933: Adolf Hitler and the Nazis take power in Germany.\n1935: Italy conquers Ethiopia; League sanctions are ineffective.\n1936: Start of the Spanish Civil War; ends in 1939 with victory of Nationalists who are aided by Germany and Italy.\n1938: Germany escalates the persecution of Jews with Kristallnacht.\n1938: Appeasement of Germany by Britain and France; Munich Agreement splits Czechoslovakia; Germany seized the remainder in 1939.\n1939: Britain and France hurriedly rearm; failed to arrange treaty with USSR.\n1939: Adolf Hitler and Joseph Stalin agree partition of Eastern Europe in Molotov–Ribbentrop Pact.\n1939: Nazi Germany invades Poland, starting the Second World War.\n1940: Great Britain under Winston Churchill becomes the last nation to hold out against the Nazis after winning the Battle of Britain.\n1941: U.S. begins large-scale lend-lease aid to Britain, Free France, the USSR and other Allies; Canada also provides financial aid.\n1941: Germany invades the Soviet Union in Operation Barbarossa; fails to capture Moscow or Leningrad.\n1941: Adolf Hitler and Nazi Germany begin the systematic murder of Jews with mass shootings during the invasion of the Soviet Union.\n1943: After Stalingrad and Kursk, Soviet forces begin recapturing Nazi-occupied territory in the East.\n1944: U.S., British and Canadian armed forces invade Nazi-occupied France at Normandy.\n1945: Hitler commits suicide, Mussolini is executed. World War II ends with Europe in ruins and Germany defeated.\n1945: United Nations formed.\n1947: The British Empire begins a process of voluntarily dismantling with the granting of independence to India and Pakistan.\n1947: Cold War begins as Europe is polarized East versus West.\n1948–1951: U.S. provides large sums to rebuild Western Europe through the Marshall Plan; stimulates large-scale modernization of European industries and reduction of trade restrictions.\n1949: The NATO alliance and the Council of Europe are founded.\n1950: The Schuman Declaration begins the process of European integration.\n1954: The French Empire begins to be dismantled; Withdraws from Vietnam.\n1955: USSR creates a rival military coalition to the NATO, the Warsaw Pact.\n1956: Suez Crisis signals the end of the effective power of the British Empire.\n1956: Hungarian Uprising defeated by Soviet military forces.\n1957: Treaties of Rome establish the European Economic Community from 1958.\n1962: The Second Vatican Council opens and begins a period of reform in the Catholic Church\n1968: The May 1968 events in France lead France to the brink of revolution.\n1968: The Prague Spring is defeated by Warsaw Pact military forces. The Club of Rome is founded.\n1973: Denmark, Ireland and the United Kingdom join the European Communities.\n1980: The Solidarność movement under Lech Wałęsa begins open, overground opposition to the Communist rule in Poland.\n1981: Greece joins the European Communities.\n1985: Mikhail Gorbachev becomes leader of the Soviet Union and begins reforms which inadvertently leads to the fall of Communism and the Soviet Union.\n1986: Portugal and Spain join the European Communities.\n1986: Chernobyl disaster occurs, the worst nuclear disaster in history.\n1989: Soviet leader Mikhail Gorbachev refuses to use military force when a free Polish election is overwhelmingly won by non-Communist candidates. Communism overthrown in all the Warsaw Pact countries except the Soviet Union. Fall of the Berlin Wall (opening of unrestrained border crossings between east and west, which effectively deprived the wall of any relevance).\n1990: Reunification of Germany.\n1991: Breakup of Yugoslavia and the beginning of the Yugoslav Wars.\n1991: Dissolution of the Soviet Union and the creation of the Commonwealth of Independent States.\n1993: Maastricht Treaty establishes the European Union.\n1995: Austria, Finland and Sweden join the European Union.\n1997–99: End of European colonial empires in Asia with the handover of Hong Kong and Macau to China.\n2004: Slovenia, Hungary, the Czech Republic, Slovakia, Poland, Lithuania, Latvia, Estonia, Cyprus and Malta join the European Union.\n2007: Bulgaria and Romania join the European Union.\n2008: The Great Recession begins. Unemployment rises in some parts of Europe.\n2009–2018: Euro area crisis\n2013: Croatia joins the European Union.\n2014: Revolution of Dignity in Ukraine and the beginning of the Russo-Ukrainian War.\n2015: European migrant crisis starts.\n2020: The United Kingdom leaves the European Union.\n2020–2023: COVID-19 pandemic in Europe, countries with the most cases are Russia, the United Kingdom, France, Spain, and Italy.\n2022: Russian invasion of Ukraine opens with some of the most intense combat operations in Europe since the end of the Cold War.\n2023: Finland joins NATO.\n2024: Sweden joins NATO.\n\n\n== See also ==\nGenetic history of Europe\nHistory of the Balkans\nHistory of the Mediterranean region\nHistory of the Romani people\nHistory of Western civilization\nList of history journals § Europe\nList of largest European cities in history\nList of predecessors of sovereign states in Europe\nList of sovereign states by date of formation § Europe\nTimeline of European Union history\n\n\n== Notes ==\n\n\n== References ==\n\n\n=== Sources ===\nCantor, Norman F. (1993). The Civilization of the Middle Ages: A Completely Revised and Expanded Edition of Medieval History, the Life and Death of a Civilization. New York: HarperCollins. ISBN 0-06-017033-6.\nHall, A. Rupert (1970) [1954]. The Scientific Revolution, 1500–1800: The Formation of the Modern Scientific Attitude (2nd ed.). Boston: Beacon Press. ISBN 0-8070-5093-8.\nHarrison, Peter; Lindberg, David (2011). \"Early Christianity\". In Brooke, John Hedley; Numbers, Ronald L. (eds.). Science and Religion Around the World. New York: Oxford University Press. ISBN 978-0-195-32819-6.\nJordan, William Chester (2001). Europe in the High Middle Ages. The Penguin History of Europe. New York: Viking. ISBN 0-670-03202-6.\nKüng, Hans (2003). The Catholic Church: A Short History. Random House. ISBN 978-0-8129-6762-3.\nLaiou, Angeliki E.; Morisson, Cécile (2007). The Byzantine Economy. Cambridge, England: Cambridge University Press. ISBN 978-0-521-84978-4.\nMcEvedy, Colin (1980) [1961]. The Penguin Atlas of Medieval History. Harmondsworth: Penguin Books. ISBN 0-14-070822-7.\nMurray, James M. (2010). \"Entrepreneurs and Entrepreneurship in Medieval Europe\". In Landes, David S.; Mokyr, Joel; Baumol, William J. (eds.). The Invention of Enterprise: Entrepreneurship from Ancient Mesopotamia to Modern Times. Princeton: Princeton University Press. ISBN 978-0-691-14370-5.\nPirenne, Henri (2014) [1925]. Medieval Cities: Their Origins and the Revival of Trade. Princeton Classics. Translated by Halsey, Frank D. Princeton, NJ: Princeton University Press. ISBN 978-0-691-16239-3.\n\n\n== Further reading ==\n\n\n== External links ==\n\nEurhistXX: The Network for the Contemporary History of Europe, edited in English from Berlin\nContains information on historical trends in living standards in various European countries\nEuropean History Primary Sources Online access to primary sources for historians\nNew York Public Library. \"History of Europe\". Research Guides. New York.\nVistorica – Timelines of European modern history",
+     "revisions": [
+      {
+       "revid": 1387383967,
+       "parentid": 1386938717,
+       "timestamp": "2026-11-23T18:51:48Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-23T18:51:48Z",
+     "lastrevid": 1387383967,
+     "length": 381206,
+     "fullurl": "https://en.wikipedia.org/wiki/History_of_Europe",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=History_of_Europe&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/History_of_Europe"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=13212&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 13212,
+       "ns": 0,
+       "title": "History of Europe",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:Ambox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Bulleted list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Catalog lookup link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cbignore"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Circa"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite Catholic Encyclopedia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite encyclopedia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite journal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite news"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite press release"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite thesis"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite wikisource/make link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Commons"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Convert"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Coord"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Argentina"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Brazil"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Canada"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Dutch Republic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Holy Roman Empire"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Kingdom of Great Britain"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Kingdom of Prussia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Portugal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Prussia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Savoy"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Spain"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data United States"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country prefix the"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country topics"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DMCA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category (articles)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Early Modern Europe"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Efn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Europe topic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Europe topics"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Europe topics (small)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:European history by country"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FULLROOTPAGENAME"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Find sources mainspace"
+        },
+        {
+         "ns": 10,
+         "title": "Template:First word"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag/core"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag country"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag country/core"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag decoration"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag decoration/core"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flagcountry"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flagdeco"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Further"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Gloss"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Google books"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Greater color contrast ratio"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Harvard citation no brackets"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Harvnb"
+        },
+        {
+         "ns": 10,
+         "title": "Template:History by continent"
+        },
+        {
+         "ns": 10,
+         "title": "Template:History of Europe"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISBN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISBN?"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISBN missing"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:If empty"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ill"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Interlanguage link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Iso2country"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Iso2country/article"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Iso2country/data"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Langx"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Legend"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Legend/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Middle Ages"
+        },
+        {
+         "ns": 10,
+         "title": "Template:More citations needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:More citations needed section"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Namespace detect"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Nbsp"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Nobold"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Nobold/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Notelist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ns has subpages"
+        },
+        {
+         "ns": 10,
+         "title": "Template:OSM Location map"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Page needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ProQuest"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Project MUSE"
+        },
+        {
+         "ns": 10,
+         "title": "Template:R"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Region topics"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SS"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Section link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:See also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sfnq"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Spaces"
+        },
+        {
+         "ns": 10,
+         "title": "Template:TOC limit"
+        },
+        {
+         "ns": 10,
+         "title": "Template:TOC limit/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Transliteration"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Use dmy dates"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Webarchive"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikibooks"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikiversity"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikivoyage"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

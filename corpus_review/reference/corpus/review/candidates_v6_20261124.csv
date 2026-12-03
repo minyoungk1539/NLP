@@ -1,0 +1,10 @@
+domain,candidate,decision,reason,chunks
+Philosophy,"Introduction to Philosophy: Ethics (Rebus, eCampusOntario 732)",승인,"CC BY 4.0, 비CC 표기 0. 원 출판처(press.rebus.community)는 403 — eCampusOntario 저장소 사본 사용(파일명·수집일 기록)",459청크
+Philosophy,"Introduction to Philosophy: Philosophy of Mind (Rebus, eCampusOntario 637, HTML)",승인,"CC BY 4.0, 각 장 저자 원저작물. HTML 원본은 바이트 그대로 .html.txt 저장",290청크
+Philosophy,"An Introduction to Philosophy (Payne, eCampusOntario 475)",승인,"CC BY-NC 4.0, 제한 표기 0",577청크
+Business,Business Math: A Step-by-Step Handbook 2018A (Lyryx),제외,라이선스(CC BY-NC-SA 4.0)는 문제없으나 연습·해답 구간(Mechanics/Applications/Give It Some Thought 등)이 교재 고유 제목이라 범용 가공 규칙으로 분리 불가 — 교재 맞춤 예외 처리 금지 원칙,
+Psychology,"Principles of Social Psychology – 1st International Edition (eCampusOntario 527, HTML)",제외,CC BY-NC-SA 4.0이나 가공본에 '정답 표기 문구' 패턴이 남아 진실성 절차상 자동 제외(사람 검토 필요),
+Law,Federal Rules of Evidence (GovInfo CPRT-119HPRT61923),승인,"미국 연방정부 저작물(17 U.S.C. §105) 공공 영역, 허락 자료 표기 0. 관할 미국 연방, 2025년 위원회 인쇄본",157청크
+Law,"Federal Rules of Civil Procedure (GovInfo CPRT-119HPRT61922, 2025-12-01 개정분까지)",제외,공공 영역이나 가공본에 '(A)~(D) 선택지 묶음' 패턴(조문 하위 항목으로 보이는 오탐 가능성) → 진실성 절차상 자동 제외(사람 검토 필요),
+Law,Constitution Annotated (GovInfo 컬렉션),제외,"컬렉션 페이지(JS)만 제공, 특정 판 원본 파일 미지정 — 광범위 탐색 금지 지시에 따라 제외",
+(재가공),Introduction to Psychology – 1st Canadian Ed.,pdf-v6q → pdf-v6r,"v6q의 연습 묶음 끝 판정 결함으로 본문 약 3.2만 자가 빠졌던 것을 복구(바뀐 청크만 재임베딩, 1,999청크 벡터 재사용)",

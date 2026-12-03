@@ -1,0 +1,248 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Modern+philosophy",
+ "retrieved_at": "2026-11-24T10:22:29+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 806467,
+     "ns": 0,
+     "title": "Modern philosophy",
+     "extract": "Modern philosophy is philosophy developed in the modern era and associated with modernity. It is not a specific doctrine or school (and thus should not be confused with Modernism), although certain assumptions are common to much of it, which helps to distinguish it from earlier philosophy.\nThe 17th and early 20th centuries roughly mark the beginning and the end of modern philosophy. How much of the Renaissance should be included is a matter of dispute, as is whether modernity ended in the 20th century and has been replaced by postmodernity. How one answers these questions will determine the scope of one's use of the term \"modern philosophy.\"\n\n\n== Modern Western philosophy ==\n\nHow much of Renaissance intellectual history is part of modern philosophy is disputed: The Early Renaissance is often considered less modern and more medieval compared to the later High Renaissance. Later, by the 17th and 18th centuries, the major figures in philosophy of mind, epistemology, and metaphysics were roughly divided into two main groups. The \"Rationalists,\" mostly in France and Germany, argued all knowledge must begin from certain \"innate ideas\" in the mind. Major rationalists were Descartes, Baruch Spinoza, Gottfried Leibniz, and Nicolas Malebranche. The \"Empiricists,\" by contrast, held that knowledge must begin with sensory experience. Major figures in this line of thought are John Locke, George Berkeley, and David Hume (These are retrospective categories, for which Kant is largely responsible). Ethics and political philosophy are usually not subsumed under these categories, though all these philosophers worked in ethics, in their own distinctive styles. Other important figures in political philosophy include Thomas Hobbes and Jean-Jacques Rousseau.\nIn the late 18th century Immanuel Kant set forth a groundbreaking philosophical system that claimed to bring unity to rationalism and empiricism. Whether or not he was right, he did not entirely succeed in ending philosophical disputes. Kant sparked a storm of philosophical work in Germany in the early nineteenth century, beginning with German idealism. The characteristic theme of idealism was that the world and the mind equally must be understood according to the same categories; it culminated in the work of Georg Wilhelm Friedrich Hegel, who among many other things said in the Preface to his Elements of the Philosophy of Right that \"The real is rational; the rational is real.\"\nHegel's work was carried in many directions by his followers and critics. Karl Marx appropriated both Hegel's philosophy of history and the empirical ethics dominant in Britain, transforming Hegel's ideas into a strictly materialist form, setting the grounds for the development of a science of society. Søren Kierkegaard, in contrast, dismissed all systematic philosophy as an inadequate guide to life and meaning. For Kierkegaard, life is meant to be lived, not a mystery to be solved. Arthur Schopenhauer took idealism to the conclusion that the world was nothing but the futile endless interplay of images and desires, and advocated atheism and pessimism. Schopenhauer's ideas were taken up and transformed by Nietzsche, who seized upon their various dismissals of the world to proclaim \"God is dead\" and to reject all systematic philosophy and all striving for a fixed truth transcending the individual. Nietzsche found this not grounds for pessimism, but the possibility of a new kind of freedom.\nNineteenth-century British philosophy came increasingly to be dominated by strands of British Idealism, which incorporated neo-Hegelian and German Idealist thought. As a reaction to this, philosophers such as Bertrand Russell and George Edward Moore began moving in the direction of analytic philosophy, which was essentially an updating of traditional empiricism to accommodate the new developments in logic of the German mathematician Gottlob Frege.\n\n\n=== Renaissance philosophy ===\nRenaissance humanism emphasized the value of human beings (see Oration on the Dignity of Man) and opposed dogma and scholasticism. This new interest in human activities led to the development of modern political science and political philosophy with The Prince of Niccolò Machiavelli. Humanists differed from Medieval scholars also because they saw the natural world as mathematically ordered and pluralistic, instead of thinking of it in terms of purposes and goals. Renaissance philosophy is perhaps best explained by two propositions made by Leonardo da Vinci in his notebooks:\n\nAll of our knowledge has its origins in our perceptions\nThere is no certainty where one can neither apply any of the mathematical sciences nor any of those which are based upon the mathematical sciences.\nIn a similar way, Galileo Galilei based his scientific method on experiments but also developed mathematical methods for application to problems in physics. These two ways to conceive human knowledge formed the background for the principle of Empiricism and Rationalism respectively.\nList of Renaissance philosophers:\n\nPico della Mirandola\nNicolas of Cusa\nGiordano Bruno\nGalileo Galilei\nNiccolò Machiavelli\nMichel de Montaigne\nFrancisco Suárez\n\n\n=== Rationalism ===\n\nModern philosophy traditionally begins with René Descartes and his aphorism \"I think, therefore I am\". In the early 17th century, the bulk of philosophy was dominated by Scholasticism, written by theologians and drawing upon Plato, Aristotle, and early Church writings. Descartes argued that many predominant Scholastic metaphysical doctrines were meaningless or false. In short, he proposed to begin philosophy from scratch. In his most important work, Meditations on First Philosophy, he attempts just this, over six brief essays. He tries to set aside as much as he possibly can of all his beliefs, to determine what if anything he knows for certain. He finds that he can doubt nearly everything: the reality of physical objects, God, his memories, history, science, even mathematics, but he cannot doubt that he is, in fact, doubting. He knows what he is thinking about, even if it is not true, and he knows that he is there thinking about it. From this basis, he builds his knowledge back up again. He finds that some of the ideas he has could not have originated from him alone, but only from God; he proves that God exists. He then demonstrates that God would not allow him to be systematically deceived about everything; in essence, he vindicates ordinary methods of science and reasoning, as fallible but not false.\nList of rationalist philosophers:\n\nChristian Wolff\nRené Descartes\nBaruch Spinoza\nGottfried Leibniz\n\n\n=== Empiricism ===\n\nEmpiricism is a theory of knowledge that, in contrast to other theories of knowledge, such as rationalism, idealism, and historicism, asserts that knowledge comes (only or primarily) via sensory experience. Rationalism asserts instead that knowledge comes (also) from pure thinking. Both empiricism and rationalism are individualist theories of knowledge, whereas historicism is a social epistemology. While historicism also acknowledges the role of experience, it differs from empiricism by assuming that sensory data cannot be understood without considering the historical and cultural circumstances in which observations are made. Empiricism should be distinguished from empirical research, because even adherents of epistemologies other than empiricism generally agree that research should be empirical. \nEmpiricism is first and foremost characterized by the ideal to let observational data \"speak for themselves\", while the competing views oppose this ideal. The term empiricism should thus not just be understood in relation to how this term has been used in the history of philosophy. It should also be constructed in a way that makes it possible to distinguish empiricism from other epistemological positions in contemporary science and scholarship. In other words, empiricism as a concept has to be constructed along with other concepts, which together make it possible to make important discriminations between different ideals underlying contemporary science.\nEmpiricism is one of several competing views that predominate in the study of human knowledge, known as epistemology. Empiricism emphasizes the role of experience and evidence, especially sensory perception, in the formation of ideas, over the notion of innate ideas or tradition in contrast to, for example, rationalism which relies upon reason and can incorporate innate knowledge.\nList of empiricist philosophers:\n\nFrancis Bacon\nJohn Locke\nGeorge Berkeley\nDavid Hume\n\n\n=== Political philosophy ===\n\nPolitical philosophy is the study of such topics as politics, liberty, justice, property, rights, law, and the enforcement of a legal code by authority: their nature and purpose; what (if anything) makes a government legitimate; what rights and freedoms (if any) it should protect and how and why it should do so; what duties (if any) citizens owe to a legitimate government; and when (if ever) it may be legitimately overthrown. In a vernacular sense, the term \"political philosophy\" often refers to a general view, or specific ethic, political belief, or attitude, about politics that does not necessarily belong to the technical discipline of philosophy.\nList of political philosophers by country:\n\nUnited Kingdom\nJeremy Bentham\nThomas Carlyle\nThomas Hobbes\nJohn Locke\nJames Mill\nJohn Stuart Mill\nFrance\nMontesquieu\nJean-Jacques Rousseau\nVoltaire\nItaly\nCesare Beccaria\nGiambattista Vico\nGiuseppe Mazzini\nGermany\nKarl Marx\nFriedrich Engels\n\n\n=== Idealism ===\n\nIdealism refers to the group of philosophies that assert that reality, or reality as we can know it, is fundamentally a construct of the mind or otherwise immaterial. Epistemologically, idealism manifests as a skepticism about the possibility of knowing any mind-independent thing. In a sociological sense, idealism emphasizes how human ideas—especially beliefs and values—shape society. As an ontological doctrine, idealism goes further, asserting that all entities are composed of mind or spirit. Idealism thus rejects physicalist and dualist theories that fail to ascribe priority to the mind. An extreme version of this idealism can exist in the philosophical notion of solipsism.\nList of idealist philosophers:\n\nImmanuel Kant\nJohann Gottlieb Fichte\nFriedrich Wilhelm Joseph Schelling\nGeorg Wilhelm Friedrich Hegel\nArthur Schopenhauer\nT. H. Green\nFrancis Herbert Bradley\nJosiah Royce\nJ. M. E. McTaggart\nJohn Foster\n\n\n=== Existentialism ===\n\nExistentialism is generally considered to be the philosophical and cultural movement that holds that the starting point of philosophical thinking must be the individual and the experiences of the individual. Building on that, existentialists hold that moral thinking and scientific thinking together do not suffice to understand human existence, and, therefore, a further set of categories, governed by the norm of authenticity, is necessary to understand human existence.\nList of existentialist philosophers:\n\nSøren Kierkegaard\nFriedrich Nietzsche\nJean-Paul Sartre\nSimone de Beauvoir\nKarl Jaspers\nGabriel Marcel\nMartin Heidegger\nAlexander Solzhenitsyn\n\n\n=== Phenomenology ===\n\nPhenomenology is the study of the structure of experience. It is a broad philosophical movement founded in the early years of the 20th century by Edmund Husserl, expanded upon by a circle of his followers at the University of Göttingen and the Ludwig-Maximilians-Universität München in Germany. The philosophy then spread to France, the United States, and elsewhere, often in contexts far removed from Husserl's early work.\nList of phenomenologists:\n\nEdmund Husserl\nMartin Heidegger\nMaurice Merleau-Ponty\nMax Scheler\n\n\n=== Pragmatism ===\n\nPragmatism is a philosophical tradition centered on the linking of practice and theory. It describes a process where theory is extracted from practice and applied back to practice to form what is called intelligent practice. Important positions characteristic of pragmatism include instrumentalism, radical empiricism, verificationism, conceptual relativity, and fallibilism.\nThere is general consensus among pragmatists that philosophy should take the methods and insights of modern science into account.\nCharles Sanders Peirce (and his pragmatic maxim) deserves most of the credit for pragmatism, along with later twentieth century contributors William James and John Dewey.\nList of pragmatist philosophers:\n\nCharles Sanders Peirce\nWilliam James\nJohn Dewey\nRichard Rorty\n\n\n=== Analytic philosophy ===\n\nAnalytic philosophy came to dominate English-speaking countries in the 20th century. In the United States, United Kingdom, Canada, Scandinavia, Australia, and New Zealand, the overwhelming majority of university philosophy departments identify themselves as \"analytic\" departments. The term generally refers to a broad philosophical tradition characterized by an emphasis on clarity and argument (often achieved via modern formal logic and analysis of language) and a respect for the natural sciences.\nList of analytic philosophers:\n\nRudolf Carnap\nGottlob Frege\nGeorge Edward Moore\nBertrand Russell\nMoritz Schlick\nLudwig Wittgenstein\n\n\n== Modern Asian philosophy ==\nVarious philosophical movements in Asia arose in the modern period including:\n\nNew Confucianism\nMaoism\nBuddhist modernism\nKyoto school\nNeo-Vedanta\n\n\n== Notes ==\n\n\n== External links ==\n\n Media related to Modern philosophy at Wikimedia Commons\nModern philosophy at the Indiana Philosophy Ontology Project",
+     "revisions": [
+      {
+       "revid": 1366711200,
+       "parentid": 1366711158,
+       "timestamp": "2026-07-29T18:32:34Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-19T05:00:11Z",
+     "lastrevid": 1366711200,
+     "length": 21950,
+     "fullurl": "https://en.wikipedia.org/wiki/Modern_philosophy",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Modern_philosophy&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Modern_philosophy"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=806467&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 806467,
+       "ns": 0,
+       "title": "Modern philosophy",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:Ambox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Category-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite encyclopedia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite journal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Commons category-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:For"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Globalize"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Histphil"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:If empty"
+        },
+        {
+         "ns": 10,
+         "title": "Template:InPho"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox with collapsible groups"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Nowrap"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Philosophy sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Philosophy sidebar/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Philosophy topics"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:See also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

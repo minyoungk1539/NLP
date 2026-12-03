@@ -1,0 +1,792 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Domestic+violence",
+ "retrieved_at": "2026-11-24T10:10:56+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 18978563,
+     "ns": 0,
+     "title": "Domestic violence",
+     "extract": "Domestic violence (DV) is violence that occurs in a domestic setting, such as in a marriage or cohabitation. In a broader sense, abuse including non-physical abuse in such settings is called domestic abuse. The term domestic violence is also often used as a synonym for intimate partner violence, which in the narrow sense is violence committed on someone in an intimate relationship, between current as well as former spouses or partners. Broadly, the term refers to violence against one's family members, such as children, siblings or parents.\nForms of domestic abuse include physical, verbal, emotional, financial, religious, reproductive and sexual. It can range from subtle, coercive forms to marital rape and other violent physical abuse, such as choking, beating, female genital mutilation, and acid throwing that may result in disfigurement or death, and includes the use of technology to harass, control, monitor, stalk or hack. Domestic murder includes stoning, bride burning, honor killing, and dowry death, which sometimes involves non-cohabitating family members. In 2015, the United Kingdom's Home Office widened the definition of domestic violence to include coercive control.\nWorldwide, the victims of domestic violence are overwhelmingly women, and women tend to experience more severe forms of violence. The WHO estimates one in three of all women are subject to domestic violence at some point in their life. In some countries, domestic violence may be seen as justified or legally permitted, particularly in cases of actual or suspected infidelity on the part of the woman. Research has established that there exists a direct and significant correlation between a country's level of gender inequality and rates of domestic violence, where countries with less gender equality experience higher rates of domestic violence. Domestic violence is among the most underreported crimes worldwide for both men and women.\nDomestic violence often occurs when the abuser believes that they are entitled to it, or that it is acceptable, justified, or unlikely to be reported. It may produce an intergenerational cycle of violence in children and other family members, who may feel that such violence is acceptable or condoned. Many people do not recognize themselves as abusers or victims, because they may consider their experiences as family conflicts that had gotten out of control. Awareness, perception, definition and documentation of domestic violence differs widely from country to country. Additionally, domestic violence often happens in the context of forced or child marriages.\nIn abusive relationships, there may be a cycle of abuse during which tensions rise and an act of violence is committed, followed by a period of reconciliation and calm. The victims may be trapped in domestically violent situations through isolation, power and control, traumatic bonding to the abuser, cultural acceptance, lack of financial resources, fear, and shame, or to protect children. As a result of abuse, victims may experience physical disabilities, dysregulated aggression, chronic health problems, mental illness, limited finances, and a poor ability to create healthy relationships. Victims may experience severe psychological disorders, such as post-traumatic stress disorder (PTSD). Children who live in a household with violence often show psychological problems from an early age, such as avoidance, hypervigilance to threats and dysregulated aggression, which may contribute to vicarious traumatization.\n\n\n== Etymology and definitions ==\n\nThe first known use of the term domestic violence in a modern context, meaning violence in the home, was in an address to the Parliament of the United Kingdom by Jack Ashley in 1973. The term previously referred primarily to civil unrest, domestic violence from within a country as opposed to international violence perpetrated by a foreign power.\nTraditionally, domestic violence (DV) was mostly associated with physical violence. Terms such as wife abuse, wife beating, wife battering, and battered woman were used, but have declined in popularity due to efforts to include unmarried partners, abuse other than physical, female perpetrators, and same-sex couples. Domestic violence is now commonly defined broadly to include \"all acts of physical, sexual, psychological or economic violence\" that may be committed by a family member or intimate partner.\nThe term intimate partner violence is often used synonymously with domestic abuse or domestic violence, but it specifically refers to violence occurring within a couple's relationship (i.e. marriage, cohabitation, or non-cohabiting intimate partners). To these, the World Health Organization (WHO) adds controlling behaviors as a form of abuse. Intimate partner violence has been observed in opposite and same-sex relationships, and in the former instance by both men against women and women against men. Family violence is a broader term, often used to include child abuse, elder abuse, and other violent acts between family members. In 1993, the UN Declaration on the Elimination of Violence Against Women defined domestic violence as:\n\nPhysical, sexual and psychological violence occurring in the family, including battering, sexual abuse of female children in the household, dowry-related violence, marital rape, female genital mutilation and other traditional practices harmful to women, non-spousal violence and violence related to exploitation.\n\n\n== History ==\nThe Encyclopædia Britannica states that \"in the early 1800s, most legal systems implicitly accepted wife-beating as a husband's right\" over his wife. English common law, dating back to the 16th century, treated domestic violence as a crime against the community rather than against the individual woman by charging wife beating as a breach of the peace. Wives had the right to seek redress in the form of a peace bond from a local justice of the peace. Procedures were informal and off the record, and no legal guidance specified the standard of proof or degree of violence which would suffice for a conviction. The two typical sentences were forcing a husband to post bond, or forcing him to stake pledges from his associates to guarantee good behavior in the future. Beatings could also be formally charged as assault, although such prosecutions were rare and save for cases of severe injury or death, sentences were typically small fines.\nBy extension, this framework held in the American colonies. The 1641 Body of Liberties of the Massachusetts Bay colonists declared that a married woman should be \"free from bodily correction or stripes by her husband.\" New Hampshire and Rhode Island also explicitly banned wife-beating in their criminal codes.\nFollowing the American Revolution, changes in the legal system placed greater power in the hands of precedent-setting state courts rather than local justices. Many states transferred jurisdiction in divorce cases from their legislatures to their judicial system, and the legal recourse available to battered women increasingly became divorce on grounds of cruelty and suing for assault. This placed a greater burden of proof on the woman, as she needed to demonstrate to a court that her life was at risk. In 1824, the Mississippi Supreme Court, citing the rule of thumb, established a positive right to wife-beating in State v. Bradley, a precedent which would hold sway in common law for decades to come.\nPolitical agitation and the first-wave feminist movement, during the 19th century, led to changes in both popular opinion and legislation regarding domestic violence within the UK, the US, and other countries. In 1850, Tennessee became the first state in the US to explicitly outlaw wife beating. Other states soon followed. In 1871, the tide of legal opinion began to turn against the idea of a right to wife-beating, as courts in Massachusetts and Alabama reversed the precedent set in Bradley. In 1878, the UK Matrimonial Causes Act made it possible for women in the UK to seek legal separation from an abusive husband. By the end of the 1870s, most courts in the US had rejected a claimed right of husbands to physically discipline their wives. In the early 20th century, paternalistic judges regularly protected perpetrators of domestic violence in order to reinforce gender norms within the family. In divorce and criminal domestic violence cases, judges would levy harsh punishments against male perpetrators, but when the gender roles were reversed they would often give little to no punishment to female perpetrators. By the early 20th century, it was common for police to intervene in cases of domestic violence in the US, but arrests remained rare.\nIn most legal systems around the world, domestic violence has been addressed only from the 1990s onward; indeed, before the late 20th century, in most countries there was very little protection, in law or in practice, against domestic violence. In 1993, the UN published Strategies for Confronting Domestic Violence: A Resource Manual. This publication urged countries around the world to treat domestic violence as a criminal act, stated that the right to a private family life does not include the right to abuse family members, and acknowledged that, at the time of its writing, most legal systems considered domestic violence to be largely outside the scope of the law, describing the situation at that time as follows: \"Physical discipline of children is allowed and, indeed, encouraged in many legal systems and a large number of countries allow moderate physical chastisement of a wife or, if they do not do so now, have done so within the last 100 years. Again, most legal systems fail to criminalize circumstances where a wife is forced to have sexual relations with her husband against her will. ... Indeed, in the case of violence against wives, there is a widespread belief that women provoke, can tolerate or even enjoy a certain level of violence from their spouses.\"\n\nIn recent decades, there has been a call for the end of legal impunity for domestic violence, an impunity often based on the idea that such acts are private. The Council of Europe Convention on preventing and combating violence against women and domestic violence, better known as the Istanbul Convention, is the first legally binding instrument in Europe dealing with domestic violence and violence against women. The convention seeks to put an end to the toleration, in law or in practice, of violence against women and domestic violence. In its explanatory report, it acknowledges the long tradition of European countries of ignoring, de jure or de facto, these forms of violence. At para 219, it states: \"There are many examples from past practice in Council of Europe member states that show that exceptions to the prosecution of such cases were made, either in law or in practice, if victim and perpetrator were, for example, married to each other or had been in a relationship. The most prominent example is rape within marriage, which for a long time had not been recognised as rape because of the relationship between victim and perpetrator.\"\nThere has been increased attention given to specific forms of domestic violence, such as honor killings, dowry deaths, and forced marriages. India has, in recent decades, made efforts to curtail dowry violence: the Protection of Women from Domestic Violence Act was enacted in 2005, following years of advocacy and activism by the women's organizations. Crimes of passion in Latin America, a region which has a history of treating such killings with extreme leniency, have also come to international attention. In 2002, Widney Brown, advocacy director for Human Rights Watch, argued that there are similarities between the dynamics of crimes of passion and honor killings, stating that: \"crimes of passion have a similar dynamic [to honor killings] in that the women are killed by male family members and the crimes are perceived as excusable or understandable\".\nHistorically, children had few protections from violence by their parents, and in many parts of the world, this is still the case. For example, in Ancient Rome, a father could legally kill his children. Many cultures have allowed fathers to sell their children into slavery. Child sacrifice was also a common practice. Child maltreatment began to garner mainstream attention with the publication of \"The Battered Child Syndrome\" by pediatric psychiatrist C. Henry Kempe in 1962. Prior to this, injuries to children – even repeated bone fractures – were not commonly recognized as the results of intentional trauma. Instead, physicians often looked for undiagnosed bone diseases or accepted parents' accounts of accidental mishaps, such as falls or assaults by neighborhood bullies.\n\n\n== Forms ==\n\nNot all domestic violence is equivalent. Differences in frequency, severity, purpose, and outcome are all significant. Domestic violence can take many forms, including physical aggression or assault (hitting, kicking, biting, shoving, restraining, slapping, throwing objects, beating up, etc.), or threats thereof; sexual abuse; controlling or domineering; intimidation; stalking; passive/covert abuse (e.g. neglect); and economic deprivation. It can also mean endangerment, criminal coercion, kidnapping, unlawful imprisonment, trespassing, and harassment.\n\n\n=== Physical ===\n\nPhysical abuse is that involving contact intended to cause fear, pain, injury, other physical suffering or bodily harm. In the context of coercive control, physical abuse is used to control the victim. The dynamics of physical abuse in a relationship are often complex. Physical violence can be the culmination of other abusive behavior, such as threats, intimidation, and restriction of victim self-determination through isolation, manipulation and other limitations of personal freedom. Denying medical care, sleep deprivation, and forced drug or alcohol use, are also forms of physical abuse. It can also include inflicting physical injury onto other targets, such as children or pets, in order to cause emotional harm to the victim.\nStrangulation in the context of domestic violence has received significant attention. It is now recognized as one of the most lethal forms of domestic violence; yet, because of the lack of external injuries, and the lack of social awareness and medical training in regard to it, strangulation has often been a hidden problem. As a result, in recent years, many US states have enacted specific laws against strangulation.\nFemale partners are vastly more likely to be the victim of intimate partner homicide than their male partners. Homicide as a result of domestic violence makes up a greater proportion of female homicides than it does male homicides. More than 50% of female homicides are committed by former or current intimate partners in the U.S. In the U.K., 37% of murdered women were killed by an intimate partner compared to 6% for men. Between 40% and 70% of women murdered in Canada, Australia, South Africa, Israel and the U.S. were killed by an intimate partner. The WHO states that globally, about 38% of female homicides are committed by an intimate partner.\nDuring pregnancy, a woman is at higher risk to be abused or long-standing abuse may change in severity, causing negative health effects to the mother and fetus. Pregnancy can also lead to a hiatus of domestic violence when the abuser does not want to harm the unborn child. The risk of domestic violence for women who have been pregnant is greatest immediately after childbirth.\n\nAcid attacks, are an extreme form of violence in which acid is thrown at the victims, usually their faces, resulting in extensive damage including long-term blindness and permanent scarring. These are commonly a form of revenge against a woman for rejecting a marriage proposal or sexual advance.\nIn the Middle East and other parts of the world, planned domestic homicides, or honor killings, are carried out due to the belief of the perpetrators that the victim has brought dishonor upon the family or community. According to Human Rights Watch, honor killings are generally performed against women for \"refusing to enter into an arranged marriage, being the victim of a sexual assault, seeking a divorce\" or being accused of committing adultery. In some parts of the world, where there is a strong social expectation for a woman to be a virgin prior to marriage, a bride may be subjected to extreme violence, including an honor killing, if she is deemed not to be a virgin on her wedding night due to the absence of blood.\nBride burning or dowry killing is a form of domestic violence in which a newly married woman is killed at home by her husband or husband's family due to their dissatisfaction over the dowry provided by her family. The act is often a result of demands for more or prolonged dowry after the marriage. Dowry violence is most common in South Asia, especially in India. In 2011, the National Crime Records Bureau reported 8,618 dowry deaths in India, but unofficial figures estimate at least three times this amount.\n\n\n=== Sexual ===\n\nIn India, the Protection of Women from Domestic Violence Act, 2005 came into effect in 2006. The Act also includes Sexual Abuse which is defined as any sexual act which harms the dignity of a woman. Marital rape was included in the sexual abuse.\nAs per the National Family Health Survey - 3 (2005-06), 10% females have faced sexual violence by their husbands ever.\nIn NFHS -4 (2015-16), 7% females faced sexual violence by their husbands ever.\nIn NFHS - 5 (2019-21), 6% females faced sexual violence by their husbands ever.\nSo, after coming of Civil Law - Prevention of Women from Domestic Violence, 2005, percentage of females who faced sexual violence by their husbands decreased from 10% to 6%.\nThe law was made because the females wanted to live in violence free homes and did not want to involve the police.\nIn the National Family Health Survey of India conducted under the Health Ministry of India, Sexual Violence is defined as follows :\nphysically force you to have sexual intercourse with him even when you did not want to; \nphysically force you to perform any other sexual acts you did not want to;\nforce you with threats or in any other way to perform sexual acts you did not want to.\nIn India, There is provision of punishment of imprisonment or fine or both for Marital Rape under these cases :\n1.When the female or male is a minor.\n2.When a female and her husband are living separately means their marriage is on pause.\nLike other forms of domestic violence, domestic sexual violence is generally faced by females but also faced by males.\nThe WHO defines sexual abuse as any sexual act, attempt to obtain a sexual act, unwanted sexual comments or advances, or acts to traffic, or otherwise directed, against a person's sexuality using coercion. It also includes obligatory inspections for virginity and female genital mutilation. Aside from initiation of the sexual act through physical force, sexual abuse occurs if a person is verbally pressured into consenting, unable to understand the nature or condition of the act, unable to decline participation, or unable to communicate unwillingness to engage in the sexual act. This could be because of underage immaturity, illness, disability, or the influence of alcohol or other drugs, or due to intimidation or pressure.\nIn many cultures, victims of rape are considered to have brought dishonor or disgrace to their families and face severe familial violence, including honor killings. This is especially the case if the victim becomes pregnant.\nFemale genital mutilation is defined by WHO as \"all procedures that involve partial or total removal of the external female genitalia, or other injury to the female genital organs for non-medical reasons.\" This procedure has been performed on more than 125 million females alive today, and it is concentrated in 29 countries in Africa, Middle East and also in Indonesia.\nSexual contact between a closely related adult and a child is one form of familial sexual violence. In some cultures, there are ritual forms of child sexual abuse taking place with the knowledge and consent of the family, where the child is induced to engage in sexual acts with adults, possibly in exchange for money or goods. For instance, in Malawi some parents arrange for an older man, often called a hyena, to have sex with their daughters as a form of initiation. The Council of Europe Convention on the Protection of Children Against Sexual Exploitation and Sexual Abuse was the first international treaty to address child sexual abuse occurring within the home or family.\nReproductive coercion (also called coerced reproduction) are threats or acts of violence against a partner's reproductive rights, health, and decision-making, and includes a collection of behaviors intended to pressure or coerce a partner into becoming pregnant or ending a pregnancy. Reproductive coercion is associated with forced sex, fear of or inability to make a contraceptive decision, fear of violence after refusing sex, and abusive partner interference with access to health-care.\nIn some cultures, marriage imposes a social obligation for women to reproduce. In northern Ghana for example, payment of bride price signifies a woman's requirement to bear children, and women who use contraception face threats of violence and reprisals. WHO includes forced marriage, cohabitation, and pregnancy including wife inheritance within its definition of sexual violence. Wife inheritance, or levirate marriage, is a type of marriage in which the brother of a deceased man is obliged to marry his widow, and the widow is obliged to marry her deceased husband's brother.\nMarital rape is non-consensual penetration perpetrated against a spouse. It is under-reported, under-prosecuted, and legal in many countries, due in part to the belief that through marriage, a woman gives irrevocable consent for her husband to have sex with her when he wishes. In Lebanon, for instance, while discussing a proposed law that would criminalize marital rape, Sheik Ahmad Al-Kurdi, a judge in the Sunni religious court, said that the law \"could lead to the imprisonment of the man where in reality he is exercising the least of his marital rights.\" Feminists have worked systematically since the 1960s to criminalize marital rape internationally. In 2006, a study by the UN found that marital rape was a prosecutable offense in at least 104 countries. Once widely condoned or ignored by law and society, marital rape is now repudiated by international conventions and increasingly criminalized. The countries which ratified the Istanbul Convention, the first legally binding instrument in Europe in the field of violence against women, are bound by its provisions to ensure that non-consensual sexual acts committed against a spouse or partner are illegal. The convention came into force in August 2014.\n\n\n=== Emotional ===\n\nEmotional or psychological abuse is a pattern of behavior that threatens, intimidates, dehumanizes or systematically undermines self-worth. According to the Istanbul Convention, psychological violence is \"the intentional conduct of seriously impairing a person's psychological integrity through coercion or threats\".\nEmotional abuse includes minimizing, threats, isolation, public humiliation, unrelenting criticism, constant personal devaluation, coercive control, repeated stonewalling and gaslighting. Stalking is a common form of psychological intimidation, and is most often perpetrated by former or current intimate partners. Victims tend to feel their partner has nearly total control over them, greatly affecting the power dynamic in a relationship, empowering the perpetrator, and disempowering the victim. Victims often experience depression, putting them at increased risk of eating disorders, suicide, and drug and alcohol abuse.\nCoercive control involves a controlling behavior designed to make a person dependent by isolating them from support, depriving them of independence and regulating their everyday activities. It involves the acts of verbal assault, punishment, humiliation, threats or intimidation. Coercive control can occur physically, for example through physical abuse, harming or frightening the victims. The victim's human rights might be infringed through being deprived of their right to liberty and reduced ability to act freely. Abusers tend to dehumanize, make threats, deprive basic needs and personal access, isolate, and track the victim's daily schedule via spyware. Victims usually feel a sense of anxiety and fear that seriously affects their personal life, financially, physically and psychologically.\n\n\n=== Economic ===\n\nEconomic abuse (or financial abuse) is a form of abuse when one intimate partner has control over the other partner's access to economic resources. Marital assets are used as a means of control. Economic abuse may involve preventing a spouse from resource acquisition, limiting what the victim may use, or by otherwise exploiting economic resources of the victim. Economic abuse diminishes the victim's capacity to support themselves, increasing dependence on the perpetrator, including reduced access to education, employment, career advancement, and asset acquisition. Forcing or pressuring a family member to sign documents, to sell things, or to change a will are forms of economic abuse.\nA victim may be put on an allowance, allowing close monitoring of how much money is spent, preventing spending without the perpetrator's consent, leading to the accumulation of debt or depletion of the victim's savings. Disagreements about money spent can result in retaliation with additional physical, sexual or emotional abuse. In parts of the world where women depend on husbands' income in order to survive (due to lack of opportunities for female employment and lack of state welfare) economic abuse can have very severe consequences. Abusive relations have been associated with malnutrition among both mothers and children. In India, for example, the withholding of food is a documented form of family abuse.\n\n\n== Contributing factors ==\n\nOne of the most important factors in domestic violence is a belief that abuse, whether physical or verbal, is acceptable. Other risk factors include substance abuse, lack of education, mental health problems, lack of coping skills, childhood abuse, and excessive dependence on the abuser.\nAn overriding motive for committing acts of domestic and interpersonal violence in a relationship is to establish and maintain relationships based on power and control over victims.\nBatterers' morality is out of step with the law and society's standards. Research shows the key issue for perpetrators of abuse is their conscious and deliberate decision to offend in the pursuit of self-gratification.\nMen who perpetrate violence have specific characteristics: they are narcissistic, they willfully lack empathy, and they choose to treat their needs as more important than others. Perpetrators psychologically manipulate their victim to believe their abuse and violence is caused by the victim's inadequacy (as a wife, a lover, or as a human being) rather than the perpetrators' selfish desire for power and control over them.\n\n\n=== Cycle of abuse theory ===\n\nLenore E. Walker presented the model of a cycle of abuse which consists of four phases. First, there is a buildup to abuse when tension rises until a domestic violence incident ensues. During the reconciliation stage, the abuser may be kind and loving and then there is a period of calm. When the situation is calm, the abused person may be hopeful that the situation will change. Then, tensions begin to build, and the cycle starts again.\n\n\n=== Intergenerational violence ===\n\nA common aspect among abusers is that they witnessed abuse in their childhood. They were participants in a chain of intergenerational cycles of domestic violence. That does not mean, conversely, that if a child witnesses or is subject to violence that they will become abusers. Understanding and breaking the intergenerational abuse patterns may do more to reduce domestic violence than other remedies for managing the abuse.\nResponses that focus on children suggest that experiences throughout life influence an individual's propensity to engage in family violence (either as a victim or as a perpetrator). Researchers supporting this theory suggest it is useful to think of three sources of domestic violence: childhood socialization, previous experiences in couple relationships during adolescence, and levels of strain in a person's current life. People who observe their parents abusing each other, or who were themselves abused may incorporate abuse into their behaviour within relationships that they establish as adults.\nResearch indicates that the more children are physically punished, the more likely they will be as adults to act violently towards family members, including intimate partners. People who are spanked more as children are more likely as adults to approve of hitting a partner, and also experience more marital conflict and feelings of anger in general. A number of studies have found physical punishment to be associated with \"higher levels of aggression against parents, siblings, peers and spouses\", even when controlling for other factors. While these associations do not prove a causal relationship, a number of longitudinal studies suggest that the experience of physical punishment does have a direct causal effect on later aggressive behaviors. Such research has shown that corporal punishment of children (e.g. smacking, slapping, or spanking) predicts weaker internalisation of values such as empathy, altruism, and resistance to temptation, along with more antisocial behavior, including dating violence.\nIn some patrilineal societies around the world, a young bride moves with the family of her husband. As a new girl in the home, she starts as having the lowest (or among the lowest) position in the family, is often subjected to violence and abuse, and is, in particular, strongly controlled by the parents-in-law: with the arrival of the daughter-in-law in the family, the mother-in-law's status is elevated and she now has (often for the first time in her life) substantial power over someone else, and \"this family system itself tends to produce a cycle of violence in which the formerly abused bride becomes the abusing mother-in-law to her new daughter-in-law\". Amnesty International writes that, in Tajikistan, \"it is almost an initiation ritual for the mother-in-law to put her daughter-in-law through the same torments she went through herself as a young wife.\"\n\n\n=== Biological and psychological theories ===\nThese factors include genetics and brain dysfunction and are studied by neuroscience. Psychological theories focus on personality traits and mental characteristics of the offender. Personality traits include sudden bursts of anger, poor impulse control, and poor self-esteem. Various theories suggest that psychopathology is a factor, and that abuse experienced as a child leads some people to be more violent as adults. Correlation has been found between juvenile delinquency and domestic violence in adulthood.\nStudies have found a high incidence of psychopathology among domestic abusers. For instance, some research suggests that about 80% of both court-referred and self-referred men in these domestic violence studies exhibited diagnosable psychopathology, typically personality disorders. \"The estimate of personality disorders in the general population would be more in the 15–20% range ... As violence becomes more severe and chronic in the relationship, the likelihood of psychopathology in these men approaches 100%.\"\nDutton has suggested a psychological profile of men who abuse their wives, arguing that they have borderline personalities that are developed early in life. However, these psychological theories are disputed: Gelles suggests that psychological theories are limited, and points out that other researchers have found that only 10% (or less) fit this psychological profile. He argues that social factors are important, while personality traits, mental illness, or psychopathy are lesser factors.\nAn evolutionary psychological explanation of domestic violence is that it represents male attempts to control female reproduction and ensure sexual exclusivity. Violence related to extramarital relations is seen as justified in certain parts of the world. For instance, a survey in Diyarbakir, Turkey, found that, when asked the appropriate punishment for a woman who has committed adultery, 37% of respondents said she should be killed, while 21% said her nose or ears should be cut off.\nA 1997 report suggested that domestic abusers display higher than average mate retention behaviors, which are attempts to maintain the relationship with the partner. The report had stated that men, more than women, were using \"resource display, submission and debasement, and intrasexual threats to retain their mates\".\n\n\n=== Social theories ===\n\n\n==== General ====\nSocial theories look at external factors in the offender's environment, such as family structure, stress, social learning, and includes rational choice theories.\nSocial learning theory suggests that people learn from observing and modeling after others' behavior. With positive reinforcement, the behavior continues. If one observes violent behavior, one is more likely to imitate it. If there are no negative consequences (e.g. the victim accepts the violence, with submission), then the behavior will likely continue.\nResource theory was suggested by William Goode in 1971. Women who are most dependent on their spouse for economic well-being (e.g. homemakers/housewives, women with disability, women who are unemployed), and are the primary caregiver to their children, fear the increased financial burden if they leave their marriage. Dependency means that they have fewer options and few resources to help them cope with or change their spouse's behavior.\nCouples who share power equally experience a lower incidence of conflict, and when conflict does arise, are less likely to resort to violence. If one spouse desires control and power in the relationship, the spouse may resort to abuse. This may include coercion and threats, intimidation, emotional abuse, economic abuse, isolation, making light of the situation and blaming the spouse, using children (threatening to take them away), and behaving as \"master of the castle\".\nAnother report has stated that domestic abusers may be blinded by rage and therefore see themselves as the victim when it comes to domestically abusing their partner. Due to mainly negative emotions and difficulties in communications between partners, the abusers believe they have been wronged and therefore psychologically they make themselves be seen as the victim.\n\n\n==== Social stress ====\nStress may be increased when a person is living in a family situation, with increased pressures. Social stresses, due to inadequate finances or other such problems in a family may further increase tensions. Violence is not always caused by stress, but may be one way that some people respond to stress. Families and couples in poverty may be more likely to experience domestic violence, due to increased stress and conflicts about finances and other aspects. Some speculate that poverty may hinder a man's ability to live up to his idea of successful manhood, thus he fears losing honor and respect. A theory suggests that when he is unable to economically support his wife and maintain control, he may turn to misogyny, drug abuse and crime as ways to express masculinity.\nHomosexual relationships may experience similar social stressors. Additionally, violence in same-sex romantic relationships has been linked to internalized anti-homosexual sentiment, which contributed to low self-esteem and anger in both the perpetrator and victim. Internalized  also appears to be a barrier in victims seeking help. Similarly, heterosexism can play a key role in domestic violence among nonheterosexuals. As a social ideology that implies \"heterosexuality is normative, morally superior, and better than [homosexuality],\" heterosexism can hinder services and lead to an unhealthy self-image in sexual minorities. Heterosexism in legal and medical institutions can be seen in instances of discrimination, biases and insensitivity toward sexual orientation. For example, as of 2006, seven states explicitly denied nonheterosexuals the ability to apply for protective orders, proliferating ideas of subjugation of sexual minorities, which is tied to feelings of anger and powerlessness.\n\n\n==== Power and control ====\n\nPower and control in abusive relationships is the way that abusers exert physical, sexual and other forms of abuse to gain control within relationships.\nA causalist view of domestic violence is that it is a strategy to gain or maintain power and control over the victim. This view is in alignment with Bancroft's cost-benefit theory that abuse rewards the perpetrator in ways other than, or in addition to, simply exercising power over his or her target(s). He cites evidence in support of his argument that in most cases, abusers are quite capable of exercising control over themselves, but choose not to do so for various reasons.\nSometimes one person seeks complete power and control over his or her romantic partner and uses different ways to achieve this, including resorting to physical violence. The perpetrator attempts to control all aspects of the victim's life, such as his or her social, personal, professional and financial decisions.\nQuestions of power and control are integral to the widely utilized but non-scientific Duluth model. Ellen Pence et al. developed the Power and Control Wheel, but the methods used to come to this were non-scientific and contradicted by their own data as admitted by the author herself.\nThe Power and Control Wheel has power and control at the center, surrounded by spokes which represent techniques used. The titles of the spokes include coercion and threats, intimidation, emotional abuse, isolation, minimizing, denying and blaming, using children, economic abuse, and privilege.\nCritical academics argue that this model is inadequate because it ignores research linking domestic violence to substance abuse and psychological problems. It also fails to explain women's violence, violence within same-sex relationships and bidirectional abuse. Modern research into the patterns in domestic violence has found that women are more likely to be physically abusive towards their partner in relationships in which only one partner is violent, which draws the factuality of using concepts like male privilege to treat domestic violence into question. Some modern research into predictors of injury from domestic violence suggests that the strongest predictor of injury by domestic violence is participation in reciprocal domestic violence. When all things are considered, academics conclude that it is an \"extreme, negative, and polarized model\".\n\n\n=== Non-subordination theory ===\n\nNon-subordination theory, sometimes called dominance theory, is an area of feminist legal theory that focuses on the power differential between men and women. Non-subordination theory takes the position that society, and particularly men in society, use sex differences between men and women to perpetuate this power imbalance. Unlike other topics within feminist legal theory, non-subordination theory focuses specifically on certain sexual behaviors, including control of women's sexuality, sexual harassment, pornography, and violence against women generally. Catharine MacKinnon argues that non-subordination theory best addresses these particular issues because they affect almost exclusively women. MacKinnon advocates for non-subordination theory over other theories, like formal equality, substantive equality, and difference theory, because sexual violence and other forms of violence against women are not a question of \"sameness and difference\", but rather are best viewed as more central inequalities for women. Though non-subordination theory has been discussed at great length in evaluating various forms of sexual violence against women, it also serves as a basis for understanding domestic violence and why it occurs. Non-subordination theory tackles the issue of domestic violence as a subset of the broader problem of violence against women because victims are overwhelmingly female.\nProponents of non-subordination theory propose several reasons why it works best to explain domestic violence. First, there are certain recurring patterns in domestic violence that indicate it is not the result of intense anger or arguments, but rather is a form of subordination. This is evidenced in part by the fact that domestic violence victims are typically abused in a variety of situations and by a variety of means. For example, victims are sometimes beaten after they have been sleeping or have been separated from the batterer, and often the abuse takes on a financial or emotional form in addition to physical abuse. Supporters of non-subordination theory use these examples to dispel the notion that battering is always the result of heat of the moment anger or intense arguments occur. Also, batterers often employ manipulative and deliberate tactics when abusing their victims, which can \"range from searching for and destroying a treasured object of hers to striking her in areas of her body that do not show bruises (e.g. her scalp) or in areas where she would be embarrassed to show others her bruises.\" These behaviors can be even more useful to a batterer when the batterer and the victim share children, because the batterer often controls the family's financial assets, making the victim less likely to leave if it would put her children at risk.\nProfessor Martha Mahoney, of the University of Miami School of Law, also points to separation assault – a phenomenon where a batterer further assaults a victim who is attempting or has attempted to leave an abusive relationship – as additional evidence that DV is used to subordinate victims to their batterers. A batterer's unwillingness to allow the victim to leave the relationship substantiates the idea that violence is being used to force the victim to continue to fulfill the batterer's wishes that she obey him. Non-subordination theorists argue that all of these actions – the variety of abusive behaviors and settings, exploiting the victim's children, and assault upon separation – suggest a larger problem than merely an inability to properly manage anger, though anger may be a byproduct of these behaviors. The purpose of these actions is to keep the victim, and sometimes the entire family, subordinate to the batterer, according to non-subordination theory.\nA second rationale for using non-subordination theory to explain domestic violence is that the frequency with which it occurs overpowers the idea that it is merely the result of a batterer's anger. Professor Mahoney explains that because of the sensationalism generated in media coverage of particularly horrific domestic violence cases, it is difficult for people to conceptualize how frequently domestic violence happens in society. However, domestic violence is a regular occurrence experienced by up to one half of people in the US, and an overwhelming number of victims are female. The sheer number of domestic violence victims in the US suggests that it is not merely the result of intimate partners who cannot control their anger. Non-subordination theory contends that it is the batterer's desire to subordinate the victim, not his uncountainable anger, which explains the frequency of domestic violence. Non-subordination theorists argue that other forms of feminist legal theory do not offer any explanation for the phenomenon of domestic violence generally or the frequency with which it occurs.\nCritics of non-subordination theory complain that it offers no solutions to the problems it points out. For example, proponents of non-subordination theory criticize certain approaches that have been taken to address domestic violence in the legal system, such as mandatory arrest or prosecution policies. These policies take discretion away from law enforcement by forcing police officers to arrest suspected domestic violence offenders and prosecutors to prosecute those cases. There is a lot of discourse surrounding mandatory arrest. Opponents argue that it undermines a victim's autonomy, discourages the empowerment of women by discounting other resources available and puts victims at more risk for domestic abuse. States that have implemented mandatory arrest laws have 60% higher homicide rates which have been shown to be consistent with the decline in reporting rates. Advocates of these policies contend that the criminal justice system is sometimes the only way to reach victims of domestic violence, and that if an offender knows he will be arrested, it will deter future domestic violence conduct. People who endorse non-subordination theory argue that these policies only serve to further subordinate women by forcing them to take a certain course of action, thus compounding the trauma they experienced during the abuse. However, non-subordination theory itself offers no better or more appropriate solutions, which is why some scholars argue that other forms of feminist legal theory are more appropriate to address issues of domestic and sexual violence.\n\n\n=== Substance abuse ===\n\nDomestic violence typically co-occurs with alcohol abuse. Alcohol use has been reported as a factor by two-thirds of domestic abuse victims. Moderate drinkers are more frequently engaged in intimate violence than are light drinkers and abstainers; however, generally it is heavy or binge drinkers who are involved in the most chronic and serious forms of aggression. The odds, frequency and severity of physical attacks are all positively correlated with alcohol use. In turn, violence decreases after behavioral marital alcoholism treatment.\n\n\n=== Possible link to non-human abuse ===\nThere are studies providing evidence of a link between domestic violence and cruelty to non-humans. A large national survey by the Norwegian Centre for Violence and Traumatic Stress Studies found a \"substantial overlap between companion animal abuse and child abuse\" and that cruelty to non-humans \"most frequently co-occurred with psychological abuse and less severe forms of physical child abuse,\" which \"resonates with conceptualizations of domestic abuse as an ongoing pattern of psychological abuse and coercive control.\"\n\n\n== Social influences ==\n\n\n=== Cultural view ===\n\nHow domestic violence is viewed varies from person to person, and from culture to culture, but in many places outside the West, the concept is very poorly understood. In some countries the concept is even widely accepted or completely suppressed. This is because in most of these countries the relation between the husband and wife is not considered one of equals, but instead one in which the wife must submit herself to the husband. This is codified in the laws of some countries – for example in Yemen, marriage regulations state that a wife must obey her husband and must not leave home without his permission.\nAccording to Violence against Women in Families and Relationships, \"globally, wife-beating is seen as justified in some circumstances by a majority of the population in various countries, most commonly in situations of actual or suspected infidelity by wives or their 'disobedience' toward a husband or partner.\" These violent acts against a wife are often not considered a form of abuse by society (both men and women) but are considered to have been provoked by the behavior of the wife, who is seen as being at fault. In many places extreme acts such as honor killings are also approved by a high section of the society. In one survey, 33.4% of teenagers in Jordan's capital city, Amman, approved of honor killings. This survey was carried in the capital of Jordan, which is much more liberal than other parts of the country; the researchers said that \"we would expect that in the more rural and traditional parts of Jordan, support for honor killings would be even higher\".\nIn a 2012 news story, The Washington Post reported, \"The Reuters Trust Law group named India one of the worst countries in the world for women this year, partly because [domestic violence] there is often seen as deserved. A 2012 report by UNICEF found that 57% of Indian boys and 53% of girls between the ages of 15 and 19 think wife-beating is justified.\"\nIn conservative cultures, a wife dressing in attire deemed insufficiently modest can suffer serious violence at the hands of her husband or relatives, with such violent responses seen as appropriate by most of the society: in a survey, 62.8% of women in Afghanistan said that a husband is justified in beating his wife if she wears inappropriate clothes.\n\nAccording to Antonia Parvanova, one of the difficulties of dealing legally with the issue of domestic violence is that men in many male-dominated societies do not understand that inflicting violence against their wives is against the law. She said, referring to a case that occurred in Bulgaria, \"A husband was tried for severely beating his wife and when the judge asked him if he understood what he did and if he's sorry, the husband said 'But she's my wife'. He doesn't even understand that he has no right to beat her.\" The UN Population Fund writes that:\n\"In some developing countries, practices that subjugate and harm women – such as wife-beating, killings in the name of honour, female genital mutilation/cutting and dowry deaths – are condoned as being part of the natural order of things\".\nStrong views among the population in certain societies that reconciliation is more appropriate than punishment in cases of domestic violence are also another cause of legal impunity; a study found that 64% of public officials in Colombia said that if it were in their hands to solve a case of intimate partner violence, the action they would take would be to encourage the parties to reconcile.\nVictim blaming is also prevalent in many societies, including in Western countries: a 2010 Eurobarometer poll found that 52% of respondents agreed with the assertion that the \"provocative behaviour of women\" was a cause of violence against women, with respondents in Cyprus, Denmark, Estonia, Finland, Latvia, Lithuania, Malta and Slovenia being most likely to agree with the assertion (more than 70% in each of these countries).\n\n\n=== Religion ===\n\nThere is controversy regarding the influence of religion on domestic violence. Judaism, Christianity and Islam have traditionally supported male-dominant households and \"socially sanctioned violence against women has been persistent since ancient times.\"\nViews on the influence of Islam on domestic violence differ. While some authors argue that Islam is connected to violence against women, especially in the form of honor killings, others, such as Tahira Shahid Khan, a professor specializing in women's issues at the Aga Khan University in Pakistan, argue that it is the domination of men and inferior status of women in society that lead to these acts, not the religion itself. Public (such as through the media) and political discourse debating the relation between Islam, immigration, and violence against women is highly controversial in many Western countries.\nAmong Christians, men and women who attend church more frequently are less likely to commit domestic violence against their partners. The effect of church attendance is not caused by increased levels of social support and community integration, which are not significantly related to the perpetration of domestic violence. In addition, even when variations in psychological problems (namely depressive symptoms, low self-esteem, and alcoholism) are accounted for, the salutary effect of church attendance remains. People who are theologically conservative are no more likely to commit domestic violence, however, highly conservative men are significantly more likely to commit domestic violence when their partners are much more liberal than them.\nCatholic teaching on divorce has led women to fear leaving abusive marriages. However, Catholic bishops specifically state that no person is obliged to remain within an abusive marriage.\nMedieval Jewish authorities differed on the subject of wife beating. Most rabbis living in Islamic lands allowed it as a tool of discipline, while those from Christian France and Germany generally saw it as justifying immediate divorce.\n\n\n=== Custom and tradition ===\n\nLocal customs and traditions are often responsible for maintaining certain forms of domestic violence. Such customs and traditions include son preference (the desire of a family to have a boy and not a girl, which is strongly prevalent in parts of Asia), which can lead to abuse and neglect of girls by disappointed family members; child and forced marriages; dowry; the hierarchic caste system which stigmatizes lower castes and \"untouchables\", leading to discrimination and restricted opportunities of the females and thus making them more vulnerable to abuse; strict dress codes for women that may be enforced through violence by family members; strong requirement of female virginity before the wedding and violence related to non-conforming women and girls; taboos about menstruation leading to females being isolated and shunned during the time of menstruation; female genital mutilation (FGM); ideologies of marital conjugal rights to sex which justify marital rape; the importance given to family honor.\nA study reported in 2018 that in sub-saharan Africa 38% of women justified the abuse compared to Europe which had 29%, and South Asia having the highest number with 47% of women justifying the abuse. These high rates could be due to the fact that in lower economically developed countries, women are subject to societal norms and are subject to tradition so therefore are to scared to go against that tradition as they would receive backlash whereas in higher economically developed countries, women are more educated and therefore will not conform to those traditions which restrict their basic human rights.\nAccording to a 2003 report by Human Rights Watch, \"customs such as the payment of 'bride price' (payment made by a man to the family of a woman he wishes to marry), whereby a man essentially purchases his wife's sexual favors and reproductive capacity, underscore men's socially sanctioned entitlement to dictate the terms of sex, and to use force to do so.\"\nIn recent years, there has been progress in the area of addressing customary practices that endanger women, with laws being enacted in several countries. The Inter-African Committee on Traditional Practices Affecting the Health of Women and Children is an NGO which works on changing social values, raising consciousness, and enacting laws against harmful traditions which affect the health of women and children in Africa. Laws were also enacted in some countries; for example the 2004 Criminal Code of Ethiopia has a chapter on harmful traditional practices – Chapter III – Crimes committed against life, person and health through harmful traditional practices. In addition, the Council of Europe adopted the Istanbul Convention, which requires the states that ratify it to create and fully adjudicate laws against acts of violence previously condoned by traditional, culture, custom, in the name of honor, or to correct what is deemed unacceptable behavior. The UN created the Handbook on effective police responses to violence against women to provide guidelines to address and manage violence through the creation of effective laws, law enforcement policies and practices and community activities to break down societal norms that condone violence, criminalize it and create effect support systems for survivors of violence.\nIn cultures where the police and legal authorities have a reputation of corruption and abusive practices, victims of domestic violence are often reluctant to turn to formal help.\n\n\n==== Public support for domestic violence ====\nViolence on women is sometimes justified by women themselves, for example in Mali 60% of women with no education, just over half of women with a primary education, and fewer than 40% of women with a secondary or higher education believe that husbands have the right to use violence for corrective reasons.\nAcceptance of domestic violence has decreased in some countries, for example in Nigeria where 62.4% of women supported domestic violence in 2003, 45.7% in 2008, and 37.1% in 2013. However, in some cases the acceptance increased, for example in Zimbabwe where 53% of women justify wife-beating.\nIn Nigeria, education, place of residence, wealth index, ethnic affiliation, religious affiliation, women's autonomy in household decision-making, and frequency of listening to the radio or watching television significantly influence women's opinions about domestic violence. In the opinion of adolescents aged 15 to 19, 14% of boys in Kazakhstan but 9% of girls believed wife-beating is justified, and in Cambodia, 25% of boys and 42% of girls think it is justified.\n\n\n=== Relation to forced and child marriage ===\n\nA forced marriage is a marriage where one or both participants are married without their freely given consent. In many parts of the world, it is often difficult to draw a line between 'forced' and 'consensual' marriage: in many cultures (especially in South Asia, the Middle East and parts of Africa), marriages are prearranged, often as soon as a girl is born; the idea of a girl going against the wishes of her family and choosing herself her own future husband is not socially accepted – there is no need to use threats or violence to force the marriage, the future bride will submit because she simply has no other choice. As in the case of child marriage, the customs of dowry and bride price contribute to this phenomenon. A child marriage is a marriage where one or both parties are younger than 18.\nForced and child marriages are associated with a high rate of domestic violence. These types of marriages are related to violence both in regard to the spousal violence perpetrated inside marriage, and in regard to the violence related to the customs and traditions of these marriage: violence and trafficking related to the payment of dowry and bride price, honor killings for refusing the marriage.\nThe UN Population Fund states, \"Despite near-universal commitments to end child marriage, one in three girls in developing countries (excluding China) will probably be married before they are 18. One out of nine girls will be married before their 15th birthday.\" The UN Population Fund estimates, \"Over 67 million women 20–24 year old in 2010 had been married as girls, half of which were in Asia, and one-fifth in Africa.\" The UN Population Fund says that, \"In the next decade 14.2 million girls under 18 will be married every year; this translates into 39,000 girls married each day and this will rise to an average of 15.1 million girls a year, starting in 2021 until 2030, if present trends continue.\"\n\n\n=== Legislation ===\n\nLack of adequate legislation which criminalizes domestic violence, or alternatively legislation which prohibits consensual behaviors, may hinder the progress in regard to reducing the incidence of domestic violence. Amnesty International's Secretary General has stated that: \"It is unbelievable that in the twenty-first century some countries are condoning child marriage and marital rape while others are outlawing abortion, sex outside marriage and same-sex sexual activity – even punishable by death.\" According to WHO, \"one of the most common forms of violence against women is that performed by a husband or male partner.\" The WHO notes that such violence is often ignored because often \"legal systems and cultural norms do not treat as a crime, but rather as a 'private' family matter, or a normal part of life.\" The criminalization of adultery has been cited as inciting violence against women, as these prohibitions are often meant, in law or in practice, to control women's and not men's behavior, and are used to rationalize acts of violence against women.\nMany countries consider domestic violence legal or have not adopted measures meant to criminalize their occurrence, especially in countries of Muslim majority, and among those countries, some consider the discipline of wives as a right of the husband, for example in Iraq.\n\n\n==== Individual versus family unit rights ====\nAccording to High Commissioner for Human Rights Navi Pillay:\n\nSome have argued, and continue to argue, that family violence is placed outside the conceptual framework of international human rights. However, under international laws and standards, there is a clear State responsibility to uphold women's rights and ensure freedom from discrimination, which includes the responsibility to prevent, protect and provide redress – regardless of sex, and regardless of a person's status in the family.\nThe way the individual rights of a family member versus the rights of the family as a unit are balanced vary significantly in different societies. This may influence the degree to which a government may be willing to investigate family incidents. In some cultures, individual members of the family are expected to sacrifice almost completely their own interests in favor of the interests of the family as a whole. What is viewed as an undue expression of personal autonomy is condemned as unacceptable. In these cultures the family predominates over the individual, and where this interacts with cultures of honor, individualistic choice that may damage the family reputation in the community may result in extreme punishment, such as honor killings.\n\n\n==== Terminology ====\nIn Australia, domestic violence refers to occurrences of violence in domestic settings between people in intimate relationships. The term can be altered by each state's legislation and can broaden the spectrum of domestic violence, such as in Victoria, where familial relationships and witnessing any type of violence in the family is defined as a family violence incident. In the Nordic countries the term violence in close relations is used in legal and policy contexts.\n\n\n==== Knowledge of legal rights ====\nDomestic violence occurs in immigrant communities, and often there is little awareness in these communities of the laws and policies of the host country. A study among first-generation South Asians in the UK found that they had little knowledge about what constituted criminal behavior under the English law. The researchers found that \"there was certainly no awareness that there could be rape within a marriage\". A study in Australia showed that among the immigrant women sampled who were abused by partners and did not report it, 16.7% did not know domestic violence was illegal, while 18.8% did not know that they could get protection.\n\n\n=== Ability to leave ===\nThe ability of victims of domestic violence to leave the relationship is crucial for preventing further abuse. In traditional communities, divorced women often feel rejected and ostracized. In order to avoid this stigma, many women prefer to remain in the marriage and endure the abuse.\nDiscriminatory marriage and divorce laws can also play a role in the proliferation of the practice. According to Rashida Manjoo, a UN special rapporteur on violence against women:\n\nIn many countries a woman's access to property hinges on her relationship to a man. When she separates from her husband or when he dies, she risks losing her home, land, household goods and other property. Failure to ensure equal property rights upon separation or divorce discourages women from leaving violent marriages, as women may be forced to choose between violence at home and destitution in the street.\nThe legal inability to obtain a divorce is also a factor in the proliferation of domestic violence. In some cultures where marriages are arranged between families, a woman who attempts a separation or divorce without the consent of her husband and extended family or relatives may risk being subjected to honor-based violence.\nThe custom of bride price also makes leaving a marriage more difficult: if a wife wants to leave, the husband may demand back the bride price from her family.\nIn advanced nations like the UK, Domestic violence victims may have difficulties getting alternative housing which can force them to stay in the abusive relationship.\nMany domestic violence victims delay leaving the abuser because they have pets and are afraid of what will happen to the pets if they leave. Safehouses need to be more accepting of pets, and many refuse to accept pets.\n\n\n==== Immigration policies ====\nIn some countries, the immigration policy is tied to whether the person desiring citizenship is married to his/her sponsor. This can lead to persons being trapped in violent relations – such persons may risk deportation if they attempt to separate (they may be accused of having entered into a sham marriage). Often the women come from cultures where they will suffer disgrace from their families if they abandon their marriage and return home, and so they prefer to stay married, therefore remaining locked in a cycle of abuse.\n\n\n=== COVID-19 pandemic ===\n\nSome studies have found some association between the COVID-19 pandemic and an upsurge in the rate of domestic violence. The coping mechanisms adopted by individuals during the state of isolation has been implicated in the increase around the globe. Some of the implications of this restriction period are financial distress, induced stress, frustration, and a resulting quest for coping mechanisms, which could trigger violence.\nIn major cities in Nigeria, such as Lagos and Abuja, in India, and in Hubei province in China, there was a recorded increase in the level of intimate partner violence.\nAn increase in the prevalence of domestic violence during the restrictions has been reported in many countries including the US, China, and many European countries. In India, a 131% increase in domestic violence in areas that had strict lockdown measures was recorded.\n\n\n== Effects ==\n\n\n=== Physical ===\n\nBruises, broken bones, head injuries, lacerations, and internal bleeding are some of the acute effects of a domestic violence incident that require medical attention and hospitalization. Some chronic health conditions that have been linked to victims of domestic violence are arthritis, irritable bowel syndrome, chronic pain, pelvic pain, ulcers, and migraines. Victims who are pregnant during a domestic violence relationship experience greater risk of miscarriage, pre-term labor, and injury to or death of the fetus.\nNew research illustrates that there are strong associations between exposure to domestic violence and abuse in all their forms and higher rates of many chronic conditions. The strongest evidence comes from the Adverse Childhood Experiences Study which shows correlations between exposure to abuse or neglect and higher rates in adulthood of chronic conditions, high-risk health behaviors and shortened life span. Evidence of the association between physical health and violence against women has been accumulating since the early 1990s.\n\n\n=== HIV/AIDS ===\n\nThe WHO has stated that women in abusive relations are at significantly higher risk of HIV/AIDS. The WHO states that women in violent relationships have difficulty negotiating safer sex with their partners, are often forced to have sex, and find it difficult to ask for appropriate testing when they think they may be infected with H.I.V. A decade of cross-sectional research from Rwanda, Tanzania, South Africa, and India, has consistently found women who have experienced partner violence to be more likely to be infected with HIV. The WHO stated that:\n\nThere is a compelling case to end intimate partner violence both in its own right as well as to reduce women and girls' vulnerability to HIV/AIDS. The evidence on the linkages between violence against women and HIV/AIDS highlights that there are direct and indirect mechanisms by which the two interact.\nHomosexual romantic relationships are similarly affected by the HIV/AIDS status in domestic violence. Research by Heintz and Melendez found that people in same-sex romantic relationships may have difficulty breaching the topic of safe sex for reasons such as \"decreased perception of control over sex, fear of violence, and unequal power distributions...\" Of those who reported violence in the study, about 50% reported forced sexual experiences, of which only half reported the use of safe-sex measures. Barriers to safer sex included fear of abuse, and deception in safe-sex practices. Heintz and Melendez's research ultimately concluded that sexual assault/abuse in same-sex romantic relationships provides a major concern for HIV/AIDS infection as it decreases instances of safe sex. Furthermore, these incidents create additional fear and stigma surrounding safe-sex conversations and knowing one's STD status.\n\n\n=== Psychological ===\nAmong victims who are still living with their perpetrators high amounts of stress, fear and anxiety are commonly reported. Depression is also common, as victims are made to feel guilty for 'provoking' the abuse and are frequently subjected to intense criticism. It is reported that 60% of victims meet the diagnostic criteria for depression, either during or after termination of the relationship, and have a greatly increased risk of suicide. Those who are battered either emotionally or physically often are also depressed because of a feeling of worthlessness. These feelings often persist long-term and it is suggested that many receive therapy for it because of the heightened risk of suicide and other traumatic symptoms.\nIn addition to depression, victims of domestic violence also commonly experience long-term anxiety and panic, and are likely to meet the diagnostic criteria for generalized anxiety disorder and panic disorder. The most commonly referenced psychological effect of domestic violence is PTSD, which is characterized by flash-backs, intrusive images, an exaggerated startle response, nightmares, and avoidance of triggers that are associated with the abuse. Studies have indicated that it is important to consider the effect of domestic violence and its psychophysiologic sequelae on women who are mothers of young children. Several studies have shown that maternal interpersonal violence-related PTSD can, despite a traumatized mother's best efforts, interfere with her child's response to the domestic violence and other traumatic events.\n\n\n=== Financial ===\nA 2024 study in the Quarterly Journal of Economics, which used Finnish administrative data with unique identifiers for perpetrators and victims of domestic violence, found that \"women who begin relationships with (eventually) physically abusive men suffer large and significant earnings and employment falls immediately upon cohabiting with the abusive partner.\" This contributes to economic dependence on the abuser that makes it hard for the victim to exit the relationship.\nDue to economic abuse and isolation, many victims have little money of their own and few people on whom they can rely when seeking help. This has been shown to be one of the greatest obstacles facing victims of domestic violence, and the strongest factor that can discourage them from leaving their perpetrators.\nIn addition to lacking financial resources, victims of domestic violence often lack specialized skills, education, and training that are necessary to find gainful employment, and also may have several children to support. In 2003, thirty-six major US cities cited domestic violence as one of the primary causes of homelessness in their areas. It has also been reported that one out of every three women are homeless due to having left a domestic violence relationship. If a victim is able to secure rental housing, it is likely that her apartment complex will have zero tolerance policies for crime; these policies can cause them to face eviction even if they are the victim (not the perpetrator) of violence. While the number of women's shelters and community resources available to domestic violence victims has grown tremendously, these agencies often have few employees and hundreds of victims seeking assistance which causes many victims to remain without the assistance they need.\nWomen and children experiencing domestic violence undergo occupational apartheid; they are typically denied access to desired occupations. Abusive partners may limit occupations and create an occupationally void environment which reinforces feelings of low self-worth and poor self-efficacy in their ability to satisfactorily perform everyday tasks. In addition, work is impacted by functional losses, an inability to maintain necessary employment skills, and an inability to function within the work place. Often, the victims are very isolated from other relationships as well such as having few to no friends, this is another method of control for the abuser.\n\n\n=== On children ===\n\nThere has been an increase in acknowledgment that a child who is exposed to domestic abuse during their upbringing will suffer developmental and psychological damage. During the mid-1990s, the Adverse Childhood Experiences Study found that children who were exposed to domestic violence and other forms of abuse had a higher risk of developing mental and physical health problems. Because of the awareness of domestic violence that some children have to face, it also generally impacts how the child develops emotionally, socially, behaviorally and cognitively.\nSome emotional and behavioral problems that can result due to domestic violence include increased aggressiveness, anxiety, and changes in how a child socializes with friends, family, and authorities. Depression, emotional insecurity, and mental health disorders can follow due to traumatic experiences. Problems with attitude and cognition in schools can start developing, along with a lack of skills such as problem-solving. Correlation has been found between the experience of abuse and neglect in childhood and perpetrating domestic violence and sexual abuse in adulthood.\nAdditionally, in some cases the abuser will purposely abuse the mother or father in front of the child to cause a ripple effect, hurting two victims simultaneously. Children may intervene when they witness severe violence against a parent, which can place a child at greater risk for injury or death. It has been found that children who witness mother-assault are more likely to exhibit symptoms of PTSD. Consequences to these children are likely to be more severe if their assaulted mother develops PTSD and does not seek treatment due to her difficulty in assisting her child with processing its own experience of witnessing the domestic violence.\n\n\n=== On responders ===\n\nAn analysis in the US showed that 106 of the 771 officer killings between 1996 and 2009 occurred during domestic violence interventions. Of these, 51% were defined as unprovoked or as ambushes, taking place before officers had made contact with suspects. Another 40% occurred after contact and the remainder took place during tactical situations (those involving hostages and attempts to overcome barricades). The FBI's LEOKA system grouped officer domestic violence response deaths into the category of disturbances, along with \"bar fights, gang matters, and persons brandishing weapons\", which may have given rise to a misperception of the risks involved.\nDue to the gravity and intensity of hearing victims' stories of abuse, professionals (social workers, police, counselors, therapists, advocates, medical professionals) are at risk themselves for secondary or vicarious trauma, which causes the responder to experience trauma symptoms similar to the original victim after hearing about the victim's experiences with abuse. Research has demonstrated that professionals who experience vicarious trauma show signs of an exaggerated startle response, hypervigilance, nightmares and intrusive thoughts although they have not experienced a trauma personally and do not qualify for clinical diagnoses of P.T.S.D..\n\n\n== Demographics ==\n\nDomestic violence occurs across the world, in various cultures, and affects people of all economic statuses; however, indicators of lower socioeconomic status (such as unemployment and low income) have been shown to be risk factors for higher levels of domestic violence in several studies. Worldwide, domestic violence against women is most common in Central Sub-Saharan Africa, Western Sub-Saharan Africa, Andean Latin America, South Asia, Eastern Sub-Saharan Africa, Northern Africa and the Middle East. The lowest prevalence of domestic violence against women is found in Western Europe, East Asia and North America. In diverse countries there are often ethnic and racial differences in victimization and use of services. In the United States, white women and black women were more likely to be victims of domestic violence assault than were Asian-American or Hispanic women, according to a 2012 study.\nNon-Hispanic white women are twice as likely to use domestic violence services as compared with Hispanic women. In the United Kingdom there is also much research to suggest that income is closely associated with domestic violence, as domestic violence is consistently more common in families with low income. The Centers for Disease Control and Prevention reports that in the United States, 41% of women and 26% of men experience domestic violence within their lifetime.\nIn the United Kingdom, statistics show that 1 in 3 victims of domestic abuse are male. This figure comes from the office of National Statistics, which also states that 1 in 7 men and 1 in 4 women will be a victim at some point in their lifetime. \nA significant proportion of domestic violence is committed by repeat offenders, which were previously released by the criminal justice system despite posing a risk to the public safety.\n\n\n=== By country ===\nThe annual reported serious assaults per capita against intimate partners or family members is shown below by country for last available year. Definition of sexual assault differs between countries.\n\n\n=== Underreporting ===\nDomestic violence is among the most underreported crimes worldwide for both men and women. A 2011 review article by intimate partner violence researcher Ko Ling Chan found men tended to underreport their own perpetration of domestic violence while women were more likely to underreport their victimization and overestimate their own violence perpetration. Financial or familial dependence, normalization of violence, and self-blaming were found to reduce the likelihood of self-reporting victimization in women. By contrast, fear and avoidance of legal consequences, the tendency to blame their partner, and a narrative focus on their own needs and emotions reduced the likelihood of self-reporting perpetration in men.\nA 2014 study conducted across the 28 member states of the EU found that only 14% of women reported their most serious incident of intimate partner violence to the police. A 2009 report on domestic violence in Northern Ireland found that \"under-reporting is a concern and domestic abuse is the least likely of all violent crimes to be reported to the police\".\nMale victims are less likely to report domestic violence than female victims, and may face additional gender-related barriers in reporting due to social stigmas regarding male victimization and an increased likelihood of being overlooked by health-care providers.\nDuring lockdown for COVID-19, some victims were inside their homes with their abusers. They were left without an escape during this period, which further led to underreporting. Activists in China have stated that 90% of domestic violence cases have resulted because of the lockdown. The situation was the same in several European countries struggling with the virus.\n\n\n=== Gender differences ===\nThere continues to be some debate regarding gender differences with relation to domestic violence. Limitations of methodology, such as the conflict tactics scale, that fail to capture injury, homicide, and sexual violence rates, context (e.g. motivations, fear), disparate sampling procedures, respondent reluctance to self-report, and differences in operationalization all pose challenges to existing research. Normalization of domestic violence in those who experience covert forms of abuse, or have been abused by multiple partners, for long periods of time, reduces the likelihood of recognizing, and therefore reporting, domestic violence. Many organizations have made efforts to use gender-neutral terms when referring to perpetration and victimization. For example, using broader terms like family violence rather than violence against women.\nFindings often indicate that when committing domestic violence, women are more likely than men to be motivated by self-defense and/or retaliation or fear. A 2010 systematic review of the literature on women's perpetration of IPV. found that the common motives for female-on-male IPV were anger, a need for attention, or as a response to their partners' violence. It also stated that while self-defense and retaliation were common motivations, distinguishing between self-defense and retaliation was difficult. Another review found than men and women commit equal levels of physical or psychological aggression, and men are more likely to commit sexual abuse, coercive control and stalking. Another Family violence research by Murray A. Straus concluded that most IPV perpetrated by women against men is not motivated by self-defense. Other research supports Straus's conclusion about female-perpetrated IPV but adds that men are more likely to retaliate for being hit. Straus's research was criticized by Loseke et al. for using narrow definitions of self-defense.\nSherry Hamby states that sexual violence is often left out of measures of IPV When sexual violence is accounted for, female perpetrators make up less than 10%. She says that males' self-reports of victimization are unreliable, as they consistently underreport their own violence perpetration, and also that both men and women use violence for coercive control. Coercive control is when one person uses a variety of violent tactics to control and dominate the other, with little empathy; victims often resist with physical violence. It is generally perpetrated by men against women, and is the most likely of the types to cause trauma bonding and require medical services. A 2011 review by researcher Chan Ko Ling from the University of Hong Kong found that perpetration of minor partner violence was equal for both men and women but more severe partner violence was far likelier to be perpetrated by men. His analysis found that men were more likely to beat up, choke or strangle their partners while women were more likely to throw objects, slap, kick, bite, punch, or hit with an object.\nResearchers have also found significantly different outcomes for men and women in response to intimate partner violence. Hamberger's review in 2005 found that men tend to respond to female partner-initiated IPV with laughter and amusement. Researchers report that male violence causes great fear, \"fear is the force that provides battering with its power\" and \"injuries help sustain the fear.\" A 2013 review examined studies from five continents and the correlation between a country's level of gender inequality and rates of domestic violence. The authors found that when partner abuse is defined broadly to include emotional abuse, any kind of hitting, and who hits first, partner abuse is relatively even. They also stated if one examines who is physically harmed and how seriously, expresses more fear, and experiences subsequent psychological problems, domestic violence is significantly gendered toward women as victims.\nLaws on domestic violence vary by country. While it is generally outlawed in the Western world, this is not the case in many developing countries. For instance, in 2010, the United Arab Emirates's Supreme Court ruled that a man has the right to physically discipline his wife and children as long as he does not leave physical marks. The social acceptability of domestic violence also differs by country. While in most developed countries domestic violence is considered unacceptable by most people, in many regions of the world the views are different: according to a UNICEF survey, the percentage of women aged 15–49 who think that a husband is justified in hitting or beating his wife under certain circumstances is, for example: 90% in Afghanistan and Jordan, 87% in Mali, 86% in Guinea and Timor-Leste, 81% in Laos, 80% in Central African Republic. Refusing to submit to a husband's wishes is a common reason given for justification of violence in developing countries: for instance 62.4% of women in Tajikistan justify wife beating if the wife goes out without telling the husband; 68% if she argues with him; 47.9% if she refuses to have sex with him.\n\n\n==== Women and girls ====\n\nThe UN Population Fund found violence against women and girls to be one of the most prevalent human rights violations worldwide, stating that \"one in three women will experience physical or sexual abuse in her lifetime.\" Violence against women tends to be less prevalent in developed Western nations, and more normalized in the developing world.\nWife beating was made illegal nationally in the US by 1920. Although the exact rates are disputed, there is a large body of cross-cultural evidence that women are subjected to domestic violence significantly more often than men. In addition, there is broad consensus that women are more often subjected to severe forms of abuse and are more likely to be injured by an abusive partner, and this is exacerbated by economic or social dependence.\nThe 1993 UN Declaration on the Elimination of Violence against Women (DEVAW) states that \"violence against women is a manifestation of historically unequal power relations between men and women, which has led to domination over and discrimination against women by men and to the prevention of the full advancement of women, and that violence against women is one of the crucial social mechanisms by which women are forced into a subordinate position compared with men\".\nThe DEVAW classifies violence against women into three categories: that occurring in the family (domestic violence), that occurring within the general community, and that perpetrated or condoned by the State.\nThe Inter-American Convention on the Prevention, Punishment, and Eradication of Violence against Women defines violence against women as \"any act or conduct, based on gender, which causes death or physical, sexual or psychological harm or suffering to women, whether in the public or the private sphere\". Similarly with the DEVAW, it classifies violence against women into three categories, one of which is domestic violence – defined as violence against women which takes place \"within the family, domestic unit or within any other interpersonal relationship, whether or not the perpetrator shares or has shared the same residence with the woman\".\nThe Maputo Protocol of the African Charter on Human and Peoples' Rights adopted a broader definition, defining violence against women as: \"all acts perpetrated against women which cause or could cause them physical, sexual, psychological, and economic harm, including the threat to take such acts; or to undertake the imposition of arbitrary restrictions on or deprivation of fundamental freedoms in private or public life in peacetime and during situations of armed conflicts or of war\".\nThe Istanbul Convention states: \"'violence against women' is understood as a violation of human rights and a form of discrimination against women ...\" (Article 3 – Definitions). In the landmark case of Opuz v Turkey, the European Court of Human Rights held for the first time that gender-based domestic violence is a form of discrimination under the European Convention.\nAccording to one study, the percentage of women who have reported being physically abused by an intimate partner vary from 69% to 10% depending on the country. In the US, it is estimated that intimate partner violence accounts for 15% of all violent crime. Research by the Centers for Disease Control and Prevention in 2017 found that over half of all female homicides are committed by intimate partners, 98% of whom are men.\nFemicide is usually defined as the sex-based killing of women or girls by men, although the exact definitions vary. Feminist author Diana E. H. Russell first defined the term in 1976 as \"the killing of females by males because they are female.\" Femicides often occur in the context of domestic violence, such as honor killings or dowry killings. For statistical purposes, femicide is often defined as any killing of a woman. The top countries by rate of femicide are El Salvador, Jamaica, Guatemala, South Africa and Mexico (data from 2004 to 2009). However, in El Salvador and Colombia, which have a very high rate of femicide, only 3% of all femicides are committed by a current or former intimate partner, while in Cyprus, France, and Portugal former and current partners are responsible for more than 80% of all cases of femicide.\n\n\n==== Men and boys ====\n\nResearch on men and domestic violence focuses on men as both perpetrators and victims of violence, as well as on how to involve men and boys in anti-violence work. Domestic violence against men includes physical, emotional and sexual forms of abuse, including mutual violence. Male victims may be reluctant to get help for various reasons. One study investigated whether women who assaulted their male partners were more likely to avoid arrest even when the male contacts police, and found that, \"police are particularly unlikely to arrest women who assault their male partners.\" The reason being that they \"assume that the man can protect himself from his female partner and that a woman's violence is not dangerous unless she assaults someone other than her partner\". Another study concluded there is \"some support for qualitative research suggesting that court personnel are responsive to the gendered asymmetry of intimate partner violence, and may view female intimate violence perpetrators more as victims than offenders.\"\n\n\n=== Age groups ===\n\n\n==== Parents ====\n\nAbuse of parents by their children, also known as child-to-parent violence (CPV), is one of the most under-reported and under-researched subject areas in the field of psychology. Parents are quite often subject to levels of childhood aggression in excess of normal childhood aggressive outbursts, typically in the form of verbal or physical abuse. Parents feel a sense of shame and humiliation to have that problem, so they rarely seek help.\nParental abuse has been defined by Cottrell as \"any harmful act of a teenage child intended to gain power and control over a parent. The abuse can be physical, psychological, or financial\", and often takes places during the teen years (often from 12 to 17), but it can happen earlier than that. The effects of experiencing abuse from one's child can be profound. In the short term, ongoing parent abuse has been found to impact on a parent's and other family members' physical and psychological health, with specific negative emotions such as fear, shame, guilt and despair commonly reported.\nA child may become abusive if they have suffered some form of abuse themselves, although this may not always be the case. Parent abuse may derive not only from individualized issues, but also from structural societal and cultural factors.\n\n\n==== Adolescents and young adults ====\n\nAmong adolescents, researchers have primarily focused on heterosexual Caucasian populations. The literature indicates that rates are similar for the number of girls and boys in heterosexual relationships who report experiencing intimate-partner violence (IPV), or that girls in heterosexual relationships are more likely than their male counterparts to report perpetrating IPV. Ely et al. stated that unlike domestic violence in general, equal rates of IPV perpetration is a unique characteristic with regard to adolescent dating violence, and that this is \"perhaps because the period of adolescence, a special developmental state, is accompanied by sexual characteristics that are distinctly different from the characteristics of adult.\" Wekerle and Wolfe theorized that \"a mutually coercive and violent dynamic may form during adolescence, a time when males and females are more equal on a physical level\" and that this \"physical equality allows girls to assert more power through physical violence than is possible for an adult female attacked by a fully physically mature man.\" Sherry Hamby stated that horseplay and joking among adolescents and young adults is common and that \"a small but growing body of research indicates that females may be more likely to include this sort of joking around in responses to IPV questionnaires than males\", leading to an apparent gender parity in some studies.\nWhile the general literature indicates that adolescent boys and girls engage in IPV at about equal rates, females are more likely to use less dangerous forms of physical violence (e.g. pushing, pinching, slapping, scratching or kicking), while males are more likely to punch, strangle, beat, burn, or threaten with weapons. Males are also more likely to use sexual aggression, although both sexes are equally likely to pressure their partners into sexual activities. In addition, females are four times more likely to respond as having experienced rape and are more likely to suffer fatal injuries inflicted by their partners, or to need psychological help as a result of the abuse. Females are more likely to consider IPV a serious problem than are their male counterparts, who are more likely to disregard female-perpetrated IPV. Along with form, motivations for violence also vary by gender: females are likely to perpetrate violence in self-defense, while males are likely to perpetrate violence to exert power or control. The self-defense aspect is supported by findings that previous victimization is a stronger predictor of perpetration in females than in males. Other research indicates that boys who have been abused in childhood by a family member are more prone to IPV perpetration, while girls who have been abused in childhood by a family member are prone to lack empathy and self-efficacy, but the risks for the likelihood of IPV perpetration and victimization among adolescents vary and are not well understood. Hamby's 2018 literature review of 33 studies, using a scale that rules out the false positives of horseplay and joking, indicates that males report perpetrating significantly more violence than females.\n\n\n==== Children ====\n\nThere is a strong link between domestic violence and child abuse. Since domestic violence is a pattern of behavior, these incidences may increase in severity and frequency, resulting in an increased probability the children themselves will become victims. The estimated overlap between domestic violence and child abuse ranges from 30% to 50%.\nToday, corporal punishment of children by their parents remains legal in a majority of countries, but in Western countries that still allow the practice there are strict limits on what is permitted. The first country to outlaw parental corporal punishment was Sweden (parents' right to spank their own children was first removed in 1966), and it was explicitly prohibited by law from July 1979. As of 2021, corporal punishment of children is banned in all settings, including by parents, in 63 countries.\n\n\n=== Same-sex relationships ===\n\nHistorically, domestic violence has been seen as a heterosexual family issue and little interest has been directed at violence in same-sex relationships, but domestic violence does occur in same-sex relationships as well. The Encyclopedia of Victimology and Crime Prevention states, \"For several methodological reasons – nonrandom sampling procedures and self-selection factors, among others – it is not possible to assess the extent of same-sex domestic violence. Studies on abuse between gay couples usually rely on small convenience samples such as gay members of an association.\" Timothy Laurie and Hannah Stark write that \"There has been a persistent erasure of LGBTQIA+ identities in heteronormative framings of intimate partner violence, including the exclusion of sexual diversity from formative texts on coercive control.\"\nA 1999 analysis of nineteen studies of partner abuse concluded that \"research suggests that lesbians and gay men are just as likely to abuse their partners as heterosexual men.\" In 2011, the U.S. Centers for Disease Control and Prevention released the 2010 results of their National Intimate Partner and Sexual Violence Survey and report that 44% of gay women, 61% of bisexual women, and 35% of heterosexual women have experienced domestic violence. This same report states that 26% of homosexual men, 37% of bisexual men, and 29% of heterosexual men have experienced domestic violence. A 2013 study showed that 40.4% of self-identified gay women and 56.9% of bisexual women have reported being victims of partner violence. In 2014, national surveys indicated that anywhere from 25 to 50% of gay and bisexual males have experienced physical violence from a partner.\nSome sources indicate that gay couples experience domestic violence at the same frequency as heterosexual couples, while other state that domestic violence among gays and bisexuals might be higher than among heterosexuals, that gays and bisexuals are less likely to report domestic violence that has occurred in their intimate relationships than heterosexual couples are, or that gay female couples experience domestic violence less than heterosexual couples do. One study focusing on Hispanic men indicated that gay men are less likely to have been perpetrators or victims of domestic violence than heterosexual men but that bisexual men are more likely to have been both. By contrast, some researchers commonly assume that female-female couples experience domestic violence at the same rate as heterosexual couples, and have been more cautious when reporting domestic violence among male-male couples.\nHomosexual relationships have been identified as a risk factor for abuse in certain populations. Nonheterosexuals in some parts of the world have very little legal protection from domestic violence, because homosexuality is criminalized (as of 2014, same-sex sexual acts are punishable by imprisonment in 70 countries and by death in another 5 countries) and these legal prohibitions prevent victims of domestic violence from reporting the abuse to authorities.\nPeople in same-sex romantic relationships face special obstacles in dealing with the issues that some researchers have labeled the double closet. A 1997 Canadian study by Mark W. Lehman suggests similarities include frequency (approximately one in every four couples); manifestations (emotional, physical, financial, etc.); coexistent situations (unemployment, substance abuse, low self-esteem); victims' reactions (fear, feelings of helplessness, hypervigilance); and reasons for staying (love, can work it out, things will change, denial). Studies conducted by Emory University in 2014 identified 24 triggers for partner violence through web-based surveys, ranging from drugs and alcohol to safe-sex discussions. A general theme of power and control seems to underlie abuse in both heterosexual and homosexual relationships.\nAt the same time, significant differences, unique issues, and deceptive myths are typically present. Lehman, regarding his 1997 survey, points to added discrimination and fears that gay people may face. This includes potential dismissal by police and some social services, a lack of support from peers, fear of attracting stigma toward the gay community, the impact of an HIV/AIDS status in keeping romantic partners together (due to health-care insurance/access, or guilt), threat of outing, and encountering supportive services that are targeted, or structured for the needs of heterosexual women, and may not meet the needs of homosexuals. This service structure can make nonheterosexual victims feel even more isolated and misunderstood than they may already because of their minority status. Lehman, however, stated that \"due to the limited number of returned responses and non-random sampling methodology the findings of this work are not generalizable beyond the sample\" of 32 initial respondents and final 10 who completed the more in-depth survey. Particularly, sexual stressors and an HIV/AIDS status have emerged as significant differences in same-sex partner violence.\n\n\n== Management ==\n\nManagement of domestic violence may take place through medical services, law enforcement, counseling, and other forms of prevention and intervention. Participants in domestic violence may require medical treatment, such as examination by a family physician, other primary care provider, or emergency room physicians.\nCounseling is another means of managing the effects of domestic violence. For the victim of abuse, counseling may include an assessment of the presence, extent and types of abuse. A lethality assessment is a tool that can assist in determining the best course of treatment for a client, as well as helping the client to recognize dangerous behaviors and more subtle abuse in their relationship. In a study of victims of domestic violence-related attempted homicide, only about one-half of the participants recognized that their perpetrator was capable of killing them, as many domestic violence victims minimize the true seriousness of their situation. Another important component is safety planning, which allows the victim to plan for dangerous situations they may encounter, and is effective regardless of their decision on whether they remain with their perpetrator.\nCounseling may be used by offenders to minimize the risk of future domestic violence, or to stop the violence and repair the harm it has caused. Most commonly, to date, convicted or self-referring offenders undertake programmes for perpetrators of intimate partner violence. These are delivered in a group format, one or two hours per week, over a set time period. Programme facilitators guide participants through a curriculum of adult education-style modules, which draw on a variety of therapeutic approaches, but predominantly cognitive behavioural therapy and psycho-education. A debate on the effectiveness of these programmes is ongoing. While some partners and ex-partners of offenders have experienced improvements in their situation, others have not, and there also appears to be a risk of doing harm. Along with using group work, there are other approaches that incorporate individual and conjoint conversations to help stop the violence and restore the victims' safety and respect.\nPrevention and intervention includes ways to prevent domestic violence by offering safe shelter, crisis intervention, advocacy and education and prevention programs. Community screening for domestic violence can be more systematic in health-care settings, emergency departments, behavioral health settings, court systems and in cases of violence against non-humans. Tools are being developed to facilitate domestic violence screening such as mobile applications. The Duluth Model or Domestic Abuse Intervention Project is a program developed to reduce domestic violence against women, which is the first multi-disciplinary program designed to address the issue of domestic violence by coordinating the actions of a variety of agencies dealing with domestic conflict.\nDomestic violence hotlines offer advice, support and referral services to those in abusive relationships.\nSpecialized domestic violence courts have been increasingly used since the 1980s to adjudicate domestic violence cases in the United States.\n\n\n== Prevention ==\n\nThere exist several strategies that are being used to attempt to prevent or reduce domestic violence. It is important to assess the effectiveness of a strategy that is being implemented.\n\nReforming the legislation in order to ensure that domestic violence falls under the scope of the law is important. This may imply repealing existing laws which discriminate against women: according to the WHO, \"when the law allows husbands to physically discipline wives, implementing a programme to prevent intimate partner violence may have little impact\". Marriage laws are also important; \"women should also be able to enter freely into a marriage or to leave it, to obtain financial credit, and to own and administer property.\" Abolishing or restricting the offering and receiving of dowry and bride price and scrutinizing the impact of these transactions on the legislative decisions regarding domestic violence is also important. UN Women has stated that the legislation should ensure that \"a perpetrator of [domestic violence], including marital rape, cannot use the fact that he paid bride price as a defence to a [domestic violence] charge\".\nGender norms that promote the inferiority of women may lead to the abuse of women by intimate partners. The WHO writes that, \"Dismantling hierarchical constructions of masculinity and femininity predicated on the control of women, and eliminating the structural factors that support inequalities are likely to make a significant contribution to preventing intimate partner and sexual violence\".\nAccording to the Centers for Disease Control and Prevention, \"A key strategy in preventing [domestic violence] is the promotion of respectful, nonviolent relationships through individual, community, and societal level change.\" Early intervention programs, such as school-based programs to prevent dating violence are also effective. Children who grow up in violent homes may be led to believe that such behavior is a normal part of life, therefore it is important to challenge such attitudes when they are present among these children.\nThe UN Sustainable Development Goal 16 has a target to end all forms of violence including domestic violence through global advocacy and demand for effective institutions. The joint UN–EU Spotlight initiative was launched in 2016 to advance this goal worldwide with focus on developing countries and regions. The Spotlight Initiative is embraced by all implementing partners as critical to economic and political progress in both the implementing and targeted societies.\n\n\n== Remembrance ==\nIn Canada purple benches installed in public places, known as \"Barb's Benches\", honour the memory of victims murdered through domestic and family violence. The first such bench was erected in 2015 to mark the 25th anniversary of the murder of DV victim Barb Ballie by her husband. Similar memorials have been installed in Australia.\n\n\n== See also ==\n\n\n== Explanatory notes ==\n\n\n== Citations ==\n\n\n== Cited sources ==\nBartlett, Katherine T., Rhode, Deborah L., Grossman, Joanna L. (2013). Gender and Law: Theory, Doctrine, Commentary (6th ed.). Aspen Publishers. ISBN 978-1-4548-1765-9.\n\n\n== Further reading ==\n\n\n== External links ==\n\nWorld Report on Violence Against Children, Secretary-General of the UN\nHidden in Plain Sight: A statistical analysis of violence against children, UNICEF.\nProhibiting Violent Punishment of Girls and Boys: A key element in ending family violence Archived August 17, 2016, at the Wayback Machine, Save the Children\nHot Peach Pages international directory of domestic violence agencies with abuse information in over 100 languages\nSearchable database of domestic violence shelters and programs in the US and links to informative articles",
+     "revisions": [
+      {
+       "revid": 1385938831,
+       "parentid": 1385639873,
+       "timestamp": "2026-11-16T01:22:37Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-22T23:52:19Z",
+     "lastrevid": 1385938831,
+     "length": 351486,
+     "fullurl": "https://en.wikipedia.org/wiki/Domestic_violence",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Domestic_violence&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Domestic_violence"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=18978563&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 18978563,
+       "ns": 0,
+       "title": "Domestic violence",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:\"'"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Abbr"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Abbreviation"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Abuse"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Africa topic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ambox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Anchor"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Asia topic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Blockquote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Blockquote/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:CS1 config"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Catalog lookup link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Category handler"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cbignore"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite act"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite conference"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite encyclopedia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite journal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite news"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite report"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite tech report"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite thesis"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Clarify"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-begin"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-begin/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-break"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-end"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Columns-list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Columns list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Commons category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Albania"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Austria"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Azerbaijan"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Bahamas"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Belize"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Bolivia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Canada"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Colombia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Croatia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Czech Republic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Dominican Republic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data El Salvador"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Finland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data France"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Germany"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Guatemala"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Guyana"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Honduras"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Hungary"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Ireland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Latvia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Lithuania"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Macau"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Mexico"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Monaco"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Mongolia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Morocco"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Myanmar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data New Zealand"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Oman"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Panama"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Romania"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Saint Kitts and Nevis"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Slovakia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Slovenia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Spain"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Sweden"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Switzerland"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Country data Venezuela"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Criminal law"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cs1 config"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DMCA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category (articles)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Deprecated archive"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Domestic violence"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Double+single"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Engvar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Europe topic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FULLROOTPAGENAME"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Family"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix-span"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flag list/core"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flaglist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flaglist/core"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flat list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flatlist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Further"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Google books"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Greater color contrast ratio"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Horizontal list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ICD10"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ICD11"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ICD9"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISBN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:If empty"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Infobox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Infobox/styles-images.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Infobox medical condition"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Iso2country"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Iso2country/article"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Iso2country/data"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Law sidebar style/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Legend"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Legend/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Library link about"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Library resources box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Longitem"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Medical resources"
+        },
+        {
+         "ns": 10,
+         "title": "Template:NCJ"
+        },
+        {
+         "ns": 10,
+         "title": "Template:National Criminal Justice reference"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navboxes"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Nbs"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ncj"
+        },
+        {
+         "ns": 10,
+         "title": "Template:North America topic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ns has subpages"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Oceania topic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Owidslider"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:R/superscript"
+        },
+        {
+         "ns": 10,
+         "title": "Template:R/where"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Redirect2"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refbegin"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refbegin/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refend"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reference page"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Rp"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:See also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Self-published inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:South America topic"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Spaces"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sticky header"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sticky header/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sz"
+        },
+        {
+         "ns": 10,
+         "title": "Template:TOC limit"
+        },
+        {
+         "ns": 10,
+         "title": "Template:TOC limit/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Table alignment"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Table alignment/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Template other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ubl"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Unbulleted list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Undue weight"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Use mdy dates"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Violence against children"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Violence against men"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Violence against women"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wdib"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Webarchive"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Who"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

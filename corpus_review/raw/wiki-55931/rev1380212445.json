@@ -1,0 +1,332 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Chronology",
+ "retrieved_at": "2026-11-24T10:28:15+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 55931,
+     "ns": 0,
+     "title": "Chronology",
+     "extract": "Chronology (from Latin chronologia, from Ancient Greek χρόνος, chrónos, 'time'; and -λογία, -logia) is the science of arranging events in their order of occurrence in time, such as in a timeline or other sequence of events. It is also \"the determination of the actual temporal sequence of past events\".\nChronology is part of periodization. It is also part of the discipline of history, including Earth history, the earth sciences, and study of the geologic time scale.\n\n\n== Related fields ==\nChronology is the science of locating historical events in time. It relies mostly upon chronometry, which is also known as timekeeping, and historiography, which examines the writing of history and the use of historical methods. Radiocarbon dating estimates the age of formerly living things by measuring the proportion of carbon-14 isotope in their carbon content. Dendrochronology estimates the age of trees by correlation of the various growth rings in their wood to known year-by-year reference sequences in the region to reflect year-to-year climatic variation. Dendrochronology is used in turn as a calibration reference for radiocarbon dating curves.\n\n\n== Calendar and era ==\n\nThe familiar terms calendar and era (within the meaning of a coherent system of numbered calendar years) concern two complementary fundamental concepts of chronology. For example, during eight centuries the calendar belonging to the Christian era, which era was taken in use in the 8th century by Bede, was the Julian calendar, but after the year 1582 it was the Gregorian calendar. Dionysius Exiguus (about the year 500) was the founder of that era, which is nowadays the most widespread dating system on earth. An epoch is the date (year usually) when an era begins.\n\n\n=== Ab Urbe condita era ===\n\nAb Urbe condita is Latin for \"from the founding of the City (Rome)\", traditionally set in 753 BC. It was used to identify the Roman year by a few Roman historians. Modern historians use it much more frequently than the Romans themselves did; the dominant method of identifying Roman years was to name the two consuls who held office that year. Before the advent of the modern critical edition of historical Roman works, AUC was indiscriminately added to them by earlier editors, making it appear more widely used than it actually was.\nIt was used systematically for the first time only about the year 400, by the Iberian historian Orosius. Pope Boniface IV, in about the year 600, seems to have been the first who made a connection between this era and Anno Domini. (AD 1 = AUC 754.)\n\n\n=== Astronomical era ===\n\nDionysius Exiguus' Anno Domini era (which contains only calendar years AD) was extended by Bede to the complete Christian era (which contains, in addition all calendar years BC, but no year zero). Ten centuries after Bede, the French astronomers Philippe de la Hire (in the year 1702) and Jacques Cassini (in the year 1740), purely to simplify certain calculations, put the Julian Dating System (proposed in the year 1583 by Joseph Scaliger) and with it an astronomical era into use, which contains a leap year zero, which precedes the year 1 (AD).\n\n\n== Prehistory ==\nWhile of critical importance to the historian, methods of determining chronology are used in most disciplines of science, especially astronomy, geology, paleontology and archaeology.\nIn the absence of written history, with its chronicles and king lists, late 19th century archaeologists found that they could develop relative chronologies based on pottery techniques and styles. In the field of Egyptology, William Flinders Petrie pioneered sequence dating to penetrate pre-dynastic Neolithic times, using groups of contemporary artefacts deposited together at a single time in graves and working backwards methodically from the earliest historical phases of Egypt. This method of dating is known as seriation.\nKnown wares discovered at strata in sometimes quite distant sites, the product of trade, helped extend the network of chronologies. Some cultures have retained the name applied to them in reference to characteristic forms, for lack of an idea of what they called themselves: \"The Beaker People\" in northern Europe during the 3rd millennium BCE, for example. The study of the means of placing pottery and other cultural artifacts into some kind of order proceeds in two phases, classification and typology: Classification creates categories for the purposes of description, and typology seeks to identify and analyse changes that allow artifacts to be placed into sequences.\nLaboratory techniques developed particularly after mid-20th century helped constantly revise and refine the chronologies developed for specific cultural areas. Unrelated dating methods help reinforce a chronology, an axiom of corroborative evidence. Ideally, archaeological materials used for dating a site should complement each other and provide a means of cross-checking. Conclusions drawn from just one unsupported technique are usually regarded as unreliable.\n\n\n== Synchronism ==\nThe fundamental problem of chronology is to synchronize events. By synchronizing an event it becomes possible to relate it to the current time and to compare the event to other events. Among historians, a typical need is to synchronize the reigns of kings and leaders in order to relate the history of one country or region to that of another. For example, the Chronicon of Eusebius (325 A.D.) is one of the major works of historical synchronism. This work has two sections. The first contains narrative chronicles of nine different kingdoms: Chaldean, Assyrian, Median, Lydian, Persian, Hebrew, Greek, Peloponnesian, Asian, and Roman. The second part is a long table synchronizing the events from each of the nine kingdoms in parallel columns.\nBy comparing the parallel columns, the reader can determine which events were contemporaneous, or how many years separated two different events. To place all the events on the same time scale, Eusebius used an Anno Mundi (A.M.) era, meaning that events were dated from the supposed beginning of the world as computed from the Book of Genesis in the Hebrew Pentateuch. According to the computation Eusebius used, this occurred in 5199 B.C. The Chronicon of Eusebius was widely used in the medieval world to establish the dates and times of historical events. Subsequent chronographers, such as George Syncellus (died circa 811), analyzed and elaborated on the Chronicon by comparing with other chronologies. The last great chronographer was Joseph Justus Scaliger (1540-1609) who reconstructed the lost Chronicon and synchronized all of ancient history in his two major works, De emendatione temporum (1583) and Thesaurus temporum (1606). Much of today's historical dating and chronology of the ancient world derive from these two works. Scaliger invented the concept of the Julian day, which is still used as the standard unified scale of time for both historians and astronomers.\nIn addition to the literary methods of synchronism used by traditional chronographers such as Eusebius, Syncellus and Scaliger, it is possible to synchronize events by archaeological or astronomical means. For example, the Eclipse of Thales, described in the first book of Herodotus can potentially be used to date the Lydian War because the eclipse took place during the middle of an important battle in that war. Likewise, various eclipses and other astronomical events described in ancient records can be used to astronomically synchronize historical events. Another method to synchronize events is the use of archaeological findings, such as pottery, to do sequence dating.\n\n\n== See also ==\n\n\n== Notes ==\n\n\n== References ==\nHegewisch, D. H., & Marsh, J. (1837). Introduction to historical chronology. Burlington [Vt.]: C. Goodrich.\nB. E. Tumanian, \"Measurement of Time in Ancient and Medieval Armenia,\" Journal for the History of Astronomy 5, 1974, pp. 91–98.\nKazarian, K. A., \"History of Chronology by B. E. Tumanian,\" Journal for the History of Astronomy, 4, 1973, p. 137\nPorter, T. M., \"The Dynamics of Progress: Time, Method, and Measure\". The American Historical Review, 1991.\n\n\n== Further reading ==\n\n\n=== Published in the 18th–19th centuries ===\nWeeks, J. E. (1701). The gentleman's hour glass; or, An introduction to chronology; being a plain and compendious analysis of time. Dublin: James Hoey.\nHodgson, J., Hinton, J., & Wallis, J. (1747). An introduction to chronology:: containing an account of time; also of the most remarkable cycles, epoch's, era's, periods, and moveable feasts. To which is added, a brief account of the several methods proposed for the alteration of the style, the reforming the calendar, and fixing the true time of the celebration of Easter. London: Printed for J. Hinton, at the King's Arms in St Paul's Church-yard.\nSmith, T. (1818). An introduction to chronology. New York: Samuel Wood.\n\n\n=== Published in the 20th century ===\nKeller, H. R. (1934). The dictionary of dates. New York: The Macmillan company.\nPoole, R. L., & Poole, A. L. (1934). Studies in chronology and history. Oxford: Clarendon Press.\nLanger, W. L., & Gatzke, H. W. (1963). An encyclopedia of world history, ancient, medieval and modern, chronologically arranged. Boston: Houghton Mifflin.\nMomigliano, A. \"Pagan and Christian historiography in the Fourth Century A.D.\" in A. Momigliano, ed., The conflict between paganism and Christianity in the Fourth Century, The Clarendon Press, Oxford, 1963, pp. 79–99\nWilliams, N., & Storey, R. L. (1966). Chronology of the modern world: 1763 to the present time. London: Barrie & Rockliffe.\nSteinberg, S. H. (1967). Historical tables: 58 B.C.-A.D. 1965. London: Macmillan.\nFreeman-Grenville, G. S. P. (1975). Chronology of world history: a calendar of principal events from 3000 BC to AD 1973. London: Collings.\nNeugebauer, O. (1975). A history of ancient mathematical astronomy Springer-Verlag.\nBickerman, E. J. (1980). The chronology of the ancient world. London: Thames and Hudson.\nWhitrow, G. J. (1990). Time in history: views of time from prehistory to the present day. Oxford: Oxford Univ. Press.\nAitken, M. (1990). Science-based dating in archaeology. London: Thames and Hudson.\nRichards, E. G. (1998). Mapping time: the calendar and history. Oxford University Press.\n\n\n=== Published in the 21st century ===\nKoselleck, R. \"Time and history.\" The practice of conceptual history: timing history, spacing concepts. Palo Alto: Stanford University Press, 2002.\nRonald H. Fritze; et al. (2004). \"Chronologies, calendars, and lists of rulers\". Reference sources in history: an introductory guide (2nd ed.). ABC-CLIO. pp. 4+. ISBN 978-0-87436-883-3.\nOlena V. Smyntyna (2009). \"Chronology\". In H. James Birx (ed.). Encyclopedia of time: science, philosophy, theology, & culture. Sage. ISBN 978-1-4129-4164-8.\nDaniel Rosenberg; Anthony Grafton (2009). Cartographies of time: a history of the timeline. New York: Princeton Architectural Press. ISBN 9781568987637.\n\n\n== External links ==\n\nDating the Past (archived 29 May 2005)\nPragmatic Bayesians: a decade of integrating radiocarbon dates in chronological models (archived 5 April 2005) from the University of Sheffield at the Internet Archive. Accessed 2008-01-04.\nOpen Library. Works related to chronology\nHerbermann, Charles, ed. (1913). \"General Chronology\" . Catholic Encyclopedia. New York: Robert Appleton Company.\nChattopadhyay, Subhasis. Chronicity and Temporality: A Revisionary Hermeneutics of Time in Prabuddha Bharata or Awakened India 120 (10):606–609 (2015). ISSN 0032-6178.",
+     "revisions": [
+      {
+       "revid": 1380212445,
+       "parentid": 1377525220,
+       "timestamp": "2026-10-14T12:48:57Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-22T23:49:24Z",
+     "lastrevid": 1380212445,
+     "length": 16490,
+     "fullurl": "https://en.wikipedia.org/wiki/Chronology",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Chronology&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Chronology"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=55931&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 55931,
+       "ns": 0,
+       "title": "Chronology",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:About"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ambox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:C"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Category-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Category link without namespace"
+        },
+        {
+         "ns": 10,
+         "title": "Template:CathEncy"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Chronology"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite Catholic Encyclopedia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite EB1911"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite encyclopedia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite wikisource/make link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-1-of-2"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-2"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-2-of-2"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-begin"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-begin/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-break"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-end"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Find sources mainspace"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flat list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flatlist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Gloss"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Historiography"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Horizontal list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISSN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:If empty"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ill"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Interlanguage link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:More citations needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox with collapsible groups"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Normalwraplink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Redirect"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Time Topics"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Time topics"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Webarchive"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wiktionary"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wraplink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        },
+        {
+         "ns": 10,
+         "title": "Template:\\"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

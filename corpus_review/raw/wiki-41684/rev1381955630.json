@@ -1,0 +1,276 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Security",
+ "retrieved_at": "2026-11-24T10:12:00+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 41684,
+     "ns": 0,
+     "title": "Security",
+     "extract": "Security is protection from, or resilience against, potential harm (or other unwanted coercion). Beneficiaries (technically referents) of security may be persons and social groups, objects and institutions, ecosystems, or any other entity or phenomenon vulnerable to unwanted change. \n\nSecurity mostly refers to protection from hostile forces, but it has a wide range of other senses: for example, as the absence of harm (e.g., freedom from want); as the presence of an essential good (e.g., food security); as resilience against potential damage or harm (e.g. secure foundations); as secrecy (e.g., a secure telephone line); as containment (e.g., a secure room or cell); and as a state of mind (e.g., emotional security).\nSecurity is both a feeling and a state of reality. One might feel secure when one is not actually so; or might feel insecure despite being safe. This distinction is usually not very clear to express in the English language.\nThe term is also used to refer to acts and systems whose purpose may be to provide security (security company, security police, security forces, security service, security agency, security guard, cyber security systems, security cameras, remote guarding). Security can be physical and virtual.\n\n\n== Etymology ==\nThe word 'secure' entered the English language in the 16th century. It is derived from Latin securus, meaning freedom from anxiety: se (without) + cura (care, anxiety).\n\n\n== Overview ==\n\n\n=== Referent ===\nA security referent is the focus of a security policy or discourse; for example, a referent may be a potential beneficiary (or victim) of a security policy or system.\nSecurity referents may be persons or social groups, objects, institutions, ecosystems, or any other phenomenon vulnerable to unwanted change by the forces of its environment. The referent in question may combine many referents in the same way that, for example, a nation-state is composed of many individual citizens.\n\n\n=== Context ===\nThe security context is the relationships between a security referent and its environment. From this perspective, security and insecurity depend first on whether the environment is beneficial or hostile to the referent and also on how capable the referent is of responding to their environment in order to survive and thrive.\n\n\n=== Capabilities ===\nThe means by which a referent provides for security (or is provided for) vary widely. They include, for example:\n\nCoercive capabilities, including the capacity to project coercive power into the environment (e.g., aircraft carriers, handguns, firearms);\nProtective systems (e.g., lock, fence, wall, antivirus software, air defence system, armour)\nWarning systems (e.g., alarm, radar)\nDiplomatic and social action intended to prevent insecurity from developing (e.g. conflict prevention and transformation strategies); and\nPolicy intended to develop the lasting economic, physical, ecological, and other conditions of security (e.g., economic reform, ecological protection, progressive demilitarization, militarization).\n\n\n=== Effects ===\nAny action intended to provide security may have multiple effects. An action may have a wide benefit, enhancing security for several or all security referents in the context; alternatively, the action may be effective only temporarily, benefit one referent at the expense of another, or be entirely ineffective or counterproductive.\n\n\n=== Contested approaches ===\nApproaches to security are contested and the subject of debate. For example, in debate about national security strategies, some argue that security depends principally on developing protective and coercive capabilities in order to protect the security referent in a hostile environment (and potentially to project that power into its environment, and dominate it to the point of strategic supremacy). Others argue that security depends principally on building the conditions in which equitable relationships can develop, partly by reducing antagonism between actors, ensuring that fundamental needs can be met, and also ensuring that differences of interest can be negotiated effectively.\n\n\n== Security contexts (examples) ==\nThe table shows some of the main domains where security concerns are prominent.\n\nThe range of security contexts is illustrated by the following examples (in alphabetical order):\n\n\n=== Computer security ===\n\nComputer security, also known as cybersecurity or IT security, refers to the security of computing devices such as computers and smartphones, as well as computer networks such as private and public networks, and the Internet. The field has growing importance due to the increasing reliance on computer systems in most societies. It concerns the protection of hardware, software, data, people, and also the procedures by which systems are accessed. The means of computer security include the physical security of systems and the security of information held on them.\n\n\n=== Corporate security ===\n\nCorporate security refers to the resilience of corporations against espionage, theft, damage, and other threats. The security of corporations has become more complex as reliance on IT systems has increased, and their physical presence has become more highly distributed across several countries, including environments that are, or may rapidly become, hostile to them.\n\n\n=== Environmental security ===\n\nEnvironmental security, also known as ecological security, refers to the integrity of ecosystems and the biosphere, particularly in relation to their capacity to sustain a diversity of life-forms (including human life). The security of ecosystems has attracted greater attention as the impact of ecological damage by humans has grown.\n\n\n=== Home security ===\n\nHome security normally refers to the security systems used on a property used as a dwelling (commonly including doors, locks, alarm systems, lighting, fencing); and personal security practices (such as ensuring doors are locked, alarms are activated, windows are closed etc.)\n\n\n=== Human security ===\n\nHuman security is an emerging paradigm that, in response to traditional emphasis on the right of nation-states to protect themselves, has focused on the primacy of the security of people (individuals and communities). The concept is supported by the United Nations General Assembly, which has stressed \"the right of people to live in freedom and dignity\" and recognized \"that all individuals, in particular vulnerable people, are entitled to freedom from fear and freedom from want\".\n\n\n=== Information security ===\n\nInformation security refers to the security of information in any form. Spoken, written, digital, networked, technological, and procedural forms of information are all examples that may be covered in an information security management scheme. Computer security, IT security, ICT security, and network security are thus all subdomains of information security.\n\n\n=== National security ===\n\nNational security refers to the security of a nation-state, including its people, economy, and institutions. In practice, state governments rely on a wide range of means, including diplomacy, economic power, and military capabilities.\n\n\n=== Resource security ===\n\n\"Resource security\" refers to the political and commercial objective of ensuring that supplies of materials needed for the production of goods and the satisfaction of human needs can be reliably sustained into the future. It involves protecting the supply of such resources as water, energy, food and industrial raw materials from risks of global depletion and risks to national supply incurred by trade restrictions, government or terrorist interference or market failures. While critical raw materials such as rare earth minerals are an important focus of resource security planning, resource security covers a broader range of resources. Food security, ensuring that a reliable supply of, and access to, safe and nutritious food, and energy security are important aspects of resource security. Food security is gaining in importance as the world's population has grown and productive land has diminished through overuse and climate change.\n\nThe UK government published a Resource Security Action Plan for England in March 2012, subtitled \"Making the most of valuable resources\", responding to concerns raised by businesses and business leaders such as the Confederation of British Industry (CBI) and the Engineering Employers' Federation (EEF), and work in this field undertaken by the House of Commons Science and Technology Committee. The action plan was an interdepartmental initiative for which the Department for Environment, Food and Rural Affairs (DEFRA) took the lead role as first point of contact for business enquiries. \n\nGovernment and business concerns related to \"a range of renewable and non-renewable resources\", concentrating on those not already covered by energy security and food security measures, and especially sought to protect the supply of certain specific metals and materials under supply pressure. A generalised fear of resource insufficiency was felt to be inappropriate: thus Vince Cable, then Secretary of State for Business Innovation and Skills, spoke in December 2011 about a public policy approach to resource management:It is over 200 years since the Reverend Malthus first predicted that population growth would inevitably outrun the capacity of the land to provide enough food. In the years since, the effects of human ingenuity and new trading routes have shown him to be wrong—though not entirely. Fish depletion is a classic Malthusian problem and is sadly resulting in some irreversible damage to stocks. The sperm whale was driven to near extinction by the demand for blubber to light the pre-electric world. But for the most part resource pessimism has been misplaced. Similarly the Action Plan notes that in general the issue of \"resource security\" is not concerned with \"scarcity\" of resources but with availability, supply constraints and the potential financial and environmental costs of opening up new sources of supply.\nEEF, the UK's manufacturers' representation organisation (now Make UK) issued a report in 2014 entitled Materials for Manufacturing: Safeguarding Supply, along with an appeal to the government seeking action to protect the country's supply of essential materials. The report highlighted \"over-reliance on China for strategic supplies\" as a key issue. The EEF and other partners argued that an \"Office of Resource Management\" within government \"could strategically co-ordinate action across Whitehall\". The office would form part of the Department for Business, Innovation and Skills and maintain an overview of the risks to resource security.\n\n\n== Perceptions of security ==\nSince it is not possible to know with precision the extent to which something is 'secure' (and a measure of vulnerability is unavoidable), perceptions of security vary, often greatly. For example, a fear of death by earthquake is common in the US, but slipping on the bathroom floor kills more people; and in France, the UK, and the US, there are far fewer deaths caused by terrorism than there are women killed by their partners in the home.\nAnother problem of perception is the common assumption that the mere presence of a security system (such as armed forces or antivirus software) implies security. For example, two computer security programs installed on the same device can prevent each other from working properly, while the user assumes that he or she benefits from twice the protection that only one program would afford.\nSecurity theater is a critical term for measures that change perceptions of security without necessarily affecting security itself. For example, visual signs of security protections, such as a home that advertises its alarm system, may deter an intruder, whether or not the system functions properly. Similarly, the increased presence of military personnel on the streets of a city after a terrorist attack may help to reassure the public, whether or not it diminishes the risk of further attacks.\n\n\n== Recurring concepts ==\nCertain concepts recur throughout different fields of security:\n\nAccess control – the selective restriction of access to a place or other resource.\nAssurance – an expression of confidence that a security measure will perform as expected.\nAuthorization – the function of specifying access rights/privileges to resources related to information security and computer security in general and to access control in particular.\nCipher – an algorithm that defines a set of steps to encrypt or decrypt information so that it is incomprehensible.\nCountermeasure – a means of preventing an act or system from having its intended effect.\nDefense in depth – a school of thought holding that a wider range of security measures will enhance security.\nExploit (noun) – a means of capitalizing on a vulnerability in a security system (usually a cyber-security system).\nIdentity management – enables the right individuals to access the right resources at the right times and for the right reasons.\nPassword – secret data, typically a string of characters, usually used to confirm a user's identity.\nResilience – the degree to which a person, community, nation or system is able to resist adverse external forces.\nRisk – a possible event which could lead to damage, harm, or loss.\nSecurity management – identification of an organization's assets (including people, buildings, machines, systems and information assets), followed by the development, documentation, and implementation of policies and procedures for protecting these assets.\nSecurity seal\nThreat – a potential source of harm.\nVulnerability – the degree to which something may be changed (usually in an unwanted manner) by external forces.\n\n\n== See also ==\nPeace\nSafety\nSecurity increase\nSecurity risk\nSecurity convergence\nGordon–Loeb model for cyber security investments\n\n\n== Notes ==\n\n\n== References ==\n\n\n== External links ==\n Media related to Security at Wikimedia Commons",
+     "revisions": [
+      {
+       "revid": 1381955630,
+       "parentid": 1369200641,
+       "timestamp": "2026-10-25T20:23:37Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-17T19:23:31Z",
+     "lastrevid": 1381955630,
+     "length": 25770,
+     "fullurl": "https://en.wikipedia.org/wiki/Security",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Security&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Security"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=41684&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 41684,
+       "ns": 0,
+       "title": "Security",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:Also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Blockquote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Blockquote/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite magazine"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite news"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-begin"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-begin/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-break"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-end"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Col-start"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Commons category-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dead link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Efn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:If empty"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Notelist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:OGL-attribution"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Other uses"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Quote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:R/superscript"
+        },
+        {
+         "ns": 10,
+         "title": "Template:R/where"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Redirect"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reference page"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Risk management"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Rp"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SecurityType"
+        },
+        {
+         "ns": 10,
+         "title": "Template:See also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikiquote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

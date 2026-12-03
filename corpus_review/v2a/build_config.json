@@ -1,0 +1,127 @@
+{
+ "version": "v2-A",
+ "corpus_id": "ext-7f5a4fe828",
+ "release_record": "Corpus v2-a (2026-11-27): v1(v6-pure2 ext-d61ec9ca52, 299문서 27,930청크) + 승인 38 source(Rebus Philosophy of Religion, Hominini, ISBB 2019, Research Methods in Psychology 3판, Cummings Abnormal Psychology, NARA 독립선언문·권리장전·수정조항 11-27, American Yawp 1판 30장). 337문서 34,223청크. CONAN 2022·NARA 헌법 원문 제외. DB: chroma_db_v2a/ (Baseline chroma_db/는 v1 그대로). 새 임베딩 6,293청크 1,116,314토큰 $0.022326. 기록 records/corpus_build/corpus_v7/, records/corpus_v2_build_20261127/",
+ "release_created_at": "2026-11-27T03:08:26+0900",
+ "db_directory(저장소 미포함)": "chroma_db_v2a",
+ "collection_settings_read_from_sqlite": {
+  "external_corpus": {
+   "dimension": 1024,
+   "embedder": "solar-embedding-2",
+   "chunker": "fixed 800/150",
+   "kind": "external_docs"
+  },
+  "ewha_fixed800": {
+   "dimension": 1024,
+   "source_index": "index/ewha_fixed800",
+   "index_meta": {
+    "name": "ewha_fixed800",
+    "source": "data/ewha.pdf",
+    "source_sha256": "2fd1a611a2ffa793e645e5380659cfd8ba7f59f47166f84a8ca59085f3e7851d",
+    "chunker": {
+     "type": "fixed_pure",
+     "size": 800,
+     "overlap": 150,
+     "stride": 650,
+     "boundary_aware": false,
+     "strip_headers": true
+    },
+    "embedder": "solar-embedding-2",
+    "passage_model": "solar-embedding-2-passage",
+    "normalize": "none (Upstage 원본 벡터 그대로, 검색은 cosine)",
+    "embedding_usage": {
+     "tokens": 47772,
+     "requests": 3,
+     "usd_at_0.02_per_1M": 0.000955
+    },
+    "n_chunks": 75,
+    "dim": 1024,
+    "created_at": "2026-11-26 01:53:46"
+   }
+  }
+ },
+ "chunking": {
+  "configured": {
+   "type": "fixed_pure",
+   "size": 800,
+   "overlap": 150,
+   "stride": 650,
+   "function": "rag.corpus.chunk_fixed (순수 고정 길이: start=0,650,1300,…에서 정확히 800자, 줄·문단·제목 경계 무시, 공백 자르지 않음, 끝에 닿으면 멈춤)",
+   "previous": "2026-11-26 이전 릴리스(~ext-6109bf8a57)는 type fixed = rag.corpus.chunk_fixed_linebreak_v1 (줄 경계 우선, 실제 겹침 0~150자)"
+  },
+  "actual_measured_from_snapshot": {
+   "chunk_chars": {
+    "min": 151,
+    "max": 800,
+    "mean": 796.8,
+    "exactly_800": 33886,
+    "shorter_than_800": 337,
+    "longer_than_800": 0
+   },
+   "overlap_check": {
+    "consecutive_pairs": 33886,
+    "pairs_with_exact_150_overlap(800자 청크의 뒤 150자 == 다음 청크 앞 150자)": 33886,
+    "mismatch_examples": []
+   }
+  }
+ },
+ "parsing_rules_by_count": {
+  "yawp-html-v1": 30,
+  "pdf-v6r": 1,
+  "pdf-outline-v2c": 7,
+  "text-v1": 3,
+  "pressbooks-html-v2": 2,
+  "pressbooks-html-v1": 1,
+  "pdf-v6 (박스 안 그림 설명 유지, Source(s)": 11,
+  "pdf-outline-v1": 1,
+  "nara-html-v1": 3,
+  "pdf-v6s": 1,
+  "pressbooks-export-html-v1": 1,
+  "pdf-v6qt": 1,
+  "pdf-plain-v2": 1,
+  "MediaWiki API JSON의 explaintext(prop=extracts) — HTML 파싱 없음": 274
+ },
+ "embedding": {
+  "configured": {
+   "model_id": "solar-embedding-2",
+   "passage_model": "solar-embedding-2-passage",
+   "query_model": "solar-embedding-2-query",
+   "normalize": "none (Upstage 원본 벡터, cosine 거리)",
+   "normalize_note": "2026-11-26 Baseline v0: 자체 L2 정규화(rag.embeddings._normalize) 제거. 같은 날 활성 Corpus 전체를 passage 원본 벡터로 재임베딩 → v6-raw ext-6109bf8a57 (882요청 4,380,435토큰 $0.087609, records/ext_reembed_20261126/). 그 전 스냅샷(ext-a4fa27fafe 등)과 corpus/hold_archive 벡터는 정규화된 값. normalize=none이면 corpus_version 해시에 vectors: raw가 들어가 이전 버전과 구분된다."
+  },
+  "api_base_url": "https://api.upstage.ai/v1 (OpenAI 호환 embeddings 엔드포인트 — rag/config.py BASE_URL)",
+  "actual": {
+   "dimension": 1024,
+   "n_vectors": 34223,
+   "snapshot_vector_norm": {
+    "min": 1.0,
+    "max": 1.0,
+    "mean": 1.0
+   },
+   "note": "스냅샷 meta.json: 'Chroma에 저장된 벡터를 그대로 꺼낸 것 (cosine 컬렉션은 길이 1로 정규화됨)'. 설정의 normalize=none은 '자체 정규화를 하지 않았다'는 뜻이다."
+  }
+ },
+ "vector_db": {
+  "library": "chromadb 1.5.9",
+  "distance": "cosine",
+  "collection": "external_corpus",
+  "search_used_in_experiments": "rag.chroma_store.ExactChromaIndex — 저장 벡터 전수 cosine(HNSW 근사 검색 미사용)"
+ },
+ "environment": {
+  "recorded_at": "2026-11-27T03:24:54+0900",
+  "python": "3.12.2",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "packages": {
+   "chromadb": "1.5.9",
+   "numpy": "2.5.5",
+   "openai": "2.54.0",
+   "pymupdf": "2.1",
+   "pandas": "3.1.1",
+   "python-dotenv": "1.2.4",
+   "httpx": "0.28.1"
+  }
+ },
+ "wikipedia_api": "https://en.wikipedia.org/w/api.php",
+ "user_agent": "NLP-course-RAG-bot/0.1 (+연락처는 .env, 저장소 미포함)",
+ "request_interval_s": 1.0
+}

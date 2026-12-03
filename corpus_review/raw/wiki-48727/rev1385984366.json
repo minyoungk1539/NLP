@@ -1,0 +1,348 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Corpus+Juris+Civilis",
+ "retrieved_at": "2026-11-24T10:10:08+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 48727,
+     "ns": 0,
+     "title": "Corpus Juris Civilis",
+     "extract": "The Corpus Juris (or Iuris) Civilis (\"Body of Civil Law\") is the modern name for a collection of fundamental works in jurisprudence, enacted from 529 to 534 by order of Roman Emperor Justinian I. It is also sometimes referred to metonymically after one of its parts, the Code of Justinian.\nThe work as planned had three parts: the Code (Codex) is a compilation, by selection and extraction, of imperial enactments to date; the Digest or Pandects (the Latin title contains both Digesta and Pandectae) is an encyclopedia composed of mostly brief extracts from the writings of Roman jurists; and the Institutes (Institutiones) is a student textbook, mainly introducing the Code, although it has important conceptual elements that are less developed in the Code or the Digest. All three parts, even the textbook, were given force of law. They were intended to be, together, the sole source of law; reference to any other source, including the original texts from which the Code and the Digest had been taken, was forbidden. Nonetheless, Justinian found himself having to enact further laws; today these are counted as a fourth part of the Corpus, the Novellae Constitutiones (Novels, literally New Laws).\nThe work was directed by Tribonian, an official in Justinian's court in Constantinople. His team was authorized to edit what they included. How far they made amendments is not recorded and, in the main, cannot be known because most of the originals have not survived. The text was composed and distributed almost entirely in Latin, which was still the official language of the government of the Eastern Roman Empire in 529–534, whereas the prevalent language of merchants, farmers, seamen, and other citizens was Greek. By the early 7th century, Greek had largely replaced Latin as the dominant language of the empire.\nThe Corpus Juris Civilis was revised into Greek, when that became the predominant language of the Eastern Roman Empire, and continued to form the basis of the empire's laws, the Basilika (Greek: τὰ βασιλικά, 'imperial laws'), through the 15th century. The Basilika in turn served as the basis for local legal codes in the Balkans during the following Ottoman period and later formed the basis of the legal code of Modern Greece. In Western Europe, the Corpus Juris Civilis, or its successor texts like the Basilika, did not get well established originally and was only recovered in the Middle Ages, being \"received\" or imitated as private law. Its public law content was quarried for arguments by both secular and ecclesiastical authorities. This recovered Roman law, in turn, became the foundation of law in all civil law jurisdictions. The provisions of the Corpus Juris Civilis also influenced the canon law of the Catholic Church: it was said that ecclesia vivit lege romana – the church lives by Roman law. Its influence on common law legal systems has been markedly less, although still significant, with Latinate legal concepts and terminology from the Corpus having survived through Norman law, canon law, and civil law influences – such as the contrast, especially in the Institutes, between \"law\" (statute) and custom. The Corpus continues to have a major influence on public international law. Its four parts thus constitute the foundation documents of the Western legal tradition.\n\n\n== Compilation process ==\n\nJustinian acceded to the imperial throne in Constantinople in 527. Six months after his accession, in order to reduce the great number of imperial constitutions and thus also the number of court proceedings, Justinian arranged for the creation of a new collection of imperial constitutions (Codex Iustinianus). The commission in charge of the compilation process was explicitly authorized to leave out or change text and to delete what was obsolete or contradictory. Soon, in 529, the Codex was completed and was conferred the force of law in the whole empire, replacing all earlier constitutions and the Codex Theodosianus.\nA little more than a year after the enactment of the first edition of the Code, Justinian appointed a commission headed by Tribonian to compile the traditional jurists' law in a new, shortened and contemporary codification: the 'Digest or Pandects'. The traditional collection of jurists' law, Justinian believed, was so extensive that it had become unmanageable, necessitating a new compilation. The commission completed its work within three years, in 533.\nTribonian's commission surveyed the works of classical jurists who were assumed in Justinian's time to have the authority to clarify law (ius respondendi) and whose works were still available. In total, there are excerpts from 38 jurists in the Digest.\n\n\n== The four parts ==\n\n\n=== Codex ===\n\nThe \"Codex Justinianus\", \"Codex Justinianeus\" or \"Codex Justiniani\" (Latin for \"Justinian's Code\") was the first part to be finished, on 7 April 529. It contained in Latin most of the existing imperial constitutiones (imperial pronouncements having force of law), back to the time of Hadrian. It used both the Codex Theodosianus and the fourth-century collections embodied in the Codex Gregorianus and Codex Hermogenianus, which provided the model for division into books that were themselves divided into titles. These works had developed authoritative standing. This first edition is now lost; a second edition was issued in 534 and is the text that has survived. At least the second edition contained some of Justinian's own legislation, including some legislation in Greek. It is not known whether he intended there to be further editions, although he did envisage translation of Latin enactments into Greek.\n\n\n==== Legislation about religion ====\nNumerous provisions served to secure the status of Christianity as the state religion of the empire, uniting Church and state, and making anyone who was not connected to the Christian church a non-citizen. The Christianity referred to is Chalcedonian Christianity as defined by the state church, which excluded the other major Christian branches, namely the Church of the East and Oriental Orthodoxy.\n\n\n===== Laws against heresy =====\nThe very first law in the Codex requires all persons under the jurisdiction of the Empire to hold the Christian faith: \"We desire that all peoples who are governed by the moderation of Our Clemency shall practice that religion which was handed down by the divine Apostle Peter to the Romans . . .\" This was primarily aimed at heresies such as Nestorianism. This text later became the springboard for discussions of international law, especially the question of just what persons are under the jurisdiction of a given state or legal system.\n\n\n===== Laws against paganism =====\nOther laws, while not aimed at pagan belief as such, forbid particular pagan practices. For example, it is provided that all persons present at a pagan sacrifice may be indicted as if for murder.\n\n\n=== Digesta ===\n\nThe Digesta or Pandectae, completed in 533, is a collection of juristic writings, mostly dating back to the second and third centuries. Fragments were taken out of various legal treatises and opinions and inserted in the Digest. In their original context, the statements of the law contained in these fragments were just private opinions of legal scholars – although some juristic writings had been privileged by Theodosius II's Law of Citations in 426. The Digest, however, was given full force of law.\n\n\n=== Institutions ===\n\nAs the Digest neared completion, Tribonian and two professors, Theophilus and Dorotheus, made a student textbook, called the Institutions or Elements. As there were four elements, the manual consists of four books. The Institutiones are largely based on the Institutiones of Gaius. Two-thirds of the Institutiones of Justinian consists of literal quotes from Gaius. The new Institutiones were used as a manual for jurists in training from 21 November 533 and were given the authority of law on 30 December 533 along with the Digest.\nAccording to Charles Donahue the difference between procedural and substantive law entered medieval and modern legal thought from Justinian's Institutes.\n\n\n=== Novellae ===\n\nThe Novellae consisted of new laws that were passed after 534. They were later re-worked into the Syntagma, a practical lawyer's edition, by Athanasios of Emesa during the years 572–577.\n\n\n== Continuation in the Eastern Empire ==\nThe term \"Byzantine Empire\" (or \"Byzantium\") is used today to refer to what remained of the Roman Empire in the Eastern Mediterranean after the Western Empire collapsed. The Eastern Empire continued to use Roman law, and it was as the ruler of this Eastern Empire that Justinian formalized Roman law in his \"Corpus Juris Civilis.\", As the administrative language of the Eastern Roman Empire shifted away from Latin, legal codes based on the Corpus Juris Civilis were enacted in Greek. The best-known are: \n\nthe Ekloge ton nomon (740) – enacted by emperor Leo the Isaurian;\nthe Procheiron and Epanagoge (c. 879) – enacted by emperor Basil the Macedonian; and\nthe Basilika (late 9th century) – started by Basil the Macedonian and finished by his son, emperor Leo the Wise.\nThe Basilika was a complete adaptation of Justinian's codification. At 60 volumes it proved to be difficult for judges and lawyers to use. There was need for a short and handy version. This was finally made by Constantine Harmenopoulos, a Byzantine judge from Thessaloniki, in 1345. He made a short version of Basilika in six books, called Hexabiblos. This was widely used throughout the Balkans during the following Ottoman period, and along with the Basilika was used as the first legal code for the newly independent Greek state in the 1820s. Serbian state, law and culture was built on the foundations of Rome and Byzantium. Therefore, the most important Serbian legal codes: Zakonopravilo (1219) and Dušan's Code (1349 and 1354), transplanted Roman-Byzantine law included in Corpus Juris Civilis, Procheiron and Basilika. These Serbian codes were practised until the Serbian Despotate fell to the Ottoman Empire in 1459. During the Serbian Revolution, Byzantine law was still in effect and was adopted in the Serbian Civil Code (1844), modeled after Serbian customary law and the Austrian civil code.\n\n\n== Recovery in the West ==\n\nJustinian's Corpus Juris Civilis was distributed in the West and went into effect in those areas regained under Justinian's wars of reconquest (Pragmatic Sanction of 554), including the Exarchate of Ravenna. Accordingly, the Institutes were made the textbook at the law school in Rome, and later in Ravenna when the school relocated there. However, after the loss of most of these areas, only the Catepanate (southern Italy) maintained a Byzantine legal tradition, but there the Corpus was superseded by the Ekloge ton nomon and Basilika. Only the Corpus's provisions regulating the church still had any effect, but the Catholic church's de facto autonomy and the Great Schism made even that irrelevant. In Western Europe, the Corpus may have spurred a slew of Romano-Germanic law codes in the successor Germanic kingdoms, but these were heavily based on the older Theodosian Code, not the Corpus.\nHistorians disagree on the precise way the Corpus was recovered in Northern Italy about 1070. Several factors were likely involved, including disputes between the Holy Roman Empire and the papacy. Aside from the Littera Florentina (a complete 6th-century copy of the Digest preserved in Amalfi and later moved to Pisa) and the Epitome Codicis (c. 1050; incomplete manuscript preserving most of the Codex) there may have been other manuscript sources for the text that began to be taught at Bologna, by Pepo and then by Irnerius. Irnerius' technique was to read a passage aloud, which permitted his students to copy it, then to deliver an excursus explaining and illuminating Justinian's text, in the form of glosses. Irnerius' pupils, the so-called Four Doctors of Bologna, were among the first of the \"glossators\" who established the curriculum of medieval Roman law. The last and most important gloss was authored by Accursius and became known as the Glossa ordinaria. The tradition was carried on by French lawyers, known as the Ultramontani, in the 13th century.\nThe merchant classes of Italian communes required law with a concept of equity, and law that covered situations inherent in urban life better than the primitive Germanic oral traditions. The provenance of the Code appealed to scholars who saw in the Holy Roman Empire a revival of venerable precedents from the classical heritage. The new class of lawyers staffed the bureaucracies that were beginning to be required by the princes of Europe. The University of Bologna, where Justinian's Code was first taught, remained the dominant centre for the study of law through the High Middle Ages.\nMedieval versions of the Corpus sometimes incorporated additional texts, such as the Libri Feudorum and Authentica habita.\nA two-volume edition of the Digest was published in Paris in 1549 and 1550, translated by Antonio Agustín, Bishop of Tarragona, who was well known for other legal works. The full title of the Digest was Digestorum seu Pandectarum tomus alter, and it was published by Carolus Guillardus. Vol. 1 of the Digest has 2934 pages, while vol. 2 has 2754 pages. Referring to Justinian's Code as Corpus Juris Civilis was only adopted in the 16th century, when it was printed in 1583 by Dionysius Gothofredus under this title. The legal thinking behind the Corpus Juris Civilis served as the backbone of the single largest legal reform of the modern age, the Napoleonic Code, which marked the abolition of feudalism, but reinstated slavery in the French Caribbean. Napoleon, as he waged total war on Europe, wanted to see these principles introduced to the whole of Europe because he saw them as an effective form of rule that created a more equal society and thus creating a more friendly relationship between the ruling class and the rest of the peoples of Europe.\nThe Corpus Juris Civilis was translated into French, German, Italian, and Spanish in the 19th century. However, no English translation of the entire Corpus Juris Civilis existed until 1932 when Samuel Parsons Scott published his version The Civil Law. Scott did not base his translation on the best available Latin versions, and his work was severely criticized. Fred. H. Blume used the best-regarded Latin editions for his translations of the Code and of the Novels. A new English translation of the Code, based on Blume's, was published in October 2016. In 2018, the Cambridge University Press also published a new English translation of the Novels, based primarily on the Greek text.\n\n\n== See also ==\n\n\n== Notes ==\n\n\n== References ==\n\n\n== Sources ==\n\n\n== External links ==\nCorpus Juris Civilis – World History Encyclopedia\nBBC In Our Time podcast 'Justinian's Legal Code'\nJustinian's Code by Fred H. Blume\nThe Roman Law Library",
+     "revisions": [
+      {
+       "revid": 1385984366,
+       "parentid": 1384741592,
+       "timestamp": "2026-11-16T07:01:22Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-22T14:50:56Z",
+     "lastrevid": 1385984366,
+     "length": 29068,
+     "fullurl": "https://en.wikipedia.org/wiki/Corpus_Juris_Civilis",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Corpus_Juris_Civilis&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Corpus_Juris_Civilis"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=48727&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 48727,
+       "ns": 0,
+       "title": "Corpus Juris Civilis",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:About"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Align"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ambox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Byzantine Empire topics"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation style"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite encyclopedia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite journal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Collapsible list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DMCA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category (articles)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col end"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Efn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FULLROOTPAGENAME"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Harvard citation text"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Harvtxt"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Horizontal list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISBN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISSN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:If empty"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Infobox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Infobox legislation"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Insurance"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Italic title"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Late antiquity"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Longlink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:More citations needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:More citations needed section"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox with collapsible groups"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Notelist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ns has subpages"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refbegin"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refbegin/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refend"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sfn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sidebar with collapsible lists"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Small"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Smaller"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Start date"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Template other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Unbulleted list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Use dmy dates"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikiquote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

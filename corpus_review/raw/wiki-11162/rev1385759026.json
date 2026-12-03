@@ -1,0 +1,308 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Finance",
+ "retrieved_at": "2026-11-24T10:16:11+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 11162,
+     "ns": 0,
+     "title": "Finance",
+     "extract": "Finance refers to the management, movement, investment, and raising of money.\n\"Finance\" also refers to the academic discipline that studies these.\nBased on the scope of financial activities, the discipline can be divided into the three primary branches personal, corporate, and public finance.\nIn the \"financial system\", assets are bought, sold, or traded as financial instruments, such as currencies, loans, bonds, shares, stocks, options, futures, swaps, etc. Assets can also be banked, invested, and insured to maximize value and minimize loss. In practice, risks are always present in any financial action and entities.\nFinancial markets and institutions\nunderpin the system.\nDue to its wide scope, a broad range of subfields exists within finance. Asset-, money-, risk- and investment management aim to maximize value and minimize volatility. Financial analysis assesses the viability, stability, and profitability of an action or entity. Some fields are multidisciplinary, such as mathematical finance, financial law, financial economics, financial engineering and financial technology. In some cases, theories in finance can be tested using the scientific method, covered by experimental finance.\nThe early history of finance parallels the early history of money, which is prehistoric. Ancient and medieval civilizations incorporated basic functions of finance, such as banking, trading and accounting, into their economies. In the late 19th century, the global financial system was formed.\nAs a subject of study, finance is related to the fields of economics (the study of the production, distribution, and consumption of goods and services) and business administration (the management of an organization's resources to achieve its goals).\nThe earliest doctoral programs in finance were established in the 1960s and 1970s. Today, finance is also widely studied through career-focused undergraduate and master's level programs.\n\n\n== The financial system ==\n\nAs outlined, the financial system consists of the flows of capital that take place between individuals and households (personal finance), governments (public finance), and businesses (corporate finance). \"Finance\" thus studies the process of channeling money from savers and investors to entities that need it. Savers and investors have money available which could earn interest or dividends if put to productive use. Individuals, companies, and governments must obtain money from an external source, such as loans or credit, when they lack sufficient funds to run their operations.\nIn general, an entity whose income exceeds its expenditure can lend or invest the surplus with the aim of earning a fair return. Correspondingly, an entity where income is less than expenditure can raise capital usually in one of two ways: (i) by borrowing in the form of a loan (private individuals), or by selling government or corporate bonds; (ii) by a corporation selling equity, also called stock or shares (which may take various forms: preferred stock or common stock). The owners of both bonds and stock may be institutional investors—financial institutions such as investment banks and pension funds—or private individuals, called private investors or retail investors. (See Financial market participants.)\nThe lending is often indirect, through a financial intermediary such as a bank, or via the purchase of notes or bonds (corporate bonds, government bonds, or mutual bonds) in the bond market. The lender receives interest, the borrower pays a higher interest than the lender receives, and the financial intermediary earns the difference for arranging the loan.\nA bank aggregates the activities of many borrowers and lenders. Banks accept deposits from individuals and businesses, paying interest on these funds. The bank then lends these deposits to borrowers, facilitating transactions between borrowers and lenders of various sizes and enabling efficient financial coordination. Investing typically entails the purchase of stock, either individual securities or via a mutual fund, for example. Stocks are usually sold by corporations to investors so as to raise required capital in the form of \"equity financing\", as distinct from the debt financing described above. The financial intermediaries here are the investment banks (which find the initial investors and facilitate the listing of the securities, typically shares and bonds), the securities exchanges (which allow their trade thereafter), and the various investment service providers (including mutual funds, pension funds, wealth managers, and stock brokers, typically servicing retail investors).\nInter-institutional trade and investment, and fund-management at this scale, is referred to as \"wholesale finance\".\nInstitutions here extend the products offered, with related trading, to include bespoke options, swaps, and structured products, as well as specialized financing; this \"financial engineering\" is inherently mathematical, and these institutions are then the major employers of quantitative analysts (or \"quants\", see below). In these institutions, risk management, regulatory capital, and compliance play major roles.\n\n\n== Areas of finance ==\nAs outlined, finance broadly comprises three areas: personal finance, corporate finance, and public finance. These, in turn, overlap and employ various activities and sub-disciplines—chiefly investments, risk management, and quantitative finance.\n\n\n=== Personal finance ===\n\nPersonal finance refers to the practice of budgeting to ensure enough funds are available to meet basic needs, while ensuring there is only a reasonable level of risk to lose said capital. Personal finance may involve paying for education, financing durable goods such as real estate and cars, buying insurance, investing, and saving for retirement. Personal finance may also involve paying for a loan or other debt obligations. The main areas of personal finance are considered to be income, spending, saving, investing, and protection. The following steps, as outlined by the Financial Planning Standards Board, suggest that an individual will understand a potentially secure personal finance plan after:\n\nPurchasing insurance to ensure protection against unforeseen personal events;\nUnderstanding the effects of tax policies, subsidies, or penalties on the management of personal finances;\nUnderstanding the effects of credit on individual financial standing;\nDeveloping a savings plan or financing for large purchases (auto, education, home);\nPlanning a secure financial future in an environment of economic instability;\nPursuing a checking or a savings account;\nPreparing for retirement or other long term expenses.\n\n\n=== Corporate finance ===\n\nCorporate finance deals with the actions that managers take to increase the value of the firm to the shareholders, the sources of funding and the capital structure of corporations, and the tools and analysis used to allocate financial resources. While corporate finance is in principle different from managerial finance, which studies the financial management of all firms rather than corporations alone, the concepts are applicable to the financial problems of all firms, and this area is then often referred to as \"business finance\".\nTypically, \"corporate finance\" relates to the long term objective of maximizing the value of the entity's assets, its stock, and its return to shareholders, while also balancing risk and profitability. This entails three primary areas:\n\nCapital budgeting: selecting which projects to invest in—here, accurately determining value is crucial, as judgements about asset values can be \"make or break\".\nDividend policy: the use of \"excess\" funds—these are to be reinvested in the business or returned to shareholders.\nCapital structure: deciding on the mix of funding to be used—here attempting to find the optimal capital mix re debt-commitments vs cost of capital. (This consists in understanding how much the firm has to generate to satisfy investors, and by minimizing the weighted average cost of capital (WACC) so that the value of the company increases.)\nThe latter creates the link with investment banking and securities trading, as above, in that the capital raised will generically comprise debt, i.e. corporate bonds, and equity, often listed shares. Re risk management within corporates, see below.\nFinancial managers—i.e. as distinct from corporate financiers—focus more on the short term elements of profitability, cash flow, and \"working capital management\" (inventory, credit and debtors), which is concerned about the daily funding operations, and the goal is to maintain liquidity, minimize risk and maximize efficiency ensuring that the firm can safely and profitably carry out its financial and operational objectives; i.e. that it: (1) can service both maturing short-term debt repayments, and scheduled long-term debt payments, and (2) has sufficient cash flow for ongoing and upcoming operational expenses. (See Financial management and FP&A.) \n\n\n=== Public finance ===\n\nPublic finance refers to the management of finances related to sovereign states, sub-national entities, and associated public agencies or bodies. It generally encompasses a long-term strategic perspective regarding investment decisions that affect public entities. These long-term strategic periods typically encompass five or more years. Public finance is primarily concerned with:\n\nIdentification of required expenditures of a public sector entity;\nSource(s) of that entity's revenue - both from tax, and from non-tax sources;\nThe budgeting process;\nSovereign debt issuance, or municipal bonds for public works projects.\nCentral banks, such as the Federal Reserve System banks in the United States, the European Central Bank and the Bank of England in the United Kingdom, are strong players in public finance. They act as lenders of last resort as well as strong influences on monetary and credit conditions in the economy.\nDevelopment finance, which is related, concerns investment in economic development projects provided by a (quasi) governmental institution on a non-commercial basis; these projects would otherwise not be able to get financing. A public–private partnership is primarily used for infrastructure projects: a private sector corporate provides the financing up-front, and then draws profits from taxpayers or users.\nClimate finance, and the related Environmental finance, address the financial strategies, resources and instruments used in climate change mitigation.\n\n\n=== Investment management ===\n\nInvestment management is the professional asset management of various \"securities\" — typically shares and bonds, but also other assets, such as real estate, commodities and alternative investments — in order to meet specified investment goals for the benefit of investors.\nAs above, investors may be institutions, such as insurance companies, pension funds, corporations, charities, educational establishments, or private investors, either directly via investment contracts or, more commonly, via collective investment schemes like mutual funds, exchange-traded funds, or real estate investment trusts.\nAt the heart of investment management is asset allocation—diversifying the exposure among these asset classes, and among individual securities within each asset class—as appropriate to the client's investment policy, in turn, a function of risk profile, investment goals, and investment horizon (see Investor profile). Here:\n\nPortfolio optimization is the process of selecting the best portfolio given the client's objectives and constraints.\nFundamental analysis is the approach typically applied in valuing and evaluating the individual securities.\nTechnical analysis is about forecasting future asset prices with past data.\nOverlaid is the portfolio manager's investment style—broadly, active vs passive, value vs growth, and small cap vs. large cap—and investment strategy.\nIn a well-diversified portfolio, achieved investment performance will, in general, largely be a function of the asset mix selected, while the individual securities are less impactful. The specific approach or philosophy will also be significant, depending on the extent to which it is complementary with the market cycle.\nIn addition to this diversification, the fundamental risk mitigant employed, investment managers will apply various hedging techniques as appropriate; these may relate to the portfolio as a whole or to individual stocks. Bond portfolios are often (instead) managed via cash flow matching or immunization, while for derivative portfolios and positions, traders use \"the Greeks\" to measure and then offset sensitivities. In parallel, managers – active and passive – will monitor tracking error, thereby minimizing and preempting any underperformance vs their \"benchmark\".\nA quantitative fund is managed using computer-based mathematical techniques (increasingly, machine learning) instead of human judgment. The actual trading is typically automated via sophisticated algorithms.\n\n\n=== Risk management ===\n\nRisk management, in general, is the study of how to control risks and balance the possibility of gains; it is the process of measuring risk and then developing and implementing strategies to manage that risk.\nFinancial risk management is the practice of protecting corporate value against financial risks, often by \"hedging\" exposure to these using financial instruments. The focus is particularly on credit and market risk, and in banks, through regulatory capital, includes operational risk.\n\nCredit risk is the risk of default on a debt that may arise from a borrower failing to make required payments;\nMarket risk relates to losses arising from movements in market variables such as prices and exchange rates;\nOperational risk relates to failures in internal processes, people, and systems, or to external events (these risks will often be insured).\nFinancial risk management is related to corporate finance in two ways. Firstly, firm exposure to market risk is a direct result of previous capital investments and funding decisions; while credit risk arises from the business's credit policy and is often addressed through credit insurance and provisioning. Secondly, both disciplines share the goal of enhancing or at least preserving, the firm's economic value, and in this context overlaps also enterprise risk management, typically the domain of strategic management. Here, businesses devote much time and effort to forecasting, analytics and performance monitoring. (See ALM and treasury management.)\nFor banks and other wholesale institutions, risk management focuses on managing, and as necessary hedging, the various positions held by the institution—both trading positions and long term exposures—and on calculating and monitoring the resultant economic capital, and regulatory capital under Basel III. The calculations here are mathematically sophisticated, and within the domain of quantitative finance as below. Credit risk is inherent in the business of banking, but additionally, these institutions are exposed to counterparty credit risk. Banks typically employ Middle office \"Risk Groups\", whereas front office risk teams provide risk \"services\" (or \"solutions\") to customers.\nInsurers manage their own risks with a focus on solvency and the ability to pay claims: life insurers are concerned more with longevity risk and interest rate risk; short-term insurers (property insurance, health insurance, casualty insurance) emphasize catastrophe modeling and claims volatility risks. For expected claims reserves are set aside periodically, while to absorb unexpected losses, a minimum level of capital is maintained.\n\n\n=== Quantitative finance ===\n\nQuantitative finance—also referred to as \"mathematical finance\"—includes those finance activities where a sophisticated mathematical model is required, and thus overlaps several of the above.\nAs a specialized practice area, quantitative finance comprises primarily three sub-disciplines; the underlying theory and techniques are discussed in the next section:\n\nQuantitative finance is often synonymous with financial engineering. This area generally underpins a bank's customer-driven derivatives business—delivering bespoke OTC-contracts and \"exotics\", and designing the various structured products and solutions mentioned—and encompasses modeling and programming in support of the initial trade, and its subsequent hedging and management.\nQuantitative finance also significantly overlaps financial risk management in banking, as mentioned, both as regards this hedging, and as regards economic capital as well as compliance with regulations and Basel III.\n\"Quants\" are also responsible for building and deploying the investment strategies at the quantitative funds mentioned; they are also involved in quantitative investing more generally, in areas such as trading strategy formulation, and in automated trading, high-frequency trading, algorithmic trading, and program trading.\n\n\n== Financial theory ==\n\nFinance - as outlined - examines the management of money and the uses and sources of cash, including decisions that weigh the timing and risk of expected cash flows.\nSpecific theory here is developed for the various application areas within the disciplines of management, accountancy, (financial) economics and applied mathematics.\n\n\n=== Managerial finance ===\n\nManagerial finance is the branch of finance that deals with the financial aspects of the management of a company, and the financial dimension of managerial decision-making more broadly. It provides the theoretical underpin for the practice described above, concerning itself with the managerial application of the various finance techniques. Academics working in this area are typically based in business school finance departments, in accounting, or in management science.\nThe tools addressed and developed relate in the main to managerial accounting and corporate finance:\nthe former allow management to better understand, and hence act on, financial information relating to profitability and performance; the latter, as above, are about optimizing the overall financial structure, including its impact on working capital. Key aspects of managerial finance thus include:\n\nCapital budgeting\nCapital structure\nWorking capital management\nRisk management\nFinancial analysis and reporting\nA firm's finance department implements the firm's policy objectives, monitors results, and responds to strategic and tactical changes.\n\n\n=== Financial economics ===\n\nFinancial economics is the branch of economics that studies the interrelation of financial variables, such as prices, interest rates and shares, as opposed to real economic variables, i.e. goods and services. It thus centers on pricing, decision making, and risk management in the financial markets, and produces many of the commonly employed financial models. (Financial econometrics is the branch of financial economics that uses econometric techniques to parameterize the relationships suggested.)\nThe discipline has two main areas of focus: asset pricing and corporate finance; the first being the perspective of providers of capital, i.e. investors, and the second of users of capital; respectively:\n\nAsset pricing theory develops the models used in determining the risk-appropriate discount rate, and in pricing derivatives; and includes the portfolio- and investment theory applied in asset management. The analysis essentially explores how rational investors would apply risk and return to the problem of investment under uncertainty, producing the key \"Fundamental theorem of asset pricing\". Here, the twin assumptions of rationality and market efficiency lead to modern portfolio theory (the CAPM), and to the Black–Scholes theory for option valuation. At more advanced levels—and often in response to financial crises—the study then extends these \"neoclassical\" models to incorporate phenomena where their assumptions do not hold, or to more general settings.\nMuch of corporate finance theory, by contrast, considers investment under \"certainty\" (Fisher separation theorem, \"theory of investment value\", and Modigliani–Miller theorem). Here, theory and methods are developed for the decisions about funding, dividends, and capital structure discussed above. A recent development is to incorporate uncertainty and contingency—and thus various elements of asset pricing—into these decisions, employing for example real options analysis.\n\n\n=== Financial mathematics ===\n\nFinancial mathematics is the field of applied mathematics concerned with financial markets;\nLouis Bachelier's doctoral thesis, defended in 1900, is considered to be the first scholarly work in this area. The field is largely focused on the modeling of derivatives—with much emphasis on interest rate- and credit risk modeling—while other important areas include insurance mathematics and quantitative portfolio management. Relatedly, the techniques developed are applied to pricing and hedging a wide range of asset-backed, government, and corporate-securities.\nAs above, in terms of practice, the field is referred to as quantitative finance and / or mathematical finance, and comprises primarily the three areas discussed.\nThe main mathematical tools and techniques are, correspondingly:\n\nfor derivatives, Itô's stochastic calculus, simulation, and partial differential equations; see aside boxed discussion re the prototypical Black-Scholes model and the various numeric techniques now applied\nfor risk management, value at risk, stress testing and \"sensitivities\" analysis (applying the \"greeks\"); the underlying mathematics comprises mixture models, PCA, volatility clustering and copulas.\nin both of these areas, and particularly for portfolio problems, quants employ sophisticated optimization techniques\nMathematically, these separate into two analytic branches: derivatives pricing uses risk-neutral probability (or arbitrage-pricing probability), denoted by \"Q\"; while risk and portfolio management generally use physical (or actual or actuarial) probability, denoted by \"P\". These are interrelated through the above \"Fundamental theorem of asset pricing\".\nThe subject is closely related to financial economics, which, as outlined, focuses on much of the underlying theory involved in financial mathematics: generally, financial mathematics will derive and extend the mathematical models suggested. Computational finance is the branch of (applied) computer science that deals with problems of practical interest in finance, and especially emphasizes the numerical methods applied here.\n\n\n=== Experimental finance ===\n\nExperimental finance aims to establish different market settings and environments to experimentally observe and provide a lens through which science can analyze agents' behavior and the resulting characteristics of trading flows, information diffusion, and aggregation, price setting mechanisms, and returns processes. Researchers in experimental finance study how well existing financial economics theories make accurate predictions and seek to validate them. They also aim to discover new principles to extend these theories for future financial decisions. This research often involves conducting trading simulations or observing human behavior in artificial, competitive, market-like environments.\n\n\n=== Behavioral finance ===\n\nBehavioral finance studies how the psychology of investors or managers affects financial decisions and markets\nand is relevant when making a decision that can impact either negatively or positively on one of their areas. With more in-depth research into behavioral finance, it is possible to bridge what actually happens in financial markets with analysis based on financial theory. Behavioral finance has grown over the last few decades to become an integral aspect of finance. Nowadays there is a need for more theory and testing of the effects of feelings on financial decisions. Especially, because now the time has come to move beyond behavioral finance to social finance, which studies the structure of social interactions, how financial ideas spread, and how social processes affect financial decisions and outcomes.\nBehavioral finance includes such topics as:\n\nEmpirical studies that demonstrate significant deviations from classical theories;\nModels of how psychology affects and impacts trading and prices;\nForecasting based on these methods;\nStudies of experimental asset markets and the use of models to forecast experiments.\nA strand of behavioral finance has been dubbed quantitative behavioral finance, which uses mathematical and statistical methodologies to understand behavioral biases in conjunction with valuation.\n\n\n=== Quantum finance ===\n\nQuantum finance involves applying quantum mechanical approaches to financial theory, providing novel methods and perspectives in the field. Quantum finance is an interdisciplinary field, in which theories and methods developed by quantum physicists and economists are applied to solve financial problems. It represents a branch known as econophysics. Although quantum computational methods have been around for quite some time and use the basic principles of physics to better understand the ways to implement and manage cash flows, it is mathematics that is actually important in this new scenario. Finance theory is heavily based on financial instrument pricing, such as stock option pricing. Many of the problems facing the finance community have no known analytical solution. As a result, numerical methods and computer simulations for solving these problems have proliferated. This research area is known as computational finance. Many computational finance problems have a high degree of computational complexity and are slow to converge to a solution on classical computers. In particular, when it comes to option pricing, there is additional complexity resulting from the need to respond to quickly changing markets. For example, in order to take advantage of inaccurately priced stock options, the computation must complete before the next change in the almost continuously changing stock market. As a result, the finance community is always looking for ways to overcome the resulting performance issues that arise when pricing options. This has led to research that applies alternative computing techniques to finance. The most commonly used quantum financial models are the quantum continuous model, the quantum binomial model, multi-step quantum binomial model, etc.\n\n\n== History of finance ==\n\nThe origin of finance can be traced to the beginning of state formation and trade during the Bronze Age. The earliest historical evidence of finance is dated to around 3000 BCE. Banking originated in West Asia, where temples and palaces were used as safe places for the storage of valuables. Initially, the only valuable that could be deposited was grain, but cattle and precious materials were eventually included. During the same period, the Sumerian city of Uruk in Mesopotamia supported trade by lending as well as the use of interest. In Sumerian, \"interest\" was mas, which translates to \"calf\". In Greece and Egypt, the words used for interest, tokos and ms respectively, meant \"to give birth\". In these cultures, interest indicated a valuable increase, and seemed to consider it from the lender's point of view. The Code of Hammurabi (1792–1750 BCE) included laws governing banking operations. The Babylonians were accustomed to charging interest at the rate of 20 percent per year. By 1200 BCE, cowrie shells were used as a form of money in China.\nThe use of coins as a means of representing money began in the years between 700 and 500 BCE. Herodotus mentions the use of crude coins in Lydia around 687 BCE and, by 640 BCE, the Lydians had started to use coin money more widely and opened permanent retail shops. Shortly after, cities in Classical Greece, such as Aegina, Athens, and Corinth, started minting their own coins between 595 and 570 BCE. During the Roman Republic, interest was outlawed by the Lex Genucia reforms in 342 BCE, though the provision went largely unenforced. Under Julius Caesar, a ceiling on interest rates of 12% was set, and much later under Justinian it was lowered even further to between 4% and 8%.\nThe first stock exchange was opened in Antwerp in 1531. Since then, popular exchanges such as the London Stock Exchange (founded in 1773) and the New York Stock Exchange (founded in 1793) were created.\n\n\n== See also ==\n2008 financial crisis\nOutline of finance\n\n\n== Notes ==\n\n\n== References ==\n\n\n== Further reading ==\nGraham, Benjamin; Zweig, Jason (8 July 2003) [1949]. The Intelligent Investor. Warren E. Buffett (collaborator) (2003 ed.). HarperCollins. ISBN 0-06-055566-1.\nGraham, Benjamin; Dodd, David LeFevre (1996) [1934]. Security Analysis: The Classic 1934 Edition. McGraw-Hill Education. ISBN 978-0-070-24496-2. LCCN 34023635.\nBogle, John C. (2007). The Little Book of Common Sense Investing: The Only Way to Guarantee Your Fair Share of Stock Market Returns. John Wiley and Sons. ISBN 978-0-470-10210-7.\nBuffett, Warren (2009). Cunningham, Lawrence A. (ed.). The Essays of Warren Buffett: Lessons for Investors and Managers. John Wiley & Sons (Asia) Pte Limited. ISBN 978-0-470-82441-2.\nKiyosaki, Robert; Lechter, Sharon (2000). Rich Dad Poor Dad: What the Rich Teach Their Kids About Money That the Poor and Middle Class Do Not!. Warner Business Books. ISBN 0-446-67745-0.\nStanley, Thomas J.; Danko, W.D. (1998). The Millionaire Next Door. Gallery Books. ISBN 978-0-671-01520-6. LCCN 98046515.\nSoros, George (1988). The Alchemy of Finance: Reading the Mind of the Market. A Touchstone book. Simon & Schuster. ISBN 978-0-671-66238-7. LCCN 87004745.\nFisher, Philip Arthur (1996). Common Stocks and Uncommon Profits and Other Writings. Wiley Investment Classics. Wiley. ISBN 978-0-471-11927-2. LCCN 95051449.\n\n\n== External links ==\n\nHypertextual Finance Glossary (Campbell Harvey)\nFinance Glossary (Pierre Vernimmen)\nGlossary of financial risk management terms (Risk.net)\nGlossary of Stock Market Terms (NASDAQ)\nGlossary of Key Investment Terms (PIMCO)\nCorporate finance resources (Aswath Damodaran)\nFinancial management resources (James Van Horne)\nPersonal finance resources (Financial Literacy and Education Commission, mymoney.gov)\nPublic finance resources (Governance and Social Development Resource Centre, gsdrc.org)\nRisk management resources (Global Risk Institute)",
+     "revisions": [
+      {
+       "revid": 1385759026,
+       "parentid": 1385758082,
+       "timestamp": "2026-11-15T02:34:02Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-22T23:49:17Z",
+     "lastrevid": 1385759026,
+     "length": 66068,
+     "fullurl": "https://en.wikipedia.org/wiki/Finance",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Finance&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Finance"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=11162&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 11162,
+       "ns": 0,
+       "title": "Finance",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:Ambox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Catalog lookup link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite journal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DMCA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category (articles)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Efn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:End flat list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Endflatlist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FULLROOTPAGENAME"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Finance"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Finance sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Flat list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Further"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hatnote group"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Horizontal list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISBN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:More citations needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:More citations needed section"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Notelist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Nowrap"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ns has subpages"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Other uses"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ProQuest"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Redirect"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Section link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:See also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sidebar with collapsible lists"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project links"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Small"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Smalldiv"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Startflatlist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Subinfobox bodystyle"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Subsidebar bodystyle"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Use dmy dates"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Webarchive"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        },
+        {
+         "ns": 10,
+         "title": "Template:\\"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

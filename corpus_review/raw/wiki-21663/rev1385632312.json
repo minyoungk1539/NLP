@@ -1,0 +1,344 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Nihilism",
+ "retrieved_at": "2026-11-24T10:21:57+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 21663,
+     "ns": 0,
+     "title": "Nihilism",
+     "extract": "Nihilism is a family of philosophical views that reject the existence of any objectively meaningful purpose, moral value, truth, knowledge, or related concepts. Nihilistic views span several branches of philosophy, including ethics, value theory, epistemology, and metaphysics. Nihilism is also described as a broad cultural phenomenon or historical movement that pervades modernity in the Western world.\nExistential nihilism asserts that life has no objective meaning or purpose. The idea that all individual and societal values are ultimately pointless has been associated with various responses. They range from general indifference and existential crises to transformative reinterpretations of established ideals and a creative embrace of personal meaning-making. Moral nihilism, a related view, denies the objective existence of morality, arguing that moral evaluations and practices rest on misguided assumptions without any foundation in external reality.\nIn epistemology or the theory of knowledge, nihilism challenges knowledge and truth. According to relativism, knowledge, truth, or meaning are relative to the perspectives of specific individuals or cultural contexts. This implies there is no independent framework to assess which opinion is ultimately correct. Skeptical interpretations go further by denying the existence of knowledge or truth altogether. In metaphysics, one form of nihilism states that the universe could have been empty without any objects. This view holds that there is no fundamental reason for why something exists rather than nothing. Mereological nihilism asserts there are only simple objects, like elementary particles, but no composite objects, like tables. Cosmological nihilism is the view that reality is unintelligible and indifferent to human understanding. Other nihilist positions include political, semantic, logical, and therapeutic nihilism.\nSome aspects of nihilism have their roots in ancient philosophy in the form of challenges to established beliefs, values, and practices. However, nihilism is primarily associated with modernity, emerging in the 18th and 19th centuries, particularly in Germany and Russia through the works of Friedrich Heinrich Jacobi and Ivan Turgenev. It took center stage in the thought of Friedrich Nietzsche, who understood nihilism as a pervasive cultural trend in which people lose the traditional values and ideals guiding their lives as a result of secularization. In the 20th century, nihilist themes were explored by Dadaism, existentialism, and postmodern philosophy.\n\n\n== Definition, related terms, and etymology ==\nNihilism is a family of views that reject or deny certain ideas about existence. Different forms of nihilism deny different claims about reality. For example, existential nihilism denies that life has a higher meaning, and moral nihilism rejects the existence of moral phenomena. Similarly, epistemological nihilism questions the possibility of objective knowledge, while political nihilism advocates the destruction of established political institutions. The precise definition of nihilism is disputed, and many other definitions and types of nihilism have been proposed, covering a wide range of topics studied by different branches of philosophy, such as ethics, value theory, epistemology, and metaphysics.\nIn addition to philosophical theories, nihilism can also refer to a broader cultural phenomenon or historical movement. In this context, it is primarily associated with modernity in the Western world, characterized by deep skepticism toward established norms and values alongside indifference, despair, and a lack of purpose. Outside the academic discourse, the term nihilism is used more loosely in everyday language to describe negative, destructive, or antisocial attitudes, expressing that someone fails to care about a particular issue. For instance, conservatives may be labeled as nihilistic for not valuing progress, while progressives may be described as such for disregarding established norms.\n\nNihilism has often been associated with certain disillusioned attitudes toward the world, like pessimism, absurdism, existentialism, cynicism, and apathy. Although there is some overlap between these concepts, they have distinct meanings and do not necessarily imply nihilism or vice versa. Pessimism contrasts with optimism as a negative outlook focused on bad outcomes and characterized by hopelessness. A key difference to nihilism, according to one interpretation, is that pessimists see the world as inherently bad, whereas nihilists deny it has any positive or negative meaning. Absurdism argues that the world is not just meaningless, as existential nihilism asserts, but also absurd. It examines the absurdity arising from paradoxical attempts to find meaning in an inherently meaningless universe. Existentialism is a philosophical tradition that addresses absurdist and nihilist views while exploring the human condition through themes like anxiety, death, freedom, and authenticity. Cynicism is a distrustful attitude toward the motives of other people or society in general. Apathy is a state of mind in which a person does not care about things, characterized by indifference and a lack of desires and emotions.\nThe word nihilism is a combination of the Latin term nihil, meaning 'nothing', and the suffix -ism, indicating an ideology. Its literal meaning is 'ideology of nothing' or 'ideology of negation', reflected in terms like annihilate and nihility. The word emerged in 18th-century Germany, first as a literary term and later as a philosophical notion, which Friedrich Heinrich Jacobi conceptualized to criticize philosophical thought that rejects meaning or existence. Its first recorded use in English dates to the 1810s. The term became popular in 19th-century Russia through Ivan Turgenev's novel Fathers and Sons and the Russian nihilist movement. Interest in it increased more broadly in the 20th century in response to Friedrich Nietzsche's works, while its meaning expanded to cover a wider range of philosophical and cultural phenomena.\n\n\n== Ethics and value theory ==\n\nForms of nihilism belonging to the fields of ethics and value theory question the existence of values, morality, and the meaning of life.\n\n\n=== Existential nihilism ===\n\nExistential nihilism asserts that life has no objective meaning or purpose. It is not limited to the idea that some people fail to find meaning in their lives but makes the broader claim that human existence in general, or the world as a whole, lacks a higher purpose. This view suggests that living a genuinely meaningful life is impossible, that there is no higher reason to continue living, and that all efforts, achievements, happiness, and suffering are ultimately pointless. \nExistential nihilism has diverse practical implications since people usually act with a purpose in mind, sometimes with the explicit goal of making their lives meaningful. As a result, the belief that there is no higher meaning or purpose can bring about indifference, a lack of motivation, and anxiety. In extreme cases, this can result in depression and despair or trigger an existential crisis. Some philosophers, such as Martin Heidegger, highlight the connection to boredom, arguing the lack of engagement and goals experienced in this mood makes life appear pointless.\n\nDiverse possible reactions to existential nihilism have been proposed. Inspired by Indian philosophy, Arthur Schopenhauer suggested a pessimistic and ascetic response, advocating detachment from the world by renouncing desires and ceasing to affirm life. Friedrich Nietzsche proposed that accepting the lack of an otherworldly source of meaning can liberate individuals from inherited dogmas to affirm life without illusions. He sought to use the disruptive force of nihilism to re-interpret or re-evaluate all established ideals and values in an attempt to overcome nihilism and replace it with an affirmative attitude toward life. Jean-Paul Sartre suggested people can create their own values through the free choices they make, despite the cosmic lack of meaning. Considering different responses to nihilism, Albert Camus rejected suicide as an evasion of the human condition, arguing instead for a defiant attitude which rebels against meaninglessness and affirms freedom. Other responses include a destructive attitude aiming to violently tear down political authorities and social institutions, attempts to undermine nihilism by identifying genuine sources of meaning, and a passive resignation or quiet acceptance.\nArguments for and against existential nihilism are discussed in the academic discourse. Arguments from a cosmological perspective assert that human existence is a minor and insignificant aspect of the universe as a whole, which is indifferent to human concerns and aspirations. A different line of argument asserts that there is no God and that there can be no objective foundation for values without a God. From this perspective, religion may be interpreted as a response to the fear of death, functioning as a futile attempt to find meaning in a meaningless universe. Another viewpoint highlights the pervasiveness of senseless suffering and violence while emphasizing the fleeting nature of happiness. Some theorists link this view to human mortality, suggesting that the inevitability of death renders all human accomplishments transient and ultimately futile. A different perspective from biology argues that life is driven by blind natural selection on a large scale and the satisfaction of innate needs on an individual scale, neither of which aims at a higher purpose. Subjectivists, by contrast, focus on the subjective nature of all value experiences, asserting that they lack any objective ground.\nOpponents of existential nihilism have responded with counterarguments to these statements. For example, some reject the pessimistic outlook that life is primarily characterized by suffering, violence, and death, claiming instead that these negative phenomena are counterbalanced by positive experiences such as happiness and love. Many non-nihilistic theories of the meaning of life are examined in the academic discourse. Some supernaturalistic views focus on a god or the soul as sources of meaning. Naturalistic views, by contrast, assert that subjective or objective values are inherent in the physical world. They include the discussion of fields where humans actively find meaning, such as exercising freedom, committing oneself to a cause, pursuing altruism, and engaging in positive social relationships.\n\n\n=== Moral nihilism ===\n\nUnlike existential nihilism, moral nihilism focuses specifically on moral phenomena rather than a higher meaning or purpose. In its broadest form, it is the metaethical view that there are no moral facts. Also called amoralism and error theory, it denies the objective existence of morality, arguing that the theories and practices categorized under this label rest on misguided assumptions without any substantial link to reality. On a practical level, some moral nihilists, such as Nietzsche, assert that without moral obligations, anything is permitted, suggesting that people are allowed to act however they want. Other moral nihilists reject this conclusion and argue that the denial of morality affects not only moral obligations, or what people are required to do, but also moral permissions, or what people are allowed to do. Axiological nihilism, a related view, disputes the objective existence of values in general. This rejection is not limited to moral values and also concerns other types, like aesthetic and religious values.\nOne argument for moral nihilism suggests that moral properties do not exist because of their odd nature, prescribing what to do rather than describing facts, such as shape and size. Science-based versions of this view hold that scientific inquiry does not reveal objective moral facts or that humans lack a source of moral knowledge. A related argument for moral nihilism focuses on the conventional aspects of moral evaluations and the difficulties in resolving moral disagreements. Another line of thought emphasizes the evolutionary origin of morality, viewing it as a mere product of natural selection without a deeper metaphysical foundation.\nMoral realists have raised objections to moral nihilism. Naturalists argue that moral facts belong to the natural world and can be empirically observed. Non-naturalists propose that moral phenomena are different from natural phenomena, but are real nonetheless. Common-sense philosophers assert that moral beliefs are deeply ingrained in practical experience and everyday reasoning, making the wholesale denial of moral facts implausible. A similar objection asserts that moral nihilism is incoherent and rests on a misunderstanding of moral language. Some critics focus on negative practical consequences rather than truth, suggesting that moral nihilism erodes social trust and leads to antisocial conduct.\nSome philosophers use the term moral nihilism in a more restricted sense that does not imply a rejection of all forms of morality. In one alternative sense, moral nihilism is the same as moral subjectivism, arguing that moral evaluations are purely subjective and lack rational objective justification. As a result, moral judgments are seen as expressions of arbitrary personal preferences, making moral disagreements rationally unresolvable. In another sense, moral nihilism refers to ethical egoism, the theory that morality is determined by self-interest. This view denies that the well-being of others has moral implications unless it has external consequences for one's own well-being.\n\n\n== Epistemology ==\n\n\n=== Relativism ===\n\nEpistemological or epistemic nihilism is a family of views that challenge the existence or universal nature of knowledge. Some versions embrace relativism, denying that objectivity is possible. For example, truth-relativism asserts that truth is relative to the perspectives of specific individuals, groups, historical epochs, or cultural contexts. According to this view, statements like \"the sun rises in the east\" and \"killing is wrong\" are true in some perspectives and false in others. This theory not only claims that different people have different opinions but additionally asserts that no independent framework exists to assess which opinion is ultimately correct. As a result, there is no absolute truth on which observers from different perspectives can agree.\nA related form of relativistic nihilism focuses on meaning rather than truth. It argues that different people rely on incompatible conceptual schemes to make sense of the world. In the absence of a universal framework, genuine communication and shared understanding are deemed impossible since each viewpoint has its own interpretation of reality. Without a common ground, these incommensurable belief systems are arbitrary constructions, limiting reason to operations within a specific system without the ability to reconcile them.\n\nProponents of relativism emphasize the diversity of human viewpoints and the frequent inability to resolve disagreements and reach a shared understanding. Another argument asserts that theories are usually underdetermined by the data supporting them. As a result, there are different equally valid interpretations without an objective standard to resolve their differences. An influential criticism argues that relativism undermines itself: if all truths are relative to a viewpoint, then relativism itself is only true for some viewpoints and false for others. Another objection is that the absence of absolute epistemic standards may have odd consequences, for example, that people should not argue if they disagree or that they should generally suspend their judgments.\nNietzsche was an influential proponent of relativistic nihilism. He saw belief systems as an expression of the will to power, arguing that their goal is to assert dominance rather than represent reality. In postmodern philosophy, epistemological nihilism is associated with antifoundationalism, arguing that there is no ultimate rational ground of knowledge or action. It challenges universal frameworks, termed grand metanarratives, that claim to provide such a ground.\n\n\n=== Skepticism ===\n\nWhile relativist versions of epistemological nihilism allow that knowledge exists relative to a perspective, skeptic versions deny the existence of knowledge in general. Also called radical skepticism, this view argues that there is no foundation or justification of knowledge claims. Unlike more moderate forms of skepticism, it questions even the most reasonable knowledge claims grounded in basic common sense. A closely related form of epistemological nihilism, sometimes called alethiological nihilism, centers on truth rather than knowledge, stating that truth does not exist.\nOne argument in favor of radical skepticism asserts that absolute certainty is required for knowledge. It attempts to show that doubt can never be fully expelled. For example, the dream argument, suggested by philosophers such as René Descartes, points out that, while dreaming, people usually cannot distinguish between dream and reality. Based on this observation, it argues that there is no knowledge since an individual can never be certain that they are not currently dreaming. A related approach, inspired by Roderick Chisholm, asserts that a criterion or a standard of evaluation is required to judge what counts as knowledge. It holds that knowledge is impossible because people cannot have this criterion without prior knowledge, meaning that knowledge and its criterion cannot be established independently, as each relies on the other, similar to the chicken-or-the-egg problem.\nDespite these arguments, radical skepticism is a rare position, accepted only by a few philosophers and challenged by many criticisms. Its main influence stems from attempts by non-skeptical philosophers to prove that their theories overcome the challenge of skepticism. Some objections state that radical skepticism is incoherent or self-refuting. For example, if there is no knowledge then skeptics cannot know that there is no knowledge, making it questionable why anyone should believe their theories. Another counterargument is that common sense gives stronger support for the existence of knowledge than the abstract arguments used to defend skepticism.\nEpistemological nihilism can lead to other forms of nihilism. For instance, the inability to discern the meaning of life can lead to the conclusion that there is no such meaning, resulting in existential nihilism. Moral skepticism, the view that there is no moral knowledge, can have a similar effect: the incapacity to distinguish right from wrong behavior can lead to the rejection of moral facts. Some theorists associate epistemological nihilism primarily with moral skepticism.\n\n\n== Metaphysics ==\n\n\n=== Metaphysical nihilism ===\n\nMetaphysical or ontological nihilism encompasses views about the fundamental nature of reality. One version addresses the question of why there is anything at all. It suggests that, at least in principle, an empty world is possible. While this view recognises that the world contains concrete objects, it argues that their existence is not inevitable, because there could have been nothing. In such a scenario, the universe would be entirely empty, without any people, animals, planets, and no other forms of matter or energy.\nThe subtraction argument proposes a procedure to support this view. It states that the world does not depend on any particular concrete object. For example, the world could still exist if a specific rock was removed. The argument concludes that an empty world is possible since it is the result of continuously reapplying this idea, subtracting objects at each step until an empty universe remains. Opponents of metaphysical nihilism assert that an empty world is impossible, meaning that something must exist. A theologically inspired version asserts that God is a necessary object that must be present even if nothing else is. Another version accepts that any individual concrete object can be removed, but not all at once. It asserts that abstract objects, such as natural numbers, have necessary existence and that they require the existence of at least some concrete objects without depending on any specific object in particular.\nA more radical and controversial form of metaphysical nihilism denies the actual existence of objects. It states that there is no world, arguing that the experience of the universe is a mere illusion without an underlying reality. As a result, nothing at all is real. This view is sometimes interpreted as a form of solipsism, proposing that only the self exists and that the external world is merely an idea held by the self without a substantial reality.\n\n\n=== Mereological nihilism ===\n\nMereological or compositional nihilism is the view that complex or composite objects do not exist. Composite objects are objects made up of proper parts. For example, a house is a composite object made up of parts like walls, windows, and doors. Each of these parts is itself a composite object made up of smaller parts, such as molecules and atoms. Mereological nihilists argue that only noncomposite or simple objects exist, such as elementary particles. As a result, composite objects are understood as mere collections of simple objects. According to this view, there are no houses or tables; there are only elementary particles arranged house-wise or table-wise.\nProponents of mereological nihilism highlight the parsimony and simplicity of a minimal ontology that excludes everything except simple objects, citing metaphysical principles like Ockham's Razor in its favor. Another supporting argument suggests that mereological nihilism avoids certain metaphysical paradoxes associated with the relation between parts and wholes, like the Ship of Theseus. Opponents of mereological nihilism highlight the counterintuitive consequences of denying the existence of ordinary objects, contradicting common sense. Other criticisms assert that mereological nihilism is unable to provide a coherent framework for how to understand collections of elementary particles or fails to explain phenomena like emergent properties.\n\n\n=== Cosmic nihilism ===\nCosmic or cosmological nihilism is the view that reality is unintelligible and lacks inherent meaning. Closely related to epistemological and existential nihilism, it asserts that the world is blank, featureless, or chaotic, making it indifferent to human attempts to understand it. Cosmic nihilists often emphasize the vastness of the universe, arguing that it shows the insignificance of humans and their endeavors.\nA broad form of cosmic nihilism states that reality as a whole is unintelligible. According to this view, the chaotic nature of the world makes it impossible to comprehend the universe at any level or find meaningful patterns in it, leading to alienation as human understanding fails to grasp reality. For example, Max Stirner characterized the world as a \"metaphysical chaos\" without \"a comprehensive structure of objective meanings\". In response to arguments stating that it is possible in certain cases to discern patterns and predict outcomes, some cosmic nihilists have proposed more narrow versions. One version acknowledges that humans can understand some aspects of reality, for example, through rigorous scientific study. Nonetheless, this view maintains that the universe remains impenetrable to comprehension and indifferent to human aspirations on other levels, lacking intelligible structures that correspond to objective values, moral principles, and a higher purpose.\n\n\n== Other forms ==\n\nIn addition to the main nihilistic theories discussed in ethics, value theory, epistemology, and metaphysics, nihilism is also examined in other areas. Discussions include fields such as literature, art, culture, and politics. Various literary works portray characters or attitudes that reject established norms, exhibit disillusionment with life, or struggle with existential despair. Bazarov, the protagonist of Ivan Turgenev's novel Fathers and Sons, is an early and influential example. Driven by a deep distrust of established authorities, Bazarov follows a cold scientific rationalism. He openly expresses his hate toward conventional beliefs, societal norms, and sentimentality, aiming to dismantle them without a vision of what should replace them. In response to Turgenev's novel, Nikolay Chernyshevsky's What Is to Be Done? explored nihilism from the perspective of rational egoism. Many of Fyodor Dostoevsky's works explore the problem of nihilism, particularly the idea that without God, there is no moral basis for right or wrong. For example, his novel The Brothers Karamazov examines the tensions between faith, free will, and nihilism through the perspectives of the protagonists. Nothingness is a central concern for many characters in the works of Samuel Beckett, either as the object of desire or fear. Nihilist themes are also present in the literary works of Franz Kafka, Jean-Paul Sartre, and Albert Camus.\nIn the field of art, Dadaism emerged during the First World War as a nihilistic rejection of established moral, societal, and artistic standards. Dadaists embraced chaos, spontaneity, and irrationality, infusing their art with irreverence, nonsense, and humor to provoke and challenge traditional conceptions of art. For example, Marcel Duchamp presented Fountain, a readymade urinal, at an art exhibition, which became one of the most iconic pieces of the movement. In cinema, the movie Citizen Kane suggests a form of epistemic nihilism, showcasing moral ambiguity and the impossibility of arriving at an objective assessment of the protagonist's character. Elements of nihilism are also found in movies such as Taxi Driver, A Clockwork Orange, Fight Club, The Big Lebowski, and American Psycho.\nIn the field of law, legal nihilists assert that laws lack an inherent meaning or a moral foundation, viewing them as unjust or arbitrary constructs used to maintain control and exercise power. Religious or theological nihilism is associated with atheism and denies the existence of God. Some theorists identify this view as the root of other nihilist outlooks, such as existential and moral nihilism.\nIn the philosophy of language, semantic nihilism denies that linguistic meaning is possible, arguing that there is no genuine communication since language fails to describe reality. Logical nihilism is a theory about the relation between formal logic and natural language inference. It asserts that the logical consequence relation studied by logicians is unable to accurately reflect inferential practices in natural language. In Africana philosophy, black nihilism is a negative outlook on discrimination and the possibility of reforming political and social systems to avoid antiblack racism.\nTherapeutic or medical nihilism is the position that medical interventions are largely ineffective. Against the advances of modern medicine, it argues that the methodology of medical research is fundamentally flawed and further distorted by financial incentives, resulting in a systematic overestimation of the benefits of treatments.\n\n\n=== Political nihilism ===\nPolitical nihilism is a negative outlook on existing political and social structures, similar to anarchism. It seeks to uphold individual freedom against oppressive governmental controls and societal norms. Its radical and nihilistic tendencies are expressed in the revolutionary aim to dismantle these established forms of order. It targets political institutions, and the traditional beliefs and social practices supporting them, without offering new systems to take their place.\nPolitical nihilism is mainly linked to the Russian nihilist movement of the late 19th century. It emerged as a reaction to the rigid social structures and authoritarian rule in Tsarist Russia. In their rejection of established institutions and norms, Russian nihilists resorted to extreme means to promote a radical social revolution, leading to forms of violence and terrorism, including assassinations and arson. Some of the revolutionaries saw Turgenev's character Bazarov as their inspiration and role model.\n\n\n== History ==\n\nAlthough nihilism is primarily associated with modernity, some of its origins trace back to ancient philosophy. Some Sophists, like Protagoras (c. 490–420 BCE), disputed the existence of an objective truth, arguing for a relativistic nihilism according to which \"man is the measure of all things\". Socrates's (c. 470–399 BCE) method of radical questioning served as a precursor of nihilism by challenging established beliefs, values, and practices, often with the goal of exposing their lack of a solid foundation. Pyrrho (c. 360–270 BCE) formulated a broad version of epistemological nihilism in his attempt to show that knowledge is impossible.\nNegative attitudes toward objective knowledge and the world are also found in ancient Indian philosophy. However, it is controversial to what extent they constitute forms of nihilism in a strict sense, and some interpreters limit nihilism to the Western tradition. In the 6th century BCE, the school of Ajñana developed a radical skepticism, questioning the possibility and usefulness of knowledge. Buddhist thought, starting in the 6th and 5th centuries BCE, focuses on the pervasiveness of suffering, identifying it as a fundamental aspect of existence. It teaches renunciation of worldly desires to achieve liberation from suffering in the state of nirvana. According to a common interpretation, the school of Mādhyamaka, which emerged in the 2nd century CE, defends metaphysical nihilism, rejecting the existence of an ultimate foundation or absolute reality underlying the multiplicity of experienced phenomena.\nIn the early modern period, secularization and the Scientific Revolution undermined established religious beliefs and values prevalent in the Western world during the medieval period, preparing the emergence of nihilism. René Descartes (1596–1650) considered an extreme form of epistemological nihilism in his quest for absolute certainty. He suggested that humans cannot trust even their most fundamental beliefs unless they can rule out that a malevolent God-like being is constantly deceiving them. Immanuel Kant (1724–1804) drew a sharp distinction between appearances and things underlying those appearances. By limiting knowledge to the sphere of appearances, he prepared a type of existential nihilism, making the deeper meaning of things in themselves inaccessible. In criticizing the rationalism of the Kantian philosopher Johann Gottlieb Fichte (1762–1814), Friedrich Jacobi (1743–1819) coined the philosophical concept of nihilism to describe philosophical thought that leads to the denial of existence and meaning.\n\nIn Russia, the term nihilism gained popularity through Ivan Turgenev's (1818–1883) portrayal of the nihilist character Bazarov in his novel Fathers and Sons. Starting in the second half of the 19th century, the Russian nihilist movement was a form of political nihilism, characterized by a radical rejection of traditional social, political, and aesthetic norms. Meanwhile in Western Europe, the nihilistic egoism of Max Stirner (1806–1856) reduced other people to their usefulness without respect for their personhood. Stirner also formulated a cosmic nihilism that sees the universe as an unintelligible, metaphysical chaos. Søren Kierkegaard (1813–1855) explored different lifestyles or \"spheres of existence\" through which people seek meaning in their lives. He warned against an aesthetic lifestyle of pursuing sensory pleasures without ulterior goals, arguing that it leads to a nihilistic outlook marked by meaninglessness. Instead, he recommended a leap of faith that trusts in God as a higher source of meaning.\nArthur Schopenhauer (1788–1860) developed a pessimistic philosophy, characterizing the world as a place of suffering, brought into being by a blind, irrational will. Influenced by Schopenhauer, the problem of nihilism took center stage in the thought of Friedrich Nietzsche (1844–1900). He understood it as a broad cultural phenomenon in which people lose the values and ideals guiding their lives. He explored the causes and consequences of this shift in evaluative outlook, examining reactions to it and ways of overcoming it. According to Nietzsche, nihilism often manifests in a distorted form as passive nihilism, masking its life-denying nature behind religious dogmas, conventional morality, and societal norms. Against this tendency, Nietzsche recommended active nihilism, which openly acknowledges the lack of meaning and uses its negative force to dismantle established values. He saw this as a transitional phase to overcome nihilism in general, leading to a vital affirmation of life through a revaluation of all values.\n\nMany subsequent developments in the 20th-century history of nihilism were responses to Nietzsche's philosophy. Martin Heidegger (1889–1976) agreed with Nietzsche's description of the pervasive and corrosive nature of nihilism, seeing it as a fundamental historical movement in Western thought reaching back to the ancient period. Interpreting Nietzsche's concept of the will to power and modern technological developments, Heidegger came to the conclusion that Nietzsche's attempt to overcome nihilism fails and leads to an even more complete nihilism. As an alternative, Heidegger turned to early Presocratic philosophy to recover a non-nihilistic understanding of being.\nBertrand Russell (1872–1970) proposed a view aligned with cosmic nihilism, characterizing humanity as an accidental and insignificant byproduct of cosmic forces that are alien and indifferent to human concerns. Against the backdrop of World War I, Dadaists expressed aspects of nihilism through art, seeking to undermine established norms and values while embracing nonsense and absurdity. The question of nihilism and its denial of the meaning of life played a central role for existentialist philosophers. Jean-Paul Sartre (1905–1980) asserted that humans have no inborn essence defining who they are or what their purpose is. He argued that they can overcome this lack of predefined meaning through freedom, proposing that people make their lives meaningful by inventing themselves and their values. In his absurdist philosophy, Albert Camus (1913–1960) explored the psychological paradox that arises from the inherent drive to seek meaning in an objectively meaningless world. He termed this condition \"the absurd\" and advocated for a defiant stance or rebellion against the lack of meaning.\nIn the second half of the 20th century, certain aspects of nihilism emerged in postmodern philosophy, often in response to Nietzsche and Heidegger. Jacques Derrida's (1930–2004) philosophy of deconstruction challenged the existence of absolute truth and stable meaning. Derrida aimed to expose the hidden assumptions and biases on which this viewpoint rests. Jean-François Lyotard (1924–1998) explored antifoundationalism, rejecting the existence of universal frameworks of understanding, termed metanarratives. He aimed to undermine their validity as standards of truth claims, proposing instead that they are merely different language games people play without any clear hierarchy prioritizing one language game over the others. Similarly, Richard Rorty (1931–2007) dismissed the notion of objective truths, suggesting that people rely on their own judgment and creativity instead of privileging established perspectives, like the scientific worldview. Against Nietzsche's and Heidegger's attempts to overcome nihilism, Gianni Vattimo (1936–2023) embraced it, viewing nihilism as the only viable alternative in the postmodern era.\n\n\n== See also ==\n\n\n== References ==\n\n\n=== Notes ===\n\n\n=== Citations ===\n\n\n=== Sources ===\n\n\n== External links ==\n The dictionary definition of nihilism at Wiktionary\n Media related to Nihilism at Wikimedia Commons\n Works on the topic Nihilism at Wikisource\n Quotations related to Nihilism at Wikiquote",
+     "revisions": [
+      {
+       "revid": 1385632312,
+       "parentid": 1385535322,
+       "timestamp": "2026-11-14T10:09:30Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-22T14:50:56Z",
+     "lastrevid": 1385632312,
+     "length": 107012,
+     "fullurl": "https://en.wikipedia.org/wiki/Nihilism",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Nihilism&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Nihilism"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=21663&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 21663,
+       "ns": 0,
+       "title": "Nihilism",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:About"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Anchor"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Anl"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Annotated link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:C"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Category-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Category handler"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Category link without namespace"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Circa"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite dictionary"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite encyclopedia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite journal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Columns-list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Columns list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Commons category-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DMCA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category (articles)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Efn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Existentialism"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FULLROOTPAGENAME"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Featured article"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Gloss"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Harvard citation no brackets"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Harvnb"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:IPAc-en"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:If empty"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Metaphysics"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Multiref"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox with collapsible groups"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Nihilism navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Notelist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ns has subpages"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Philosophy topics"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal bar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refbegin"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refbegin/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refend"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Small"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Smaller"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tlit"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Top icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Transliteration"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Unbulleted list citebundle"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Use American English"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikiquote-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikiquote inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikisource portal-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wiktionary-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wiktionary inline"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

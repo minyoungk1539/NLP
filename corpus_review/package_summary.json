@@ -1,0 +1,247 @@
+{
+ "stats": {
+  "v1": {
+   "documents": 299,
+   "chunks": 27930,
+   "vector_shape": [
+    27930,
+    1024
+   ],
+   "chunk_chars": {
+    "min": 151,
+    "max": 800,
+    "mean": 796.6,
+    "exactly_800": 27631,
+    "shorter_than_800": 299,
+    "longer_than_800": 0
+   },
+   "overlap_check": {
+    "consecutive_pairs": 27631,
+    "pairs_with_exact_150_overlap(800자 청크의 뒤 150자 == 다음 청크 앞 150자)": 27631,
+    "mismatch_examples": []
+   },
+   "snapshot_vector_norm(표본 2000)": {
+    "min": 1.0,
+    "max": 1.0,
+    "mean": 1.0
+   }
+  },
+  "v2a": {
+   "documents": 337,
+   "chunks": 34223,
+   "vector_shape": [
+    34223,
+    1024
+   ],
+   "chunk_chars": {
+    "min": 151,
+    "max": 800,
+    "mean": 796.8,
+    "exactly_800": 33886,
+    "shorter_than_800": 337,
+    "longer_than_800": 0
+   },
+   "overlap_check": {
+    "consecutive_pairs": 33886,
+    "pairs_with_exact_150_overlap(800자 청크의 뒤 150자 == 다음 청크 앞 150자)": 33886,
+    "mismatch_examples": []
+   },
+   "snapshot_vector_norm(표본 2000)": {
+    "min": 1.0,
+    "max": 1.0,
+    "mean": 1.0
+   }
+  },
+  "v2b": {
+   "documents": 339,
+   "chunks": 49927,
+   "vector_shape": [
+    49927,
+    1024
+   ],
+   "chunk_chars": {
+    "min": 151,
+    "max": 800,
+    "mean": 797.8,
+    "exactly_800": 49588,
+    "shorter_than_800": 339,
+    "longer_than_800": 0
+   },
+   "overlap_check": {
+    "consecutive_pairs": 49588,
+    "pairs_with_exact_150_overlap(800자 청크의 뒤 150자 == 다음 청크 앞 150자)": 49588,
+    "mismatch_examples": []
+   },
+   "snapshot_vector_norm(표본 2000)": {
+    "min": 1.0,
+    "max": 1.0,
+    "mean": 1.0
+   }
+  }
+ },
+ "published_raw_sources": 315,
+ "published_raw_bytes": 39099681,
+ "versions": {
+  "v1": {
+   "documents": 299,
+   "chunks": 27930,
+   "by_domain": {
+    "Psychology": 56,
+    "History/Anthropology": 77,
+    "Law": 57,
+    "Business/Accounting": 61,
+    "Philosophy": 48
+   },
+   "by_license": {
+    "CC BY-NC-SA 3.0": 3,
+    "CC BY-NC-SA 4.0": 5,
+    "CC BY-NC 4.0": 12,
+    "CC BY 4.0": 3,
+    "CC BY-SA 4.0": 275,
+    "Public Domain 17 U.S.C. §105": 1
+   },
+   "wiki_docs": 274,
+   "raw_exists": 299,
+   "raw_hash_ok": 299,
+   "raw_in_repo": 279,
+   "date_evidence": {
+    "local_fetch_evidence_matches": 283,
+    "pressbooks_notice_matches": 3,
+    "manifest_and_snapshot_only": 13
+   }
+  },
+  "v2a": {
+   "documents": 337,
+   "chunks": 34223,
+   "by_domain": {
+    "History/Anthropology": 108,
+    "Psychology": 58,
+    "Business/Accounting": 62,
+    "Law": 60,
+    "Philosophy": 49
+   },
+   "by_license": {
+    "CC BY-SA 4.0": 305,
+    "CC BY-NC-SA 3.0": 3,
+    "CC BY-NC 4.0": 13,
+    "CC BY-NC-SA 4.0": 8,
+    "CC BY 4.0": 4,
+    "Public Domain 17 U.S.C. §105": 4
+   },
+   "wiki_docs": 274,
+   "raw_exists": 337,
+   "raw_hash_ok": 337,
+   "raw_in_repo": 313,
+   "date_evidence": {
+    "local_fetch_evidence_matches": 321,
+    "pressbooks_notice_matches": 3,
+    "manifest_and_snapshot_only": 13
+   }
+  },
+  "v2b": {
+   "documents": 339,
+   "chunks": 49927,
+   "by_domain": {
+    "History/Anthropology": 108,
+    "Psychology": 58,
+    "Business/Accounting": 62,
+    "Law": 62,
+    "Philosophy": 49
+   },
+   "by_license": {
+    "CC BY-SA 4.0": 305,
+    "CC BY-NC-SA 3.0": 3,
+    "CC BY-NC 4.0": 13,
+    "CC BY-NC-SA 4.0": 8,
+    "CC BY 4.0": 4,
+    "Public Domain 17 U.S.C. §105": 6
+   },
+   "wiki_docs": 274,
+   "raw_exists": 339,
+   "raw_hash_ok": 339,
+   "raw_in_repo": 315,
+   "date_evidence": {
+    "local_fetch_evidence_matches": 323,
+    "pressbooks_notice_matches": 3,
+    "manifest_and_snapshot_only": 13
+   }
+  }
+ },
+ "diff": {
+  "v1→v2a": {
+   "added": [
+    "american-yawp-ch01",
+    "american-yawp-ch02",
+    "american-yawp-ch03",
+    "american-yawp-ch04",
+    "american-yawp-ch05",
+    "american-yawp-ch06",
+    "american-yawp-ch07",
+    "american-yawp-ch08",
+    "american-yawp-ch09",
+    "american-yawp-ch10",
+    "american-yawp-ch11",
+    "american-yawp-ch12",
+    "american-yawp-ch13",
+    "american-yawp-ch14",
+    "american-yawp-ch15",
+    "american-yawp-ch16",
+    "american-yawp-ch17",
+    "american-yawp-ch18",
+    "american-yawp-ch19",
+    "american-yawp-ch20",
+    "american-yawp-ch21",
+    "american-yawp-ch22",
+    "american-yawp-ch23",
+    "american-yawp-ch24",
+    "american-yawp-ch25",
+    "american-yawp-ch26",
+    "american-yawp-ch27",
+    "american-yawp-ch28",
+    "american-yawp-ch29",
+    "american-yawp-ch30",
+    "bourgeois-info-systems-business-2019",
+    "cummings-abnormal-psychology",
+    "nara-amendments-11-27",
+    "nara-bill-of-rights-transcript",
+    "nara-declaration-transcript",
+    "price-research-methods-psych-3am",
+    "rebus-intro-phil-religion",
+    "welker-history-of-our-tribe-hominini"
+   ],
+   "removed": [],
+   "common_chunk_ids": 27930,
+   "common_chunks_text_changed": 0,
+   "v1_chunk_ids_missing_in_v2a": 0
+  },
+  "v2a→v2b": {
+   "added": [
+    "nara-constitution-transcript",
+    "us-constitution-annotated-2022"
+   ],
+   "removed": [],
+   "common_chunk_ids": 34223,
+   "common_chunks_text_changed": 0,
+   "v2a_chunk_ids_missing_in_v2b": 0
+  }
+ },
+ "wiki_url_check": {
+  "wiki_raw_files": 274,
+  "all_request_urls_start_with_api_php": true
+ },
+ "fetch_log_results": {
+  "성공": 154,
+  "실패": 29,
+  "리디렉션": 4
+ },
+ "fetch_failures_by_status": {
+  "HTTP Error 403: Forbidden": 26,
+  "HTTP Error 429: Too Many Requests": 1,
+  "HTTP Error 404: Not Found": 1,
+  "HTTP Error 401: Unauthorized": 1
+ },
+ "excluded_manifest": {
+  "removed": 101,
+  "on_hold": 12
+ }
+}

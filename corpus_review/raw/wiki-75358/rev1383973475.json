@@ -1,0 +1,260 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Court",
+ "retrieved_at": "2026-11-24T10:09:41+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 75358,
+     "ns": 0,
+     "title": "Court",
+     "extract": "A court (or court of law) is an institution, often a government entity, with the authority to adjudicate legal disputes between parties  and administer justice in civil, criminal, and administrative matters in accordance with the rule of law.\nCourts generally consist of judges or other judicial officers, and are usually established and dissolved through legislation enacted by a legislature. Courts may also be established by constitution or an equivalent constituting instrument.\nThe practical authority given to the court is known as its jurisdiction, which describes the court's power to decide certain kinds of questions, or petitions put to it. There are various kinds of courts, including trial courts, appellate courts, administrative courts, international courts, and tribunals.\n\n\n== Description ==\nA court is any person or institution, often as a government institution, with the authority to adjudicate legal disputes between parties and carry out the administration of justice in civil, criminal, and administrative matters in accordance with the rule of law. In both common law and civil law legal systems, courts are the central means for dispute resolution, and it is generally understood that all people have an ability to bring their claims before a court. Similarly, the rights of those accused of a crime include the right to present a defense before a court.\nThe system of courts that interprets and applies the law is collectively known as the judiciary. The place where a court sits is known as a venue. The room where court proceedings occur is known as a courtroom, and the building as a courthouse; court facilities range from simple and very small facilities in rural communities to large complex facilities in urban communities.\nThe practical authority given to the court is known as its jurisdiction (from Latin iūrisdictiō, from iūris, \"of the law\", + dīcō, \"to declare\", + -tiō, noun-forming suffix), the court's power to decide certain kinds of questions or petitions put to it. According to William Blackstone's Commentaries on the Laws of England, a court (for civil wrongs) is constituted by a minimum of three parties: the āctor or plaintiff, who complains of an injury done; the reus or defendant, who is called upon to make satisfaction for it; and the jūdex or judicial power, who is to examine the truth of the fact, determine the law arising upon that fact, and, if any injury appears to have been done, ascertain and by its officers apply a legal remedy. It is also usual in the superior courts to have barristers, and attorneys or counsel, as assistants, though, often, courts consist of additional barristers, bailiffs, reporters, and perhaps a jury.    \n\n\n== Etymology ==\n\nThe word court comes from the French cour, an enclosed yard, which derives from the Latin form cōrtem, the accusative case of cohors, which again means an enclosed yard or the occupants of such a yard. The English word court is thus a descendant of the Latin word hortus from Ancient Greek χόρτος (khórtos) (meaning \"garden\", hence horticulture and orchard), both referring to an enclosed space.\nThe meaning of a judicial assembly is first attested in the 12th century, and derives from the earlier usage to designate a sovereign and his entourage, which met to adjudicate disputes in such an enclosed yard. The verb \"to court\", meaning to win favor, derives from the same source since people traveled to the sovereign's court to win his favor.\nThe term the court is used to refer to the presiding officer or officials, usually one or more judges. The judge or panel of judges may also be collectively referred to as \"the bench\" (in contrast to attorneys and barristers, collectively referred to as \"the bar\"). In the United States, the legal authority of a court to take action is based on personal jurisdiction over the parties to the litigation and subject-matter jurisdiction over the claims asserted.\nThe system of courts that interprets and applies the law is collectively known as the judiciary. The place where a court sits is known as a venue. The room where court proceedings occur is known as a courtroom, and the building as a courthouse; court facilities range from simple and very small facilities in rural communities to large complex facilities in urban communities.\n\n\n== Jurisdiction ==\n\nThe practical authority given to the court is known as its jurisdiction (from Latin iūrisdictiō, from iūris, \"of the law\", + dīcō, \"to declare\", + -tiō, noun-forming suffix), the court's power to decide certain kinds of questions or petitions put to it. According to William Blackstone's Commentaries on the Laws of England, a court (for civil wrongs) is constituted by a minimum of three parties: the āctor or plaintiff, who complains of an injury done; the reus or defendant, who is called upon to make satisfaction for it; and the jūdex or judicial power, who is to examine the truth of the fact, determine the law arising upon that fact, and, if any injury appears to have been done, ascertain and by its officers apply a legal remedy. It is also usual in the superior courts to have barristers, and attorneys or counsel, as assistants, though, often, courts consist of additional barristers, bailiffs, reporters, and perhaps a jury. Jurisdiction is defined as the official authority to make legal decisions and judgements over a person or material item within a territory.\n\"Whether a given court has jurisdiction to preside over a given case\" is a key question in any legal action. Three basic components of jurisdiction are personal jurisdiction over an individual or thing (rēs), jurisdiction over the particular subject matter (subject-matter jurisdiction) and territorial jurisdiction. Jurisdiction over a person refers to the full authority over a person regardless of where they live, jurisdiction over a particular subject matter refers to the authority over the said subject of legal cases involved in a case, and lastly territorial jurisdiction is the authority over a person within an x amount of space.\nOther concepts of jurisdiction include general, exclusive, appellate, and (in the United States federal courts) diversity jurisdiction.\n\n\n== Types and organization of courts ==\nCourts may be organized into a hierarchy of courts and have specific jurisdiction and include specialized courts.\n\n\n=== Trial and appellate courts ===\n\nTrial courts are courts that hold trials. Sometimes termed \"courts of first instance\", trial courts have varying original jurisdiction. Trial courts may conduct trials with juries as the finders of fact (these are known as jury trials) or trials in which judges act as both finders of fact and finders of law (in some jurisdictions these are known as bench trials). Juries are less common in court systems outside the Anglo-American common law tradition.\nAppellate courts are courts that hear appeals of lower courts and trial courts.\nSome courts, such as the Crown Court in England and Wales, may have both trial and appellate jurisdictions.\n\n\n=== Civil law courts and common law courts ===\nThe two major legal traditions of the western world are the civil law courts and the common law courts. These two great legal traditions are similar, in that they are products of western culture, although there are significant differences between the two traditions. Civil law courts are profoundly based upon Roman law, specifically a civil body of law entitled Corpus Juris Civilis. This theory of civil law was rediscovered around the end of the eleventh century and became a foundation for university legal education starting in Bologna, Italy and subsequently being taught throughout continental European universities.\nCivil law is firmly ensconced in the French and German legal systems. Common law courts were established by English royal judges of the King's Council after the Norman Invasion of Britain in 1066. The royal judges created a body of law by combining local customs they were made aware of through traveling and visiting local jurisdictions. This common standard of law became known as \"Common Law\". This legal tradition is practiced in the English and American legal systems. In most civil law jurisdictions, courts function under an inquisitorial system. In the common law system, most courts follow the adversarial system. Procedural law governs the rules by which courts operate: civil procedure for private disputes (for example); and criminal procedure for violation of the criminal law. In recent years, international courts are being created to resolve matters not covered by the jurisdiction of national courts. For example, the International Criminal Court, based in The Hague, in the Netherlands, or the Court of Permanent Lok Adalat (Public Utility Services), based in India.\n\n\n=== International courts ===\n\nInternational judicial institution\nInternational Court of Justice\nInternational Criminal Court\nInternational Court of Arbitration\n\n\n=== List of types and organization of courts ===\n\n\n== Opinion polls ==\nOpinion polls show citizens tend to value impartiality, user-friendliness of courts, and speedy trials.\n\n\n== Court television shows ==\nTelevision show courts, which are often not part of the judicial system and are generally private arbitrators, are depicted within the court show genre; however, the courts depicted have been criticized as misrepresenting real-life courts of law and the true nature of the legal system. Notable court shows include:\n\n\n== See also ==\nCourtroom\nKangaroo court\nSentencing disparity\n\n\n== References ==\n\n\n== External links ==\n\n Media related to Courts at Wikimedia Commons\n Quotations related to Courts at Wikiquote",
+     "revisions": [
+      {
+       "revid": 1383973475,
+       "parentid": 1383973394,
+       "timestamp": "2026-11-05T22:42:29Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-23T21:02:01Z",
+     "lastrevid": 1383973475,
+     "length": 17744,
+     "fullurl": "https://en.wikipedia.org/wiki/Court",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Court&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Court"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=75358&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 75358,
+       "ns": 0,
+       "title": "Court",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Commons category-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DMCA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category (articles)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Div col end"
+        },
+        {
+         "ns": 10,
+         "title": "Template:EB1911 poster"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FULLROOTPAGENAME"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hatnote group"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:If empty"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Law"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ns has subpages"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Other uses"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Redirect"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:United States Code"
+        },
+        {
+         "ns": 10,
+         "title": "Template:United States Code subsection"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Usc"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Uscsub"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Use dmy dates"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikiquote-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikiquote inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

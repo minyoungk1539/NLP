@@ -1,0 +1,63 @@
+{
+  "wikipedia_api": {
+    "enabled": true,
+    "signed_off_by": "oesnooy (운영 결정, 법적 이용 허락 아님)",
+    "signed_off_at": "2026-11-24T09:52:58+0900",
+    "applies_to": "corpus.py add-wiki 로 en.wikipedia.org/w/api.php에서 받은 문서 본문(prop=extracts, explaintext)",
+    "expected_license_url_prefix": "https://creativecommons.org/licenses/by-sa/4.0",
+    "license_name": "CC BY-SA",
+    "license_version": "4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_evidence": "API 응답 query.rightsinfo (문서마다 원본 JSON에 같이 저장) + rights_evidence/wikipedia_siteinfo_rightsinfo.json, wikipedia_copyrights_policy.json, wikipedia_reusing_content.json, wikimedia_terms_of_use.json, cc_by-sa_4.0_deed.html, cc_by-sa_4.0_legalcode.html",
+    "attribution_requirements": "문서 URL(하이퍼링크)로 저자 표시, 라이선스 링크, 변경 사실 표시 (Wikipedia:Reusing Wikipedia content 'Attribution' a항, CC BY-SA 4.0 deed)",
+    "commercial_restrictions": "없음 (CC BY-SA 4.0 deed: 'for any purpose, even commercially')",
+    "modification_restrictions": "변경 사실 표시. 가공물을 공유할 때는 CC BY-SA 4.0(이상)으로 공유 (Copyleft/Share Alike, Indicate changes)",
+    "redistribution_permission": "yes_with_conditions",
+    "ai_usage_restrictions": "라이선스(deed·legalcode)와 Wikimedia 이용약관에서 AI·머신러닝 관련 조항을 찾지 못함 (2026-11-24 검색). 법적 판단은 아님",
+    "notes": "위키백과 본문은 CC BY-SA 4.0과 GFDL 이중 라이선스이고 이용약관상 둘 중 하나만 따라도 된다 → CC BY-SA 4.0을 따른다. 일부 텍스트는 CC BY-SA로만 제공된다 (Wikipedia:Copyrights). enabled=true는 사용자가 아래 needs_review 항목을 확인·결정한 뒤에만 바꾼다. 문서별 API rightsinfo가 이 라이선스와 다르면 자동 승인하지 않는다.",
+    "items": {
+      "view": {
+        "verdict": "confirmed",
+        "finding": "공개 웹사이트·공식 API로 누구나 열람 가능. 교수님 규정이 en.wikipedia.org/w/api.php 사용을 명시",
+        "evidence": "rights_evidence/wikimedia_terms_of_use.json; docs/NLP___RAG_Project.pdf p.2"
+      },
+      "store_index": {
+        "verdict": "confirmed",
+        "finding": "CC BY-SA 4.0: 'Share — copy and redistribute the material in any medium or format for any purpose, even commercially.'",
+        "evidence": "rights_evidence/cc_by-sa_4.0_deed.html; cc_by-sa_4.0_legalcode.html ('reproduce and Share the Licensed Material')"
+      },
+      "extract_chunk": {
+        "verdict": "confirmed",
+        "finding": "CC BY-SA 4.0: 'Adapt — remix, transform, and build upon the material' (변경 표시 + ShareAlike 조건)",
+        "evidence": "rights_evidence/cc_by-sa_4.0_deed.html; wikipedia_reusing_content.json"
+      },
+      "ai_rag": {
+        "verdict": "confirmed",
+        "finding": "근거는 라이선스 자체: CC BY-SA 4.0은 목적 제한 없이 복제·가공·재배포를 허락하고(deed·legalcode), 라이선스·Wikimedia 이용약관에서 AI 관련 제한 조항을 찾지 못함(2026-11-24). 교수님 규정은 Wikipedia(api.php)를 지식원으로 허용. 사용자 운영 결정(2026-11-24): 공식 라이선스 조건(저작자 표시·라이선스 링크·변경 표시·동일조건)을 지키며 사용. 사용자 승인은 운영 방침이며 법적 이용 허락이 아님",
+        "evidence": "rights_evidence/cc_by-sa_4.0_deed.html; cc_by-sa_4.0_legalcode.html; wikimedia_terms_of_use.json; docs/NLP___RAG_Project.pdf"
+      },
+      "redistribute_raw": {
+        "verdict": "confirmed",
+        "finding": "무수정 원본(API 응답)을 재배포 가능. 조건: 문서 URL로 저자 표시 + 라이선스 링크",
+        "evidence": "rights_evidence/wikipedia_reusing_content.json (Attribution a); cc_by-sa_4.0_deed.html"
+      },
+      "share_modified": {
+        "verdict": "confirmed",
+        "finding": "청크·인덱스 등 가공물을 공유할 때 CC BY-SA 4.0(이상)으로 공유하고 변경 사실을 표시",
+        "evidence": "rights_evidence/wikipedia_reusing_content.json (Copyleft/Share Alike, Indicate changes)"
+      },
+      "license_conditions": {
+        "verdict": "confirmed",
+        "finding": "BY(저작자 표시)·SA(동일조건). 비상업(NC) 조건 없음",
+        "evidence": "rights_evidence/cc_by-sa_4.0_deed.html"
+      },
+      "embedded_media": {
+        "verdict": "confirmed",
+        "finding": "조건부: 이미지는 받지 않음(explaintext 텍스트만). 문서마다 인용문·외부 문헌 도입 틀(Quote·Blockquote·Cquote·Source-attribution·EB1911·Include-·PD- 등)을 검사해 있으면 자동 승인하지 않고 검토 대상으로 분리(사용자 결정 2026-11-24: 제3자 저작물·인용문 권리가 불분명하면 제외 또는 검토). 잔여 위험: 틀 없이 본문에 섞인 인용문은 자동 탐지 불가 → 감사에서 계속 NEEDS REVIEW",
+        "evidence": "rights_evidence/wikipedia_copyrights_policy.json; 문서별 원본의 templates_responses"
+      }
+    },
+    "per_document_screen": "문서별 API rightsinfo가 CC BY-SA 4.0이 아니면 / 인용·외부 도입 틀이 있으면 / 평가 문항과 겹치면 자동 승인하지 않음",
+    "decision_note": "사용자 운영 결정(2026-11-24). 법적 이용 허락으로 간주하지 않음. 근거는 공식 라이선스·약관 원문"
+  }
+}

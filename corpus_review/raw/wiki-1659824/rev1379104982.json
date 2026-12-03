@@ -1,0 +1,188 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Impartiality",
+ "retrieved_at": "2026-11-24T10:12:48+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 1659824,
+     "ns": 0,
+     "title": "Impartiality",
+     "extract": "Impartiality (also called evenhandedness or fair-mindedness) is a principle of justice holding that decisions should be based on objective criteria, rather than on the basis of bias, prejudice, or preferring the benefit to one person over another for improper reasons.\nIn philosophy, impartiality is usually treated as a formal property of choices: a choice is impartial when a certain kind of consideration, such as which particular people it benefits or harms, has no influence on it. Many moral theories, including utilitarianism, Kantian ethics and contractualism, treat an impartial point of view as the standpoint from which moral questions should be judged. Critics argue that strict impartiality leaves no room for the special concern people show for their family, friends and communities; this disagreement is known as the partialist–impartialist debate. Impartiality is also a legal standard for courts and public administration.\n\n\n== Concept ==\nBernard Gert gave an influential definition: \"A is impartial in respect R with regard to group G if and only if A's actions in respect R are not influenced at all by which member(s) of G benefit or are harmed by these actions.\" On this account impartiality is always relative to a respect and a group: an agent can be impartial in one respect or towards one group while being partial in others.\n\n\n== In moral philosophy ==\n\n\n=== The impartial point of view ===\nDavid Hume held that moral judgments are made from a \"common point of view\" rather than from the speaker's own interests. Adam Smith, in The Theory of Moral Sentiments (1759), described moral judgment as viewing competing interests \"from the place and with the eyes of a third person who has no particular connection with either, and who judges with impartiality between us\", a figure he called the impartial spectator. Henry Sidgwick stated as self-evident that \"the good of any one individual is of no more importance, from the point of view (if I may say so) of the Universe, than the good of any other\".\nTwentieth-century versions of the idea include the ideal observer theory. Roderick Firth defined moral terms by reference to the reactions of an observer who is fully informed, \"disinterested\" and \"dispassionate\". R. M. Hare modelled impartial moral thinking on an \"archangel\" with \"superhuman powers of thought, superhuman knowledge and no human weaknesses\".\n\n\n=== Consequentialist impartiality ===\nConsequentialist theories express impartiality by counting everyone's well-being equally when assessing outcomes. William Godwin gave a famous illustration in An Enquiry Concerning Political Justice (1793). If a fire forces a choice between saving the archbishop Fénelon, who will benefit many people, and a chambermaid, one should save Fénelon, and the answer does not change if the chambermaid is one's own mother or wife. \"What magic is there\", Godwin asked, \"in the pronoun 'my' to overturn the decisions of everlasting truth?\"\nBecause it gives no special weight to the agent's own interests, consequentialist impartiality can make heavy demands. Peter Singer argued in \"Famine, Affluence, and Morality\" (1972) that the affluent are obliged to give to famine relief until further giving would sacrifice something of comparable moral importance.\n\n\n=== Deontological and contractualist impartiality ===\nKantian ethics locates impartiality in the requirement that one act only on maxims one could will as universal laws, and in equal respect for every person as an end in themselves. Contractualist theories build impartiality into the conditions of a hypothetical agreement. In A Theory of Justice (1971), John Rawls asked which principles of justice rational agents would choose in an \"original position\", behind a \"veil of ignorance\" that hides their own place in society, so that no one could shape the principles in their own favour. T. M. Scanlon's contractualism instead asks which principles no one could reasonably reject.\n\n\n== Partiality and its defenders ==\nCritics of impartialism argue that a morality requiring impartial motives misdescribes the value of personal relationships. Michael Stocker argued that a person who visits a friend in hospital only because it is their duty shows that modern ethical theories split reasons from motives, a split he called \"schizophrenia\". Bernard Williams considered a man who can save only one of two drowning people, one of them his wife. If he saves her only after reasoning that impartial morality permits it, Williams wrote, he has had \"one thought too many\". Susan Wolf argued that a life wholly devoted to impartial moral concern would not be an ideal human life. Other defenders of partiality include Lawrence Blum and John Cottingham, and care ethics, developed by Carol Gilligan and Nel Noddings, emphasizes attention to particular others over abstract impartial principles.\nImpartialists have replied in several ways. Peter Railton argued that a \"sophisticated\" consequentialist need not think in consequentialist terms when acting, and can hold genuine personal commitments that are justified by their good effects. Brian Barry distinguished first-order impartiality, which governs individual choices, from second-order impartiality, which governs the choice of rules. On this view impartially chosen rules can permit or require partiality, as when parents are required to care for their own children. Brad Hooker's rule consequentialism takes a similar approach: an impartial foundational principle selects rules that \"allow considerable scope for partiality\".\n\n\n== In law ==\nEuropean Union law refers in the Charter of Fundamental Rights of the European Union to:\n\nA right to good administration:\n\"Every person has the right to have his or her affairs handled impartially, fairly and within a reasonable time by the institutions, bodies, offices and agencies of the Union.\"\n\n\n== See also ==\nFairness (machine learning) – Measurement of algorithmic bias\nJustice – Concept of moral fairness and administration of the law\nNeutrality (philosophy) – Tendency not to side in a conflict\nObjectivity (philosophy) – Basic distinction in philosophyPages displaying short descriptions of redirect targets\nProcedural justice – Fairness in the processes that resolve disputes and allocate resources\nSentencing disparity – Form of unequal treatment\n\n\n== References ==\n\n\n== Further reading ==\nDworkin, Ronald (1977). Taking Rights Seriously. Harvard University Press.\nOcchiogrosso, Peter (1991). \"Buddhism\". The Joy of Sects: a spirited guide to the world's religious traditions. p. 84.\n\n\n== External links ==\n\nJollimore, Troy (2002-03-25). \"Impartiality\". Stanford Online Encyclopedia of Philosophy.\n\"38 Bible Verses about Impartiality\". OpenBible.info.",
+     "revisions": [
+      {
+       "revid": 1379104982,
+       "parentid": 1378514788,
+       "timestamp": "2026-10-08T00:28:54Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-23T03:07:40Z",
+     "lastrevid": 1379104982,
+     "length": 11250,
+     "fullurl": "https://en.wikipedia.org/wiki/Impartiality",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Impartiality&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Impartiality"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=1659824&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 1659824,
+       "ns": 0,
+       "title": "Impartiality",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:'"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Anl"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Annotated link"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Apostrophe"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite encyclopedia"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite journal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Lang"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:R/superscript"
+        },
+        {
+         "ns": 10,
+         "title": "Template:R/where"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Redirect-distinguish"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reference page"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Rp"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Side box"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister project/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Transliteration"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Virtues"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wikiquote"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wiktionary"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

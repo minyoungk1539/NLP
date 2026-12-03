@@ -1,0 +1,332 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Mood+disorder",
+ "retrieved_at": "2026-11-24T10:07:41+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 52316,
+     "ns": 0,
+     "title": "Mood disorder",
+     "extract": "A mood disorder, also known as an affective disorder, is any of a group of conditions of mental and behavioral disorder where the main underlying characteristic is a disturbance in the person's mood. The classification is in the Diagnostic and Statistical Manual of Mental Disorders (DSM) and International Classification of Diseases (ICD).\nMood disorders fall into seven groups, including:\n\nabnormally elevated mood, such as mania or hypomania\ndepressed mood, of which the best-known and most researched is major depressive disorder (MDD) (alternatively known as clinical depression, unipolar depression, or major depression)\nmoods which cycle between mania and depression, known as bipolar disorder (BD) (formerly known as manic depression).\nseveral subtypes of depressive disorders or psychiatric syndromes featuring less severe symptoms such as dysthymic disorder (similar to MDD, but longer lasting and more persistent, though often milder) and cyclothymic disorder (similar to but milder than BD).\nIn some cases, more than one mood disorder can be present in an individual, like bipolar disorder and depressive disorder. Mood disorders may also be substance induced, or occur in response to a medical condition.\nEnglish psychiatrist Henry Maudsley proposed an overarching category of affective disorder. The term was then replaced by mood disorder, as the latter refers to the underlying or longitudinal emotional state, whereas the former refers to the external expression observed by others.\n\n\n== Classification ==\n\n\n=== Depressive disorders ===\nMajor depressive disorder (MDD), commonly called major depression, unipolar depression, or clinical depression, wherein a person has one or more major depressive episodes. After a single episode, Major Depressive Disorder (single episode) would be diagnosed. You must experience symptoms nearly all day for at least two weeks . After more than one episode, the diagnosis becomes Major Depressive Disorder (Recurrent). Depression without periods of mania is sometimes referred to as unipolar depression because the mood remains at the bottom \"pole\" and does not climb to the higher, manic \"pole\" as in bipolar disorder.\nIndividuals with a major depressive episode or major depressive disorder are at increased risk for suicide. Seeking help and treatment from a health professional dramatically reduces the individual's risk for suicide. Studies have demonstrated that asking if a depressed friend or family member has thought of committing suicide is an effective way of identifying those at risk, and it does not \"plant\" the idea or increase an individual's risk for suicide in any way. Epidemiological studies carried out in Europe suggest that, at this moment, roughly 8.5 percent of the world's population have a depressive disorder. No age group seems to be exempt from depression, and studies have found that depression appears in infants as young as 6 months old who have been separated from their mothers. However, there may be differences between cultures in prevalence of MDD due to cultural influences that \"challenge the definition and diagnosis of psychiatric disorders\", as seen in a study by Parker et al. that researched MDD in Chinese individuals. Depressive disorder (also known as depression) is a common mental disorder. It involves a depressed mood or loss of pleasure or interest in activities for long periods of time. Depression is different from regular mood changes and feelings about everyday life. It can affect all aspects of life. Depression can happen to anyone. People who have lived through abuse, severe losses, or other stressful events are more likely to develop depression.\nDepressive disorder is frequent in primary care and general hospital practice but is often undetected.  Unrecognized depressive disorder may slow recovery and worsen prognosis in physical illness, therefore it is important that all doctors be able to recognize the condition, treat the less severe cases, and identify those requiring specialist care.\nDiagnosticians recognize several subtypes or course specifiers:\nAtypical depression (AD) is characterized by mood reactivity (paradoxical anhedonia) and positivity,  significant weight gain or increased appetite (\"comfort eating\"), excessive sleep or somnolence (hypersomnia), a sensation of heaviness in limbs known as leaden paralysis, and significant social impairment as a consequence of hypersensitivity to perceived interpersonal rejection. Difficulties in measuring this subtype have led to questions of its validity and prevalence.\nMelancholic depression is characterized by a loss of pleasure (anhedonia) in most or all activities, a failure of reactivity to pleasurable stimuli, a quality of depressed mood more pronounced than that of grief or loss, a worsening of symptoms in the morning hours, early-morning waking, psychomotor retardation, excessive weight loss (not to be confused with anorexia nervosa), or excessive guilt.\nPsychotic major depression (PMD), or simply psychotic depression, is the term for a major depressive episode, in particular of melancholic nature, wherein the patient experiences psychotic symptoms such as delusions or, less commonly, hallucinations. These are most commonly mood-congruent (content coincident with depressive themes).\nCatatonic depression is a rare and severe form of major depression involving disturbances of motor behavior and other symptoms. Here, the person is mute and almost stuporous, and either is immobile or exhibits purposeless or even bizarre movements. Catatonic symptoms can also occur in schizophrenia or a manic episode, or can be due to neuroleptic malignant syndrome.\nPostpartum depression (PPD) is listed as a course specifier in DSM-IV-TR; it refers to the intense, sustained and sometimes disabling depression experienced by women after giving birth. Postpartum depression, which affects 10–15% of women, typically sets in within three months of labor, and lasts as long as three months. It is quite common for women to experience a short-term feeling of tiredness and sadness in the first few weeks after giving birth; however, postpartum depression is different because it can cause significant hardship and impaired functioning at home, work, or school as well as, possibly, difficulty in relationships with family members, spouses, or friends, or even problems bonding with the newborn. In the treatment of postpartum major depressive disorders and other unipolar depressions in women who are breastfeeding, nortriptyline, paroxetine (Paxil), and sertraline (Zoloft) are in general considered to be the preferred medications. Women with personal or family histories of mood disorders are at particularly high risk of developing postpartum depression.\nPremenstrual dysphoric disorder (PMDD) is a severe and disabling form of premenstrual syndrome affecting 3–8% of menstruating women. The disorder consists of a \"cluster of affective, behavioral and somatic symptoms\" that recur monthly during the luteal phase of the menstrual cycle. PMDD was added to the list of depressive disorders in the Diagnostic and Statistical Manual of Mental Disorders in 2013. The exact pathogenesis of the disorder is still unclear and is an active research topic. Treatment of PMDD relies largely on antidepressants that modulate serotonin levels in the brain via serotonin reuptake inhibitors as well as ovulation suppression using contraception.\nSeasonal affective disorder (SAD), also known as \"winter depression\" or \"winter blues\", is a specifier. Some people have a seasonal pattern, with depressive episodes coming on in the autumn or winter, and resolving in spring. The diagnosis is made if at least two episodes have occurred in colder months with none at other times over a two-year period or longer. It is commonly hypothesised that people who live at higher latitudes tend to have less sunlight exposure in the winter and therefore experience higher rates of SAD, but the epidemiological support for this proposition is not strong (and latitude is not the only determinant of the amount of sunlight reaching the eyes in winter). It is said that this disorder can be treated by light therapy. SAD is also more prevalent in people who are younger and typically affects more females than males.\nDysthymia is a condition related to unipolar depression, where the same physical and cognitive problems are evident, but they are not as severe and tend to last longer (usually at least 2 years). The treatment of dysthymia is largely the same as for major depression, including antidepressant medications and psychotherapy.\nDouble depression can be defined as a fairly depressed mood (dysthymia) that lasts for at least two years and is punctuated by periods of major depression.\nUnspecified Depressive Disorder is designated by the code 311 for depressive disorders. In the DSM-5, Unspecified Depressive Disorder encompasses symptoms that are characteristic of depressive disorders and cause significant impairment in functioning, but do not meet the criteria for the diagnosis of any specified depressive disorders. In the DSM-IV, this was called Depressive Disorder Not Otherwise Specified.\nDepressive personality disorder (DPD) is a controversial psychiatric diagnosis that denotes a personality disorder with depressive features. Originally included in the DSM-II, depressive personality disorder was removed from the DSM-III and DSM-III-R. Recently, it has been reconsidered for reinstatement as a diagnosis. Depressive personality disorder is currently described in Appendix B in the DSM-IV-TR as worthy of further study.\nRecurrent brief depression (RBD), distinguished from major depressive disorder primarily by differences in duration. People with RBD have depressive episodes about once per month, with individual episodes lasting less than two weeks and typically less than 2–3 days. Diagnosis of RBD requires that the episodes occur over the span of at least one year and, in female patients, independently of the menstrual cycle. People with clinical depression can develop RBD, and vice versa and both illnesses have similar risks.\nMinor depressive disorder, or simply minor depression, which refers to a depression that does not meet full criteria for major depression but in which at least two symptoms are present for two weeks.\n\n\n=== Bipolar disorders ===\nBipolar disorder (BD) (also called \"manic depression\" or \"manic-depressive disorder\"), an unstable emotional condition characterized by cycles of abnormal, persistent high mood (mania) and low mood (depression), which was formerly known as \"manic depression\" (and in some cases rapid cycling, mixed states, and psychotic symptoms). Subtypes include:\nBipolar I is distinguished by the presence or history of one or more manic episodes or mixed episodes with or without major depressive episodes. A depressive episode is not required for the diagnosis of Bipolar I Disorder, but depressive episodes are usually part of the course of the illness.\nBipolar II consisting of recurrent intermittent hypomanic and depressive episodes or mixed episodes.\nCyclothymia is a form of bipolar disorder, consisting of recurrent sub-threshold hypomanic and dysthymic symptoms, but no full manic episodes or full major depressive episodes.\nBipolar disorder not otherwise specified (BD-NOS), sometimes called \"sub-threshold\" bipolar, indicates that the patient has some symptoms in the bipolar spectrum (e.g., manic and depressive symptoms) but does not fully qualify for any of the three formal bipolar DSM-IV diagnoses mentioned above.\nIt is estimated that roughly 1% of the adult population has bipolar I, a further 1% has bipolar II or cyclothymia, and somewhere between 2% and 5% percent have \"sub-threshold\" forms of bipolar disorder. Furthermore, the possibility of getting bipolar disorder when one parent is diagnosed with it is 15–30%. Risk, when both parents have it, is 50–75%. Also, while with bipolar siblings the risk is 15–25%, with identical twins it is about 70%.\n\n\n=== Substance-induced ===\nA mood disorder can be classified as substance-induced if its etiology can be traced to the direct physiologic effects of a psychoactive drug or other chemical substance, or if the development of the mood disorder occurred contemporaneously with substance intoxication or withdrawal. Also, an individual may have a mood disorder coexisting with a substance abuse disorder. Substance-induced mood disorders can have features of a manic, hypomanic, mixed, or depressive episode. Most substances can induce a variety of mood disorders. For example, stimulants such as amphetamine, methamphetamine, and cocaine can cause manic, hypomanic, mixed, and depressive episodes.\n\n\n==== Alcohol-induced ====\nHigh rates of major depressive disorder occur in heavy drinkers and those with alcoholism. Controversy has previously surrounded whether those who abused alcohol and developed depression were self-medicating their pre-existing depression. Recent research has concluded that, while this may be true in some cases, alcohol misuse directly causes the development of depression in a significant number of heavy drinkers. Participants studied were also assessed during stressful events in their lives and measured on a Feeling Bad Scale. Likewise, they were also assessed on their affiliation with  deviant  peers, unemployment, and their partner's substance use and criminal offending. High rates of suicide also occur in those who have alcohol-related problems. It is usually possible to differentiate between alcohol-related depression and depression that is not related to alcohol intake by taking a careful history of the patient. Depression and other mental health problems associated with alcohol misuse may be due to distortion of brain chemistry, as they tend to improve on their own after a period of abstinence.\n\n\n==== Benzodiazepine-induced ====\nBenzodiazepines, such as alprazolam, clonazepam, lorazepam and diazepam, can cause both depression and mania.\nBenzodiazepines are a class of medication commonly used to treat anxiety, panic attacks and insomnia, and are also commonly misused and abused. Those with anxiety, panic and sleep problems commonly have negative emotions and thoughts, depression, suicidal ideations, and often have comorbid depressive disorders. While the anxiolytic and hypnotic effects of benzodiazepines may disappear as tolerance develops, depression and impulsivity with high suicidal risk commonly persist. These symptoms are \"often interpreted as an exacerbation or as a natural evolution of previous disorders and the chronic use of sedatives is overlooked\". Benzodiazepines do not prevent the development of depression, can exacerbate preexisting depression, can cause depression in those with no history of it, and can lead to suicide attempts. Risk factors for suicide and suicide attempts while using benzodiazepines include high dose prescriptions (even in those not misusing the medications), benzodiazepine intoxication, and underlying depression.\nThe long-term use of benzodiazepines may have a similar effect on the brain as alcohol, and are also implicated in depression. As with alcohol, the effects of benzodiazepine on neurochemistry, such as decreased levels of serotonin and norepinephrine, are believed to be responsible for the increased depression. Additionally, benzodiazepines can indirectly worsen mood by worsening sleep (i.e., benzodiazepine-induced sleep disorder). Like alcohol, benzodiazepines can put people to sleep but, while asleep, they disrupt sleep architecture: decreasing sleep time, delaying time to REM sleep, and decreasing deep sleep (the most restorative part of sleep for both energy and mood). Just as some antidepressants can cause or worsen anxiety in some patients due to being activating, benzodiazepines can cause or worsen depression due to being a central nervous system depressant—worsening thinking, concentration and problem solving (i.e., benzodiazepine-induced neurocognitive disorder). However, unlike antidepressants, in which the activating effects usually improve with continued treatment, benzodiazepine-induced depression is unlikely to improve until after stopping the medication.\nIn a long-term follow-up study of patients dependent on benzodiazepines, it was found that 10 people (20%) had taken drug overdoses while on chronic benzodiazepine medication despite only two people ever having had any pre-existing depressive disorder. A year after a gradual withdrawal program, no patients had taken any further overdoses.\nJust as with intoxication and chronic use, benzodiazepine withdrawal can also cause depression. While benzodiazepine-induced depressive disorder may be exacerbated immediately after discontinuation of benzodiazepines, evidence suggests that mood significantly improves after the acute withdrawal period to levels better than during use. Depression resulting from withdrawal from benzodiazepines usually subsides after a few months but in some cases may persist for 6–12 months.\n\n\n=== Due to another medical condition ===\n\"Mood disorder due to a general medical condition\" is used to describe manic or depressive episodes which occur secondary to a medical condition. There are many medical conditions that can trigger mood episodes, including neurological disorders (e.g. dementias), hearing loss and associated disorders (e.g. tinnitus or hyperacusis), metabolic disorders (e.g. electrolyte disturbances), gastrointestinal diseases (e.g. cirrhosis), endocrine disease (e.g. thyroid abnormalities), cardiovascular disease (e.g. heart attack), pulmonary disease (e.g. chronic obstructive pulmonary disease), cancer,  autoimmune diseases (e.g. multiple sclerosis), and pregnancy.\n\n\n=== Not otherwise specified ===\n\nMood disorder not otherwise specified (MD-NOS) is a mood disorder that is impairing but does not fit in with any of the other officially specified diagnoses. In the DSM-IV MD-NOS is described as \"any mood disorder that does not meet the criteria for a specific disorder.\" MD-NOS is not used as a clinical description but as a statistical concept for filing purposes. The diagnosis of MD-NOS does not exist in the DSM-5, however the diagnoses of unspecified depressive disorder and unspecified bipolar disorder are in the DSM-5.\nMost cases of MD-NOS represent hybrids between mood and anxiety disorders, such as mixed anxiety-depressive disorder or atypical depression. An example of an instance of MD-NOS is being in minor depression frequently during various intervals, such as once every month or once in three days. There is a risk for MD-NOS not to get noticed, and for that reason not to get treated.\n\n\n== Causes ==\nMeta-analyses show that high scores on the personality domain neuroticism are a strong predictor for the development of mood disorders.\nA depressed mood is a predictable response to certain types of life occurrences, such as loss of status, divorce, or death of a child or spouse. These are events that signal a loss of reproductive ability or potential, or that did so in humans' ancestral environment. A depressed mood can be seen as an adaptive response, in the sense that it causes an individual to turn away from the earlier (and reproductively unsuccessful) modes of behavior.\nA depressed mood is common during illnesses, such as influenza. It has been argued that this is an evolved mechanism that assists the individual in recovering by limiting their physical activity. The occurrence of low-level depression during the winter months, or seasonal affective disorder, may have been adaptive in the past, by limiting physical activity at times when food was scarce. It is argued that humans have retained the instinct to experience low mood during the winter months, even if the availability of food is no longer determined by the weather.\nMuch of what is known about the genetic influence of clinical depression is based upon research that has been done with identical twins. Identical twins have exactly the same genetic code. It has been found that when one identical twin becomes depressed the other will also develop clinical depression approximately 76% of the time. When identical twins are raised apart from each other, they will both become depressed about 67% of the time. Because both twins become depressed at such a high rate, the implication is that there is a strong genetic influence. If it happened that when one twin becomes clinically depressed the other always develops depression, then clinical depression would likely be entirely genetic.\nBipolar disorder is also considered a mood disorder and it is hypothesized that it might be caused by mitochondrial dysfunction.\n\n\n=== Sex differences ===\nMood disorders, specifically stress-related mood disorders such as anxiety and depression, have been shown to have differing rates of diagnosis based on sex. In the United States, women are two times more likely than men to be diagnosed with a stress-related mood disorder. Underlying these sex differences, studies have shown a dysregulation of stress-responsive neuroendocrine function causing an increase in the likelihood of developing these affective disorders.\nOveractivation of the hypothalamic-pituitary-adrenal (HPA) axis could provide potential insight into how these sex differences arise. Neuropeptide corticotropin-releasing factor (CRF) is released from the paraventricular nucleus (PVN) of the hypothalamus, stimulating adrenocorticotropic hormone (ACTH) release into the blood stream. From here ACTH triggers the release of glucocorticoids such as cortisol from the adrenal cortex. Cortisol, known as the main stress hormone, creates a negative feedback loop back to the hypothalamus to deactivate the stress response. When a constant stressor is present, the HPA axis remains overactivated and cortisol is constantly produced. This chronic stress is associated with sustained CRF release, resulting in the increased production of anxiety- and depressive-like behaviors and serving as a potential mechanism for differences in prevalence between men and women.\n\n\n== Diagnosis ==\n\n\n=== DSM-5 ===\nThe DSM-5, released in May 2013, separates the mood disorder chapter from the DSM-IV-TR into two sections: Depressive and related disorders and bipolar and related disorders. Bipolar disorders fall in between depressive disorders and schizophrenia spectrum and related disorders \"in recognition of their place as a bridge between the two diagnostic classes in terms of symptomatology, family history and genetics\" (Ref. 1, p 123).\nBipolar disorders underwent a few changes in the DSM-5, most notably the addition of more specific symptomology related to hypomanic and mixed manic states. Depressive disorders underwent the most changes, the addition of three new disorders: disruptive mood dysregulation disorder, persistent depressive disorder (previously dysthymia), and premenstrual dysphoric disorder (previously in appendix B, the section for disorders needing further research). Disruptive mood dysregulation disorder is meant as a diagnosis for children and adolescents who would normally be diagnosed with bipolar disorder as a way to limit the bipolar diagnosis in this age cohort. Major depressive disorder (MDD) also underwent a notable change, in that the bereavement clause has been removed. Those previously exempt from a diagnosis of MDD due to bereavement are now candidates for the MDD diagnosis.\n\n\n== Treatment ==\nThere are different types of treatments available for mood disorders, such as therapy and medications. Behaviour therapy, cognitive behaviour therapy and interpersonal therapy have all shown to be potentially beneficial in depression. Major depressive disorder medications usually include antidepressants; a combination of antidepressants and cognitive behavioral therapy has shown to be more effective than one treatment alone. Bipolar disorder medications can consist of antipsychotics, mood stabilizers, anticonvulsants and/or lithium. Lithium specifically has been proven to reduce suicide and all causes of mortality in people with mood disorders.\nIf mitochondrial dysfunction or mitochondrial diseases are the cause of mood disorders like bipolar disorder, then it has been hypothesized that N-acetyl-cysteine (NAC), acetyl-L-carnitine (ALCAR), S-adenosylmethionine (SAMe), coenzyme Q10 (CoQ10), alpha-lipoic acid (ALA), creatine monohydrate (CM), and melatonin could be potential treatment options.\nIn determining treatment, there are many types of depression scales that are used. One of the depression scales is a self-report scale called Beck Depression Inventory (BDI). Another scale is the Hamilton Depression Rating Scale (HAMD). HAMD is a clinical rating scale in which the patient is rated based on clinician observation. The Center for Epidemiologic Studies Depression Scale (CES-D) is a scale for depression symptoms that applies to the general population. This scale is typically used in research and not for self-reports. The PHQ-9 which stands for Patient-Health Questionnaire-9 questions, is a self-report as well. Finally, the Mood Disorder Questionnaire (MDQ) evaluates bipolar disorder.\n\n\n== Epidemiology ==\nAccording to a substantial number of epidemiology studies conducted, women are twice as likely to develop certain mood disorders, such as major depression.  Although there is an equal number of men and women diagnosed with bipolar II disorder, women have a slightly higher frequency of the disorder.\nIn 2011, mood disorders were the most common reason for hospitalization among children aged 1–17 years in the United States, with approximately 112,000 stays. Mood disorders were top principal diagnosis for Medicaid super-utilizers in the United States in 2012. Further, a study of 18 states found that mood disorders accounted for the highest number of hospital readmissions among Medicaid patients and the uninsured, with 41,600 Medicaid patients and 12,200 uninsured patients being readmitted within 30 days of their index stay—a readmission rate of 19.8 per 100 admissions and 12.7 per 100 admissions, respectively. In 2012, mood and other behavioral health disorders were the most common diagnoses for Medicaid-covered and uninsured hospital stays in the United States (6.1% of Medicaid stays and 5.2% of uninsured stays).\nA study conducted in 1988 to 1994 amongst young American adults involved a selection of demographic and health characteristics. A population-based sample of 8,602 men and women ages 17–39 years participated. Lifetime prevalence were estimated based on six mood measures:\n\nmajor depressive episode (MDE) 8.6%,\nmajor depressive disorder with severity (MDE-s) 7.7%,\ndysthymia 6.2%,\nMDE-s with dysthymia 3.4%,\nany bipolar disorder 1.6%, and\nany mood disorder 11.5%.\n\n\n== Research ==\n\n\n=== Creativity and mood disorders ===\n\nKay Redfield Jamison and others have explored the possible links between mood disorders – especially bipolar disorder – and creativity. It has been proposed that a \"ruminating personality type may contribute to both [mood disorders] and art.\"\n\nJane Collingwood notes an Oregon State University study that:looked at the occupational status of a large group of typical patients and found that 'those with bipolar illness appear to be disproportionately concentrated in the most creative occupational category.' They also found that the likelihood of 'engaging in creative activities on the job' is significantly higher for bipolar than nonbipolar workers.In Liz Paterek's article \"Bipolar Disorder and the Creative Mind\" she wrote:Memory and creativity are related to mania. Clinical studies have shown that those in a manic state will rhyme, find synonyms, and use alliteration more than controls. This mental fluidity could contribute to an increase in creativity. Moreover, mania creates increases in productivity and energy. Those in a manic state are more emotionally sensitive and show less inhibition about attitudes, which could create greater expression. Studies performed at Harvard looked into the amount of original thinking in solving creative tasks. Bipolar individuals, whose disorder was not severe, tended to show greater degrees of creativity.The relationship between depression and creativity appears to be especially strong among poets.\n\n\n== See also ==\nBipolar Disorder\nMajor depressive disorder\nDysthymia\nHypomania\nMania\nDepression (mood)\nPersonality disorder\n\n\n== References ==\n\nCited texts\nAmerican Psychiatric Association (2000). Diagnostic and statistical manual of mental disorders, Fourth Edition, Text Revision: DSM-IV-TR. Washington, DC: American Psychiatric Publishing, Inc. ISBN 978-0-89042-025-6.\nAmerican Psychiatric Association (2013). Diagnostic and statistical manual of mental disorders, Fifth Edition, Text Revision: DSM-5. Washington, DC: American Psychiatric Association, Inc. ISBN 978-0-89042-554-1.\nCarlson, Neil R.; Heth, C. Donald (2007). Psychology the science of behaviour (4th ed.). Pearson Education Inc. ISBN 978-0-205-64524-4.\nCollier, Judith; Longmore, Murray (2003). \"4\". In Scally, Peter (ed.). Oxford Handbook of Clinical Specialties (6th ed.). Oxford University Press. ISBN 978-0-19-852518-9.\nNesse, Randolphe M.; Williams, George C. (1994). Why We Get Sick: The New Science of Darwinian Medicine. Vintage Books. ISBN 0-8129-2224-7.\nNolen-Hoeksema, S (2013). Abnormal Psychology (6th ed.). McGraw-Hill Higher Education. ISBN 978-0-07-749969-3. Retrieved 5 December 2014.\nParker, Gordon; Hadzi-Pavlovic, Dusan; Eyers, Kerrie (1996). Melancholia: A disorder of movement and mood: a phenomenological and neurobiological review. Cambridge: Cambridge University Press. ISBN 978-0-521-47275-3.\nSadock, Benjamin J.; Sadock, Virginia A. (2002). Kaplan and Sadock's Synopsis of Psychiatry: Behavioral Sciences/Clinical Psychiatry (9th ed.). Lippincott Williams & Wilkins. ISBN 978-0-7817-3183-6.\nSemple, David; Smyth, Roger; Burns, Jonathan; Darjee, Rajan; McIntosh, Andrew (2007) [2005]. \"13\". Oxford Handbook of Psychiatry. Oxford University Press. ISBN 978-0-19-852783-1.\nSartorius, Norman (1993). \"The ICD-10 Classification of Mental and Behavioural Disorders – Clinical descriptions and diagnostic guidelines\" (PDF). www.who.int. World Health Organization. Retrieved 3 July 2021.\nSchacter, Daniel L.; Gilbert, Daniel T.; Wegner, Daniel M. (2011). \"Chapter 14: Psychological Disorders\". Psychology (2nd ed.). Worth Publishers. ISBN 978-1-4292-3719-2.\n\n\n== External links ==\n Media related to Mood disorders at Wikimedia Commons",
+     "revisions": [
+      {
+       "revid": 1386937987,
+       "parentid": 1386935983,
+       "timestamp": "2026-11-21T15:56:16Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-23T16:44:14Z",
+     "lastrevid": 1386937987,
+     "length": 67304,
+     "fullurl": "https://en.wikipedia.org/wiki/Mood_disorder",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Mood_disorder&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Mood_disorder"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=52316&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 52316,
+       "ns": 0,
+       "title": "Mood disorder",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Bipolar disorder"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Category handler"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite journal"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite news"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite web"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Clarify"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Commons category-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:DMCA"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dated maintenance category (articles)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Depression (mood)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:FULLROOTPAGENAME"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix-span"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Horizontal list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ICD10"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ICD9"
+        },
+        {
+         "ns": 10,
+         "title": "Template:ISBN"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:If empty"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Infobox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Infobox/styles-images.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Infobox medical condition"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Infobox medical condition (new)"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Medical resources"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Mental and behavioral disorders"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Mental disorders"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox with collapsible groups"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ns has subpages"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Page needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Plainlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:See also"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sfn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:TOC limit"
+        },
+        {
+         "ns": 10,
+         "title": "Template:TOC limit/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Template for discussion/dated"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Template for discussion/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Template other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Ubl"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Unbulleted list"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Unreliable source?"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Use dmy dates"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Wdib"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}

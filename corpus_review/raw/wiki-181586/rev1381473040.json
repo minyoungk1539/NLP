@@ -1,0 +1,228 @@
+{
+ "url": "https://en.wikipedia.org/w/api.php?action=query&explaintext=1&format=json&formatversion=2&inprop=url&meta=siteinfo&prop=extracts%7Crevisions%7Cinfo&redirects=1&rvprop=ids%7Ctimestamp&siprop=rightsinfo&titles=Service+%28economics%29",
+ "retrieved_at": "2026-11-24T10:17:46+0900",
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 181586,
+     "ns": 0,
+     "title": "Service (economics)",
+     "extract": "A service is an act or use for which a consumer, company, or government is willing to pay. Examples include work done by barbers, doctors, lawyers, accountants, mechanics, banks, finance, insurance companies, and so on. Public services are those that society (nation state, fiscal union or region) as a whole pays for, such as hospitals,  elementary schools, or libraries. Using resources, skill, ingenuity, and experience, service providers give benefit to service consumers. Services may be defined as intangible acts or performances whereby the service provider provides value to the customer.\n\n\n== Characteristics ==\nServices have three characteristics:\n\n\n=== Intangibility ===\nServices are by definition intangible. They are not manufactured, transported or stocked. Unlike with durable goods, one cannot store services for future use. They are produced and consumed simultaneously.\n\n\n=== Perishability ===\nServices are perishable in two regards:\n\nService-relevant resources, processes, and systems are assigned for service delivery during a specific period in time. If the service consumer does not request and consume the service during this period, the related resources may go unused. From the perspective of the service provider, this is a lost business opportunity if no other use for those resources is available. Examples: A hairdresser serves another client. An empty seat on an airplane cannot be filled after departure.\nWhen the service has been completely rendered to the consumer, this particular service irreversibly vanishes. Example: a passenger has been transported to the destination.\nThe service provider must deliver the service at the exact time of service consumption. The service is not manifested in a physical object that is independent of the provider. The service consumer is also inseparable from service delivery. Examples: The service consumer must sit in the hairdresser's chair, or in the airplane seat. Correspondingly, the hairdresser or the pilot must be in the shop or plane, respectively, to deliver the service.\n\n\n=== Variability ===\nEach service is unique. It can never be exactly repeated because the time, location, circumstances, conditions, current configurations, or assigned resources may differ for the next delivery, even if the same service is requested by the consumer. Many services are regarded as heterogeneous and are typically modified for each service consumer or for each service context. Example: The taxi service which transports the service consumer from home to work is different from the taxi service which transports the same service consumer from work to home – another point in time, the other direction, possibly another route, probably another taxi-driver and cab. Another and more common term for this is heterogeneity.\n\n\n== Service quality ==\nMass generation and delivery of services must be mastered for a service provider to expand. This can be seen as a problem of service quality. Both inputs and outputs to the processes involved providing services are highly variable, as are the relationships between these processes, making it difficult to maintain consistent service quality. Many services involve variable human activity, rather than a precisely determined process; exceptions include utilities. The human factor is often the key success factor in service provision. Demand can vary by season, time of day, business cycle, etc. Consistency is necessary to create enduring business relationships.\n\n\n== Specification ==\nAny service can be clearly and completely, consistently and concisely specified by means of standard attributes that conform to the MECE principle (Mutually Exclusive, Collectively Exhaustive).\n\nService consumer benefits – (set of) benefits that are triggerable, consumable and effectively utilizable for any authorized service consumer and that are rendered upon request. These benefits should be clearly defined in terms that are meaningful to consumers.\nService-specific functional parameters – parameters that are essential to the respective service and that describe the important dimension(s) of the servicescape, the service output or the service outcome, e.g. whether the passenger sits in an aisle or window seat.\nService delivery point – the physical location or logical interface where the benefits of the service are rendered to the consumer. At this point the service delivery preparation can be assessed and delivery can be monitored and controlled.\nService consumer count – the number of consumers that are enabled to consume a service.\nService delivery readiness time – the moments when the service is available and all the specified service elements are available at the delivery point\nService consumer support times – the moments when the support team (\"service desk\") is available. The service desk is the Single Point of Contact (SPoC) for service inquiries. At those times, the service desk can be reached via commonly available communication methods (phone, web, etc.)\nService consumer support language – the language(s) spoken by the service desk.\nService fulfillment target – the provider's promise to deliver the service, expressed as the ratio of the count of successful service deliveries to the count of service requests by a single consumer or consumer group over some time period.\nService impairment duration – the maximum allowable interval between the first occurrence of a service impairment and the full resumption and completion of the service delivery.\nService delivery duration – the maximum allowable period for effectively rendering all service benefits to the consumer.\nService delivery unit – the scope/number of action(s) that constitute a delivered service. Serves as the reference object for the Service Delivering Price, for all service costs as well as for charging and billing.\nService delivery price refers to the amount of money a customer pays to receive a service. Typically, the price includes a service access fee that qualifies the consumer to request the service and a service consumption fee for each delivered service.\n\n\n== Delivery ==\n\nThe delivery of a service typically involves six factors:\n\nService provider (workers and managers)\nEquipment used to provide the service (e.g. vehicles, cash registers, technical systems, computer systems)\nPhysical facilities (e.g. buildings, parking, waiting rooms)\nService consumer\nOther customers at the service delivery location\nCustomer contact\nThe service encounter is defined as all the activities involved in the service delivery process.\nMany business theorists view service provision as a performance or act (sometimes humorously referred to as dramalurgy, perhaps in reference to dramaturgy). The location of the service delivery is referred to as the stage and the objects that facilitate the service process are called props. A script is a sequence of behaviors followed by those involved, including the client(s). Some service dramas are tightly scripted, others are more ad lib. Role congruence occurs when each actor follows a script that harmonizes with the roles played by the other actors.\nIn some service industries, especially health care, dispute resolution and social services, a popular concept is the idea of the caseload, which refers to the total number of patients, clients, litigants, or claimants for which a given employee is responsible. Employees must balance the needs of each individual case against the needs of all other current cases as well as their own needs.\nUnder English law, if a service provider is induced to deliver services to a dishonest client by a deception, this is an offence under the Theft Act 1978.\nLovelock used the number of delivery sites (whether single or multiple) and the method of delivery to classify services in a 2 x 3 matrix. Then implications are that the convenience of receiving the service is the lowest when the customer has to come to the service and must use a single or specific outlet. Convenience increases (to a point) as the number of service points increase.\n\n\n== Service-commodity goods continuum ==\n\nThe distinction between a good and a service remains disputed. The perspective in the late-eighteenth and early-nineteenth centuries focused on creation and possession of wealth. Classical economists contended that goods were objects of value over which ownership rights could be established and exchanged. Ownership implied tangible possession of an object that had been acquired through purchase, barter or gift from the producer or previous owner and was legally identifiable as the property of the current owner.\nAdam Smith's famous book, The Wealth of Nations, published in 1776, distinguished between the outputs of what he termed \"productive\" and \"unproductive\" labor. The former, he stated, produced goods that could be stored after production and subsequently exchanged for money or other items of value. The latter, however useful or necessary, created services that perished at the time of production and therefore did not contribute to wealth. Building on this theme, French economist Jean-Baptiste Say argued that production and consumption were inseparable in services, coining the term \"immaterial products\" to describe them.\nIn the modern day, Gustofsson & Johnson describe a continuum with pure service on one terminal point and pure commodity good on the other. Most products fall between these two extremes. For example, a restaurant provides a physical good (the food), but also provides services in the form of ambience, the setting and clearing of the table, etc. And although some utilities actually deliver physical goods — like water utilities that deliver water — utilities are usually treated as services.\n\n\n== Service types ==\n\nThe following is a list of service industries, grouped into sectors. Parenthetical notations indicate how specific occupations and organizations can be regarded as service industries to the extent they provide an intangible service, as opposed to a tangible good.\n\nBusiness functions (that apply to all organizations in general)\nConsulting\nCustomer service\nHuman resources administrators (providing services like ensuring that employees are paid accurately)\nCleaning, patronage, repair and maintenance services\nGardeners\nJanitors (who provide cleaning services)\nMechanics\nConstruction\nCarpentry\nElectricians (offering the service of making wiring work properly)\nPlumbing\nDeath care\nCoroners (who provide the service of identifying cadavers and determining time and cause of death)\nFuneral homes (who prepare corpses for public display, cremation or burial)\nDispute resolution and prevention services\nArbitration\nCourts of law (who perform the service of dispute resolution backed by the power of the state)\nDiplomacy\nIncarceration (provides the service of keeping criminals out of society)\nLaw enforcement (provides the service of identifying and apprehending criminals)\nLawyers (who perform the services of advocacy and decisionmaking in many dispute resolution and prevention processes)\nMediation\nMilitary (performs the service of protecting states in disputes with other states)\nNegotiation (not really a service unless someone is negotiating on behalf of another)\nEducation (institutions offering the services of teaching and access to information)\nLibrary\nMuseum\nSchool\nEntertainment (when provided live or within a highly specialized facility)\nGambling\nMovie theatres (providing the service of showing a movie on a big screen)\nPerforming arts productions\nSport\nTelevision\nFabric care\nDry cleaning\nLaundry\nFinancial services\nAccountancy\nBanks and building societies (offering lending services and safekeeping of money and valuables)\nReal estate\nStock brokerages\nTax services\nValuation\nFoodservice industry\nHealth care (all health care professions provide services)\nHospitality industry\nInformation services\nDatabase services\nData processing\nInterpreting\nTranslation\nLogistics\nTransport\nWarehousing\nStock management\nPackaging\nPersonal grooming\nBody hair removal\nDental hygienist\nHairdressing\nManicurist / pedicurist\nPublic utility\nElectric power\nNatural gas\nTelecommunications\nWaste management\nWater industry\nRisk management\nInsurance\nSecurity\nSocial services\nSocial work\nChildcare\nElderly care\n\n\n== Statistics ==\nList of countries by GDP sector composition\nList of countries by service exports and imports\n\n\n== See also ==\nAs a service\nDeliverable\nIntangible good\nServices marketing\nUniversal basic services\n\n\n== References ==\n\n\n== Further reading ==\n\n\n== External links ==\n Media related to Services (economics) at Wikimedia Commons",
+     "revisions": [
+      {
+       "revid": 1381473040,
+       "parentid": 1373415372,
+       "timestamp": "2026-10-22T19:18:14Z"
+      }
+     ],
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-17T19:24:11Z",
+     "lastrevid": 1381473040,
+     "length": 18232,
+     "fullurl": "https://en.wikipedia.org/wiki/Service_(economics)",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Service_(economics)&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Service_(economics)"
+    }
+   ],
+   "rightsinfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+   }
+  }
+ },
+ "templates_responses": [
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&pageids=181586&prop=templates&tllimit=max&tlnamespace=10",
+   "response": {
+    "batchcomplete": true,
+    "query": {
+     "pages": [
+      {
+       "pageid": 181586,
+       "ns": 0,
+       "title": "Service (economics)",
+       "templates": [
+        {
+         "ns": 10,
+         "title": "Template:Authority control"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Citation needed"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cite book"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Cn"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Commons category-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Commonscat-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Dash"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Delink"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Economics"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Economics sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Encodefirst"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Excerpt"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Fix/category"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Google books"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Hlist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Icon"
+        },
+        {
+         "ns": 10,
+         "title": "Template:If empty"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Longitem"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Main other"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Marketing"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Microeconomics"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Navbox"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Pagetype"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Portal-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refbegin"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refbegin/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Refend"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Reflist/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:SDcat"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Short description/lowercasecheck"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sidebar"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Sister-inline"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Spaced en dash"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Tooltip/styles.css"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Trim"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-no"
+        },
+        {
+         "ns": 10,
+         "title": "Template:Yesno-yes"
+        }
+       ]
+      }
+     ]
+    },
+    "limits": {
+     "templates": 500
+    }
+   }
+  }
+ ]
+}
