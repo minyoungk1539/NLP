@@ -33,6 +33,10 @@ American Yawp은 원래 Corpus에 0청크라 영향 없음.
 git fetch origin
 git checkout minyoung-c-rerun
 
+# 0) 패키지와 API 키
+pip install -r requirements.txt
+cp .env.example .env                     # .env를 열어 UPSTAGE_API_KEY= 뒤에 본인 키 입력
+
 # 1) 윤서 Chroma v1 받기 (EXPERIMENT_ys.md와 같음)
 #    https://github.com/minyoungk1539/NLP/releases/tag/chromed_v1_v2-a%2Fb → chroma-v1.zip 압축 해제
 pip install chromadb                     # 내보내기에만 필요
@@ -43,10 +47,11 @@ python scripts/export_ext_corpus_nocali.py <압축 푼 폴더>/chroma_db index/e
 #    → "total 27930 kept 25745 removed 2185 ..." 가 나오면 정상
 #    Brooks까지 빼려면 export_ext_corpus_nocali_nobrooks.py (kept 22815)
 
-# 3) 실행 (.env에 UPSTAGE_API_KEY)
+# 3) 실행
 python run.py --pipeline ys_repro --input data/dev/dev_mmlu_big2.csv --output c_nocali_big2.csv --workers 4
 ```
 
 - 같은 설정이어도 실행마다 1%p 안팎 달라질 수 있다(temperature 0이어도 출력이 완전히 같지 않음).
-- 두 버전을 모두 돌릴 때는 `index/ext_v1`을 덮어쓰므로 버전마다 내보내기를 다시 하거나 폴더를 바꿔 둔다.
+- `ys.py`는 `index/ext_v1` 경로만 읽는다(코드에 고정). 두 버전을 모두 돌릴 때는 버전마다 `index/ext_v1`에 내보내기를 다시 하거나,
+  `index/ext_v1_nocali`, `index/ext_v1_nobrooks`처럼 따로 만들어 두고 실행 전에 쓸 폴더 이름을 `ext_v1`으로 바꾼다.
 - chromadb가 원본 DB 폴더에 쓰기를 할 수 있으니 압축 푼 복사본으로 내보낸다.
