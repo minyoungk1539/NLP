@@ -1,0 +1,28 @@
+{
+  "n": 500,
+  "overall": {
+    "n": 500,
+    "correct": 356,
+    "acc": 71.2
+  },
+  "by_domain": {
+    "mmlu": {
+      "n": 500,
+      "correct": 356,
+      "acc": 71.2
+    }
+  },
+  "by_qtype": {
+    "knowledge": {
+      "n": 500,
+      "correct": 356,
+      "acc": 71.2
+    }
+  },
+  "calls": {
+    "avg": 2.38,
+    "max": 3
+  },
+  "fallbacks": 5,
+  "format_ok": true
+}
