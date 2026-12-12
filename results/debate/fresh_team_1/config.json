@@ -1,0 +1,56 @@
+{
+  "argv": [
+    "run.py",
+    "--pipeline",
+    "ys_sc_perm_fx",
+    "--input",
+    "data/dev/fresh_mmlu.csv",
+    "--output",
+    "f_team1.csv",
+    "--run-name",
+    "fresh_team_1",
+    "--workers",
+    "4"
+  ],
+  "args": {
+    "input": "data/dev/fresh_mmlu.csv",
+    "output": "f_team1.csv",
+    "pipeline": "ys_sc_perm_fx",
+    "index": null,
+    "top_k": 5,
+    "workers": 4,
+    "limit": null,
+    "ids": null,
+    "mock": false,
+    "temperature": null,
+    "max_tokens": null,
+    "reasoning_effort": null,
+    "run_name": "fresh_team_1",
+    "no_log": false,
+    "quiet": false
+  },
+  "gen_params": {
+    "temperature": 0.0,
+    "max_tokens": 1024,
+    "reasoning_effort": "none"
+  },
+  "chat_model": "solar-mini4-260922",
+  "pipeline": {
+    "cfg": {
+      "solve_effort": "low",
+      "ewha_effort": "low",
+      "votes": 1,
+      "multi_query": false,
+      "top_k": 5,
+      "ctx_perm": false,
+      "adaptive": false,
+      "noctx": true,
+      "sc": true,
+      "perm": true,
+      "force_stop": true
+    },
+    "ext_corpus": "oesnooy chroma v1 external_corpus (ext-d61ec9ca52, 27,930 chunks)"
+  },
+  "n_questions": 420,
+  "subset": false
+}

@@ -1,0 +1,11 @@
+﻿run,pipeline,input,n,acc,acc_ewha,acc_mmlu,retr_hit,avg_calls,max_calls,fallbacks,format_ok,mock,subset,sec,note
+20261203-230923_ys_sc_perm_fx_ys_ewhahard_1,ys_sc_perm_fx,dev_ewha_hard.csv,32,100.0,100.0,,96.77,1.03,2,0,True,False,False,46.9,ys_ewhahard_1
+20261203-235139_ys_noctx_fx_prec,ys_noctx_fx_prec,fresh_mmlu.csv,2,50.0,,50.0,,1.5,2,0,True,False,True,52.6,
+20261204-002012_ys_noctx_fx_fresh_base_1,ys_noctx_fx,fresh_mmlu.csv,420,70.48,,70.48,,1.42,2,0,True,False,False,1707.4,fresh_base_1
+20261204-170918_ys_noctx_fx_prec_fresh_prec_1,ys_noctx_fx_prec,fresh_mmlu.csv,420,72.62,,72.62,,1.42,2,0,True,False,False,1827.5,fresh_prec_1
+20261204-173938_ys_noctx_fx_fresh_base_2,ys_noctx_fx,fresh_mmlu.csv,420,71.67,,71.67,,1.4,2,0,True,False,False,1797.3,fresh_base_2
+20261204-194352_ys_noctx_fx_prec_fresh_prec_2,ys_noctx_fx_prec,fresh_mmlu.csv,420,74.76,,74.76,,1.44,2,0,True,False,False,2251.8,fresh_prec_2
+20261204-210336_ys_sc_perm_fx_fresh_team_1,ys_sc_perm_fx,fresh_mmlu.csv,420,75.71,,75.71,,3.11,5,0,True,False,False,4242.7,fresh_team_1
+20261204-224554_ys_sc_perm_fx_prec_fresh_teamprec_1,ys_sc_perm_fx_prec,fresh_mmlu.csv,420,74.29,,74.29,,3.13,5,0,True,False,False,4404.8,fresh_teamprec_1
+20261204-231250_ys_sc_perm_fx_tb_fresh_tb_1,ys_sc_perm_fx_tb,fresh_mmlu.csv,420,76.19,,76.19,,3.11,5,0,True,False,False,71.9,fresh_tb_1
+20261204-235608_ys_sc_perm_fx_debate_fresh_debate_1,ys_sc_perm_fx_debate,fresh_mmlu.csv,420,75.71,,75.71,,3.11,5,0,True,False,False,47.0,fresh_debate_1

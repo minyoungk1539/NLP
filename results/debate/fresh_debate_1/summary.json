@@ -1,0 +1,28 @@
+{
+  "n": 420,
+  "overall": {
+    "n": 420,
+    "correct": 318,
+    "acc": 75.71
+  },
+  "by_domain": {
+    "mmlu": {
+      "n": 420,
+      "correct": 318,
+      "acc": 75.71
+    }
+  },
+  "by_qtype": {
+    "knowledge": {
+      "n": 420,
+      "correct": 318,
+      "acc": 75.71
+    }
+  },
+  "calls": {
+    "avg": 3.11,
+    "max": 5
+  },
+  "fallbacks": 0,
+  "format_ok": true
+}
